@@ -1,0 +1,149 @@
+{
+  "nodes": [
+    {
+      "id": "config:.env.example",
+      "type": "config",
+      "name": ".env.example",
+      "filePath": ".env.example",
+      "summary": "Config .env.example in NexusSwarm.",
+      "tags": [
+        "config"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:CONTEXT.md",
+      "type": "document",
+      "name": "CONTEXT.md",
+      "filePath": "CONTEXT.md",
+      "summary": "Documentation: Context.",
+      "tags": [
+        "document",
+        "markdown"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "document:README.md",
+      "type": "document",
+      "name": "README.md",
+      "filePath": "README.md",
+      "summary": "Documentation: Readme.",
+      "tags": [
+        "document",
+        "markdown"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:SECURITY.md",
+      "type": "document",
+      "name": "SECURITY.md",
+      "filePath": "SECURITY.md",
+      "summary": "Documentation: Security.",
+      "tags": [
+        "document",
+        "markdown"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:api.md",
+      "type": "document",
+      "name": "api.md",
+      "filePath": "api.md",
+      "summary": "Documentation: Api.",
+      "tags": [
+        "document",
+        "markdown"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:architecture.md",
+      "type": "document",
+      "name": "architecture.md",
+      "filePath": "architecture.md",
+      "summary": "Documentation: Architecture.",
+      "tags": [
+        "document",
+        "markdown"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:database.md",
+      "type": "document",
+      "name": "database.md",
+      "filePath": "database.md",
+      "summary": "Documentation: Database.",
+      "tags": [
+        "document",
+        "markdown"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "service:docker-compose.yml",
+      "type": "service",
+      "name": "docker-compose.yml",
+      "filePath": "docker-compose.yml",
+      "summary": "Container configuration docker-compose.yml for NexusSwarm services.",
+      "tags": [
+        "service",
+        "yaml"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:interview_notes.md",
+      "type": "document",
+      "name": "interview_notes.md",
+      "filePath": "interview_notes.md",
+      "summary": "Documentation: Interview Notes.",
+      "tags": [
+        "document",
+        "markdown"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:learning_notes.md",
+      "type": "document",
+      "name": "learning_notes.md",
+      "filePath": "learning_notes.md",
+      "summary": "Documentation: Learning Notes.",
+      "tags": [
+        "document",
+        "markdown"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:memory.md",
+      "type": "document",
+      "name": "memory.md",
+      "filePath": "memory.md",
+      "summary": "Documentation: Memory.",
+      "tags": [
+        "document",
+        "markdown",
+        "memory"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:onboarding.md",
+      "type": "document",
+      "name": "onboarding.md",
+      "filePath": "onboarding.md",
+      "summary": "Documentation: Onboarding.",
+      "tags": [
+        "document",
+        "markdown"
+      ],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": []
+}

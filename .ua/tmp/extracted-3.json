@@ -1,0 +1,1096 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 12,
+  "filesSkipped": [
+    "Security rules.txt"
+  ],
+  "filesUnreadable": [],
+  "analysisOutcomes": {
+    "structure": {
+      "succeeded": 12,
+      "failed": 0
+    },
+    "callGraph": {
+      "succeeded": 0,
+      "failed": 0,
+      "skipped": 12
+    }
+  },
+  "results": [
+    {
+      "path": ".env.example",
+      "language": "config",
+      "fileCategory": "config",
+      "totalLines": 49,
+      "nonEmptyLines": 44,
+      "definitions": [
+        {
+          "name": "APP_ENV",
+          "kind": "variable",
+          "fields": [],
+          "startLine": 8,
+          "endLine": 8
+        },
+        {
+          "name": "APP_SECRET_KEY",
+          "kind": "variable",
+          "fields": [],
+          "startLine": 9,
+          "endLine": 9
+        },
+        {
+          "name": "LOG_LEVEL",
+          "kind": "variable",
+          "fields": [],
+          "startLine": 10,
+          "endLine": 10
+        },
+        {
+          "name": "CORS_ALLOWED_ORIGINS",
+          "kind": "variable",
+          "fields": [],
+          "startLine": 11,
+          "endLine": 11
+        },
+        {
+          "name": "CORS_ALLOWED_METHODS",
+          "kind": "variable",
+          "fields": [],
+          "startLine": 12,
+          "endLine": 12
+        },
+        {
+          "name": "CORS_ALLOWED_HEADERS",
+          "kind": "variable",
+          "fields": [],
+          "startLine": 13,
+          "endLine": 13
+        },
+        {
+          "name": "CORS_ALLOW_CREDENTIALS",
+          "kind": "variable",
+          "fields": [],
+          "startLine": 14,
+          "endLine": 14
+        },
+        {
+          "name": "TRUSTED_HOSTS",
+          "kind": "variable",
+          "fields": [],
+          "startLine": 15,
+          "endLine": 15
+        },
+        {
+          "name": "MAX_AGENT_RETRIES",
+          "kind": "variable",
+          "fields": [],
+          "startLine": 16,
+          "endLine": 16
+        },
+        {
+          "name": "AGENT_TIMEOUT_SECONDS",
+          "kind": "variable",
+          "fields": [],
+          "startLine": 17,
+          "endLine": 17
+        },
+        {
+          "name": "MAX_CONCURRENT_PIPELINES",
+          "kind": "variable",
+          "fields": [],
+          "startLine": 18,
+          "endLine": 18
+        },
+        {
+          "name": "LLM_PROVIDER",
+          "kind": "variable",
+          "fields": [],
+          "startLine": 21,
+          "endLine": 21
+        },
+        {
+          "name": "NVIDIA_API_KEY",
+          "kind": "variable",
+          "fields": [],
+          "startLine": 22,
+          "endLine": 22
+        },
+        {
+          "name": "NVIDIA_BASE_URL",
+          "kind": "variable",
+          "fields": [],
+          "startLine": 23,
+          "endLine": 23
+        },
+        {
+          "name": "NIM_ORCHESTRATOR_MODEL",
+          "kind": "variable",
+          "fields": [],
+          "startLine": 24,
+          "endLine": 24
+        },
+        {
+          "name": "NIM_MANAGER_MODEL",
+          "kind": "variable",
+          "fields": [],
+          "startLine": 25,
+          "endLine": 25
+        },
+        {
+          "name": "NIM_WORKER_MODEL",
+          "kind": "variable",
+          "fields": [],
+          "startLine": 26,
+          "endLine": 26
+        },
+        {
+          "name": "AZURE_OPENAI_API_KEY",
+          "kind": "variable",
+          "fields": [],
+          "startLine": 27,
+          "endLine": 27
+        },
+        {
+          "name": "AZURE_OPENAI_ENDPOINT",
+          "kind": "variable",
+          "fields": [],
+          "startLine": 28,
+          "endLine": 28
+        },
+        {
+          "name": "AZURE_OPENAI_DEPLOYMENT_ORCHESTRATOR",
+          "kind": "variable",
+          "fields": [],
+          "startLine": 29,
+          "endLine": 29
+        },
+        {
+          "name": "AZURE_OPENAI_DEPLOYMENT_MANAGER",
+          "kind": "variable",
+          "fields": [],
+          "startLine": 30,
+          "endLine": 30
+        },
+        {
+          "name": "AZURE_OPENAI_API_VERSION",
+          "kind": "variable",
+          "fields": [],
+          "startLine": 31,
+          "endLine": 31
+        },
+        {
+          "name": "REDIS_URL",
+          "kind": "variable",
+          "fields": [],
+          "startLine": 34,
+          "endLine": 34
+        },
+        {
+          "name": "DATABASE_URL",
+          "kind": "variable",
+          "fields": [],
+          "startLine": 35,
+          "endLine": 35
+        },
+        {
+          "name": "S3_BUCKET",
+          "kind": "variable",
+          "fields": [],
+          "startLine": 36,
+          "endLine": 36
+        },
+        {
+          "name": "AWS_REGION",
+          "kind": "variable",
+          "fields": [],
+          "startLine": 37,
+          "endLine": 37
+        },
+        {
+          "name": "AWS_ACCESS_KEY_ID",
+          "kind": "variable",
+          "fields": [],
+          "startLine": 38,
+          "endLine": 38
+        },
+        {
+          "name": "AWS_SECRET_ACCESS_KEY",
+          "kind": "variable",
+          "fields": [],
+          "startLine": 39,
+          "endLine": 39
+        },
+        {
+          "name": "POSTGRES_USER",
+          "kind": "variable",
+          "fields": [],
+          "startLine": 42,
+          "endLine": 42
+        },
+        {
+          "name": "POSTGRES_PASSWORD",
+          "kind": "variable",
+          "fields": [],
+          "startLine": 43,
+          "endLine": 43
+        },
+        {
+          "name": "POSTGRES_DB",
+          "kind": "variable",
+          "fields": [],
+          "startLine": 44,
+          "endLine": 44
+        },
+        {
+          "name": "GITHUB_TOKEN",
+          "kind": "variable",
+          "fields": [],
+          "startLine": 47,
+          "endLine": 47
+        },
+        {
+          "name": "GITHUB_REPO_OWNER",
+          "kind": "variable",
+          "fields": [],
+          "startLine": 48,
+          "endLine": 48
+        },
+        {
+          "name": "GITHUB_DEFAULT_REPO",
+          "kind": "variable",
+          "fields": [],
+          "startLine": 49,
+          "endLine": 49
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "definitionCount": 34
+      }
+    },
+    {
+      "path": "CONTEXT.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 344,
+      "nonEmptyLines": 289,
+      "sections": [
+        {
+          "heading": "⬡ NexusSwarm v2 — Project Context Handbook",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "🗺️ System Architecture (v2)",
+          "level": 2,
+          "line": 7
+        },
+        {
+          "heading": "Core Components",
+          "level": 3,
+          "line": 57
+        },
+        {
+          "heading": "1. Swarm Orchestrator Core (Brain)",
+          "level": 4,
+          "line": 59
+        },
+        {
+          "heading": "2. Memory Engine (Your Moat)",
+          "level": 4,
+          "line": 68
+        },
+        {
+          "heading": "3. Model Router (Intelligent Selection)",
+          "level": 4,
+          "line": 78
+        },
+        {
+          "heading": "4. Agent Layer",
+          "level": 4,
+          "line": 91
+        },
+        {
+          "heading": "5. Tool Execution Layer",
+          "level": 4,
+          "line": 104
+        },
+        {
+          "heading": "6. External Models",
+          "level": 4,
+          "line": 113
+        },
+        {
+          "heading": "📦 Project Structure",
+          "level": 2,
+          "line": 123
+        },
+        {
+          "heading": "🗄️ Database Schema & Storage Model",
+          "level": 2,
+          "line": 173
+        },
+        {
+          "heading": "1. PostgreSQL Schema (Enhanced for Memory Engine)",
+          "level": 3,
+          "line": 177
+        },
+        {
+          "heading": "2. GCS and Workspace File Storage",
+          "level": 3,
+          "line": 202
+        },
+        {
+          "heading": "🧬 Intelligent Dynamic Fallback Model Router (`backend/engines/model_router.py`)",
+          "level": 2,
+          "line": 211
+        },
+        {
+          "heading": "🔌 API & Live WebSocket Protocol",
+          "level": 2,
+          "line": 248
+        },
+        {
+          "heading": "1. REST Endpoints (`backend/routes.py`)",
+          "level": 3,
+          "line": 250
+        },
+        {
+          "heading": "2. WebSocket Protocol (`ws://localhost:8000/ws/agents`)",
+          "level": 3,
+          "line": 259
+        },
+        {
+          "heading": "💻 Frontend Web Dashboard",
+          "level": 2,
+          "line": 281
+        },
+        {
+          "heading": "1. Projects View",
+          "level": 3,
+          "line": 285
+        },
+        {
+          "heading": "2. Agents View",
+          "level": 3,
+          "line": 290
+        },
+        {
+          "heading": "3. Tasks View",
+          "level": 3,
+          "line": 296
+        },
+        {
+          "heading": "4. Metrics View",
+          "level": 3,
+          "line": 302
+        },
+        {
+          "heading": "🚀 MVP Approach & GitHub-Centric Workflow",
+          "level": 2,
+          "line": 311
+        },
+        {
+          "heading": "Phase 1: Core Trio (MVP)",
+          "level": 3,
+          "line": 313
+        },
+        {
+          "heading": "Phase 2: Extended Collaboration",
+          "level": 3,
+          "line": 320
+        },
+        {
+          "heading": "🛠️ Verification & Local Development",
+          "level": 2,
+          "line": 328
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 26
+      }
+    },
+    {
+      "path": "README.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 118,
+      "nonEmptyLines": 84,
+      "sections": [
+        {
+          "heading": "⬡ NexusSwarm v2",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "⚡ Key Highlights & Benchmark Results",
+          "level": 2,
+          "line": 12
+        },
+        {
+          "heading": "📊 Evaluation & Resilience Metrics",
+          "level": 2,
+          "line": 22
+        },
+        {
+          "heading": "📖 Documentation Directory",
+          "level": 2,
+          "line": 35
+        },
+        {
+          "heading": "🌐 Live Google Cloud Deployment",
+          "level": 2,
+          "line": 49
+        },
+        {
+          "heading": "🛠️ Technology Stack",
+          "level": 2,
+          "line": 61
+        },
+        {
+          "heading": "🚀 Quick Start (Local & Cloud)",
+          "level": 2,
+          "line": 79
+        },
+        {
+          "heading": "1. Clone & Configure",
+          "level": 3,
+          "line": 81
+        },
+        {
+          "heading": "2. Launch Services Locally",
+          "level": 3,
+          "line": 90
+        },
+        {
+          "heading": "3. Deploy to Google Cloud Run",
+          "level": 3,
+          "line": 99
+        },
+        {
+          "heading": "📄 License & Evaluation",
+          "level": 2,
+          "line": 116
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 11
+      }
+    },
+    {
+      "path": "SECURITY.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 123,
+      "nonEmptyLines": 98,
+      "sections": [
+        {
+          "heading": "NexusSwarm Security Policy",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "Active Security Controls",
+          "level": 2,
+          "line": 8
+        },
+        {
+          "heading": "1. Secrets & Environment Variables ✅",
+          "level": 3,
+          "line": 10
+        },
+        {
+          "heading": "2. Rate Limiting ✅",
+          "level": 3,
+          "line": 16
+        },
+        {
+          "heading": "3. Input Validation & Sanitization ✅",
+          "level": 3,
+          "line": 23
+        },
+        {
+          "heading": "4. LLM / AI-Specific Security ✅",
+          "level": 3,
+          "line": 29
+        },
+        {
+          "heading": "5. HTTP Security Headers ✅",
+          "level": 3,
+          "line": 37
+        },
+        {
+          "heading": "6. CORS ✅",
+          "level": 3,
+          "line": 46
+        },
+        {
+          "heading": "7. File Storage Security ✅",
+          "level": 3,
+          "line": 51
+        },
+        {
+          "heading": "8. Error Handling ✅",
+          "level": 3,
+          "line": 56
+        },
+        {
+          "heading": "9. SQL Security ✅",
+          "level": 3,
+          "line": 61
+        },
+        {
+          "heading": "10. Dependency Security",
+          "level": 3,
+          "line": 66
+        },
+        {
+          "heading": "Agent-Generated Code Security",
+          "level": 2,
+          "line": 79
+        },
+        {
+          "heading": "Pre-Deploy Checklist",
+          "level": 2,
+          "line": 104
+        },
+        {
+          "heading": "Reporting Security Issues",
+          "level": 2,
+          "line": 120
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 15
+      }
+    },
+    {
+      "path": "api.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 147,
+      "nonEmptyLines": 126,
+      "sections": [
+        {
+          "heading": "NexusSwarm v2 — API Specification",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "1. Endpoints Overview",
+          "level": 2,
+          "line": 9
+        },
+        {
+          "heading": "2. API Security & Guardrails",
+          "level": 2,
+          "line": 34
+        },
+        {
+          "heading": "3. Core Schema & Payload Examples",
+          "level": 2,
+          "line": 43
+        },
+        {
+          "heading": "3.1. `POST /submit-task`",
+          "level": 3,
+          "line": 45
+        },
+        {
+          "heading": "3.2. `GET /agents`",
+          "level": 3,
+          "line": 66
+        },
+        {
+          "heading": "3.3. `GET /task/{task_id}`",
+          "level": 3,
+          "line": 96
+        },
+        {
+          "heading": "4. Real-Time Streaming Gateway (`WEBSOCKET /ws/agents`)",
+          "level": 2,
+          "line": 127
+        },
+        {
+          "heading": "4.1. Event Message Schema",
+          "level": 3,
+          "line": 131
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 9
+      }
+    },
+    {
+      "path": "architecture.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 72,
+      "nonEmptyLines": 54,
+      "sections": [
+        {
+          "heading": "NexusSwarm v2 — System Architecture & Multi-Agent Design",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "1. Governance Architecture",
+          "level": 2,
+          "line": 7
+        },
+        {
+          "heading": "Governance Tiers",
+          "level": 3,
+          "line": 31
+        },
+        {
+          "heading": "2. Multi-Agent Framework (AutoGen v0.4)",
+          "level": 2,
+          "line": 38
+        },
+        {
+          "heading": "3. Tool Tier & Custom MCP Servers",
+          "level": 2,
+          "line": 51
+        },
+        {
+          "heading": "4. Diagnostics & Self-Correction Loops",
+          "level": 2,
+          "line": 64
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 6
+      }
+    },
+    {
+      "path": "database.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 123,
+      "nonEmptyLines": 106,
+      "sections": [
+        {
+          "heading": "NexusSwarm v2 — Database Schema & Models Layout",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "1. Storage & Database Engines",
+          "level": 2,
+          "line": 7
+        },
+        {
+          "heading": "2. Entity-Relationship Diagram (ERD)",
+          "level": 2,
+          "line": 16
+        },
+        {
+          "heading": "3. Core Database Tables",
+          "level": 2,
+          "line": 97
+        },
+        {
+          "heading": "3.1. `tasks`",
+          "level": 3,
+          "line": 101
+        },
+        {
+          "heading": "3.2. `pipelines`",
+          "level": 3,
+          "line": 105
+        },
+        {
+          "heading": "3.3. `agent_logs`",
+          "level": 3,
+          "line": 109
+        },
+        {
+          "heading": "3.4. `pipeline_health`",
+          "level": 3,
+          "line": 113
+        },
+        {
+          "heading": "3.5. `task_outputs`",
+          "level": 3,
+          "line": 117
+        },
+        {
+          "heading": "3.6. `conflicts`",
+          "level": 3,
+          "line": 121
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 10
+      }
+    },
+    {
+      "path": "docker-compose.yml",
+      "language": "yaml",
+      "fileCategory": "infra",
+      "totalLines": 123,
+      "nonEmptyLines": 116,
+      "sections": [
+        {
+          "heading": "version",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "services",
+          "level": 1,
+          "line": 3
+        },
+        {
+          "heading": "volumes",
+          "level": 1,
+          "line": 113
+        },
+        {
+          "heading": "networks",
+          "level": 1,
+          "line": 121
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 4
+      }
+    },
+    {
+      "path": "interview_notes.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 44,
+      "nonEmptyLines": 33,
+      "sections": [
+        {
+          "heading": "NexusSwarm v2 — System Design & Engineering Interview Notes",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "1. Architectural Tradeoffs",
+          "level": 2,
+          "line": 7
+        },
+        {
+          "heading": "1.1. Hierarchical Multi-Agent Governance vs. Flat Auto-Routing Swarms",
+          "level": 3,
+          "line": 9
+        },
+        {
+          "heading": "1.2. Local Ollama vs. Cloud-Based NVIDIA NIM API",
+          "level": 3,
+          "line": 17
+        },
+        {
+          "heading": "1.3. Relational Memory (PostgreSQL pgvector) vs. Graph Database (Neo4j)",
+          "level": 3,
+          "line": 25
+        },
+        {
+          "heading": "2. Technical Q&A",
+          "level": 2,
+          "line": 35
+        },
+        {
+          "heading": "Q1: How does the system guarantee that generated code is secure without relying entirely on LLM prompts?",
+          "level": 3,
+          "line": 37
+        },
+        {
+          "heading": "Q2: Explain the mechanism behind the live observability terminal.",
+          "level": 3,
+          "line": 40
+        },
+        {
+          "heading": "Q3: How does the model router prevent rate limit blocks (`429`) when many workers run concurrently?",
+          "level": 3,
+          "line": 43
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 9
+      }
+    },
+    {
+      "path": "learning_notes.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 52,
+      "nonEmptyLines": 35,
+      "sections": [
+        {
+          "heading": "NexusSwarm v2 — Developer Learning Notes",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "1. AutoGen v0.4 State Synchronization",
+          "level": 2,
+          "line": 7
+        },
+        {
+          "heading": "Challenge",
+          "level": 3,
+          "line": 9
+        },
+        {
+          "heading": "Resolution",
+          "level": 3,
+          "line": 12
+        },
+        {
+          "heading": "2. Frontend Prototype Pollution Defenses",
+          "level": 2,
+          "line": 18
+        },
+        {
+          "heading": "Challenge",
+          "level": 3,
+          "line": 20
+        },
+        {
+          "heading": "Resolution",
+          "level": 3,
+          "line": 23
+        },
+        {
+          "heading": "3. NIM Model Routing & Latency Optimization",
+          "level": 2,
+          "line": 29
+        },
+        {
+          "heading": "Challenge",
+          "level": 3,
+          "line": 31
+        },
+        {
+          "heading": "Resolution",
+          "level": 3,
+          "line": 34
+        },
+        {
+          "heading": "4. API Rate Limit Backoff Pacing",
+          "level": 2,
+          "line": 44
+        },
+        {
+          "heading": "Challenge",
+          "level": 3,
+          "line": 46
+        },
+        {
+          "heading": "Resolution",
+          "level": 3,
+          "line": 49
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 13
+      }
+    },
+    {
+      "path": "memory.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 151,
+      "nonEmptyLines": 121,
+      "sections": [
+        {
+          "heading": "NexusSwarm v2 — Memory Architecture & Context Strategy",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "1. Executive Overview: Memory as the Swarm Moat",
+          "level": 2,
+          "line": 7
+        },
+        {
+          "heading": "2. The 5-Tier Memory Hierarchy",
+          "level": 2,
+          "line": 25
+        },
+        {
+          "heading": "3. Vector Database & Embedding Strategy",
+          "level": 2,
+          "line": 37
+        },
+        {
+          "heading": "3.1. Vector Store: PostgreSQL with `pgvector`",
+          "level": 3,
+          "line": 39
+        },
+        {
+          "heading": "3.2. Embedding Model: NVIDIA NIM `nvidia/llama-nemotron-embed-vl-1b-v2`",
+          "level": 3,
+          "line": 55
+        },
+        {
+          "heading": "3.3. Offline / Resilient Fallback: Deterministic Pseudo-Embedding",
+          "level": 3,
+          "line": 60
+        },
+        {
+          "heading": "4. Chunking & Context Segmentation Strategy",
+          "level": 2,
+          "line": 67
+        },
+        {
+          "heading": "4.1. Semantic Unit-of-Work Chunking (Context-Boundary Segmentation)",
+          "level": 3,
+          "line": 69
+        },
+        {
+          "heading": "5. Context Isolation: LLM Context vs. Agent Context",
+          "level": 2,
+          "line": 85
+        },
+        {
+          "heading": "5.1. LLM Context Safeguards",
+          "level": 3,
+          "line": 102
+        },
+        {
+          "heading": "5.2. Agent Execution Context",
+          "level": 3,
+          "line": 107
+        },
+        {
+          "heading": "6. End-to-End Memory Data Flow",
+          "level": 2,
+          "line": 113
+        },
+        {
+          "heading": "7. Justification Matrix vs. Alternative Approaches",
+          "level": 2,
+          "line": 143
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 14
+      }
+    },
+    {
+      "path": "onboarding.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 139,
+      "nonEmptyLines": 116,
+      "sections": [
+        {
+          "heading": "Developer Onboarding Guide",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "1. Local Development Setup",
+          "level": 2,
+          "line": 7
+        },
+        {
+          "heading": "1.1. System Requirements",
+          "level": 3,
+          "line": 9
+        },
+        {
+          "heading": "1.2. Backend Installation",
+          "level": 3,
+          "line": 15
+        },
+        {
+          "heading": "1.3. Frontend Installation",
+          "level": 3,
+          "line": 46
+        },
+        {
+          "heading": "2. Docker Compose Environment (All-in-One)",
+          "level": 2,
+          "line": 63
+        },
+        {
+          "heading": "3. Validation & Testing",
+          "level": 2,
+          "line": 78
+        },
+        {
+          "heading": "3.1. Running the Test Suite",
+          "level": 3,
+          "line": 80
+        },
+        {
+          "heading": "3.2. Running Script Utilities",
+          "level": 3,
+          "line": 88
+        },
+        {
+          "heading": "4. Google Cloud Deployments (Cloud Run + Cloud Build)",
+          "level": 2,
+          "line": 114
+        },
+        {
+          "heading": "4.1. Automated Provisioning",
+          "level": 3,
+          "line": 118
+        },
+        {
+          "heading": "4.2. Cloud Build Deployment Commands",
+          "level": 3,
+          "line": 124
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 12
+      }
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "nodes": [
+    {
+      "id": "document:brag-output/brag-plan.md",
+      "type": "document",
+      "name": "brag-plan.md",
+      "filePath": "brag-output/brag-plan.md",
+      "summary": "Documentation: Brag-Plan.",
+      "tags": [
+        "document",
+        "markdown"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:brag-output/composition-brief.md",
+      "type": "document",
+      "name": "composition-brief.md",
+      "filePath": "brag-output/composition-brief.md",
+      "summary": "Documentation: Composition-Brief.",
+      "tags": [
+        "document",
+        "markdown"
+      ],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": []
+}

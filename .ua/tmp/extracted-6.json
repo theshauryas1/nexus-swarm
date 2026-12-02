@@ -1,0 +1,226 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 5,
+  "filesSkipped": [
+    "brag-output/composition/index.html"
+  ],
+  "filesUnreadable": [],
+  "analysisOutcomes": {
+    "structure": {
+      "succeeded": 5,
+      "failed": 0
+    },
+    "callGraph": {
+      "succeeded": 0,
+      "failed": 0,
+      "skipped": 5
+    }
+  },
+  "results": [
+    {
+      "path": "brag-output/composition/AGENTS.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 109,
+      "nonEmptyLines": 81,
+      "sections": [
+        {
+          "heading": "HyperFrames Composition Project",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "Skills — read these first",
+          "level": 2,
+          "line": 7
+        },
+        {
+          "heading": "Commands",
+          "level": 2,
+          "line": 34
+        },
+        {
+          "heading": "Documentation",
+          "level": 2,
+          "line": 60
+        },
+        {
+          "heading": "Project Structure",
+          "level": 2,
+          "line": 76
+        },
+        {
+          "heading": "Linting — ALWAYS RUN AFTER CHANGES",
+          "level": 2,
+          "line": 83
+        },
+        {
+          "heading": "Key Rules",
+          "level": 2,
+          "line": 95
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 7
+      }
+    },
+    {
+      "path": "brag-output/composition/CLAUDE.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 109,
+      "nonEmptyLines": 81,
+      "sections": [
+        {
+          "heading": "HyperFrames Composition Project",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "Skills — read these first",
+          "level": 2,
+          "line": 7
+        },
+        {
+          "heading": "Commands",
+          "level": 2,
+          "line": 34
+        },
+        {
+          "heading": "Documentation",
+          "level": 2,
+          "line": 60
+        },
+        {
+          "heading": "Project Structure",
+          "level": 2,
+          "line": 76
+        },
+        {
+          "heading": "Linting — ALWAYS RUN AFTER CHANGES",
+          "level": 2,
+          "line": 83
+        },
+        {
+          "heading": "Key Rules",
+          "level": 2,
+          "line": 95
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 7
+      }
+    },
+    {
+      "path": "brag-output/composition/hyperframes.json",
+      "language": "json",
+      "fileCategory": "config",
+      "totalLines": 12,
+      "nonEmptyLines": 12,
+      "sections": [
+        {
+          "heading": "$schema",
+          "level": 1,
+          "line": 2
+        },
+        {
+          "heading": "registry",
+          "level": 1,
+          "line": 3
+        },
+        {
+          "heading": "paths",
+          "level": 1,
+          "line": 4
+        },
+        {
+          "heading": "media",
+          "level": 1,
+          "line": 9
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 4
+      }
+    },
+    {
+      "path": "brag-output/composition/meta.json",
+      "language": "json",
+      "fileCategory": "config",
+      "totalLines": 5,
+      "nonEmptyLines": 5,
+      "sections": [
+        {
+          "heading": "id",
+          "level": 1,
+          "line": 2
+        },
+        {
+          "heading": "name",
+          "level": 1,
+          "line": 3
+        },
+        {
+          "heading": "createdAt",
+          "level": 1,
+          "line": 4
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 3
+      }
+    },
+    {
+      "path": "brag-output/composition/package.json",
+      "language": "json",
+      "fileCategory": "config",
+      "totalLines": 11,
+      "nonEmptyLines": 11,
+      "sections": [
+        {
+          "heading": "name",
+          "level": 1,
+          "line": 2
+        },
+        {
+          "heading": "private",
+          "level": 1,
+          "line": 3
+        },
+        {
+          "heading": "type",
+          "level": 1,
+          "line": 4
+        },
+        {
+          "heading": "scripts",
+          "level": 1,
+          "line": 5
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 4
+      }
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "nodes": [
+    {
+      "id": "document:docs/ARCHITECTURE_AND_DESIGN.md",
+      "type": "document",
+      "name": "ARCHITECTURE_AND_DESIGN.md",
+      "filePath": "docs/ARCHITECTURE_AND_DESIGN.md",
+      "summary": "Documentation: Architecture And Design.",
+      "tags": [
+        "document",
+        "markdown"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "document:docs/BACKEND_SCHEMA_AND_IMPLEMENTATION_PLAN.md",
+      "type": "document",
+      "name": "BACKEND_SCHEMA_AND_IMPLEMENTATION_PLAN.md",
+      "filePath": "docs/BACKEND_SCHEMA_AND_IMPLEMENTATION_PLAN.md",
+      "summary": "Documentation: Backend Schema And Implementation Plan.",
+      "tags": [
+        "document",
+        "markdown"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "document:docs/DEPLOYMENT_GUIDE.md",
+      "type": "document",
+      "name": "DEPLOYMENT_GUIDE.md",
+      "filePath": "docs/DEPLOYMENT_GUIDE.md",
+      "summary": "Documentation: Deployment Guide.",
+      "tags": [
+        "document",
+        "markdown"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:docs/PRD.md",
+      "type": "document",
+      "name": "PRD.md",
+      "filePath": "docs/PRD.md",
+      "summary": "Documentation: Prd.",
+      "tags": [
+        "document",
+        "markdown"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:docs/ROUTER_BENCHMARK.md",
+      "type": "document",
+      "name": "ROUTER_BENCHMARK.md",
+      "filePath": "docs/ROUTER_BENCHMARK.md",
+      "summary": "Documentation: Router Benchmark.",
+      "tags": [
+        "document",
+        "markdown"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:docs/TRD.md",
+      "type": "document",
+      "name": "TRD.md",
+      "filePath": "docs/TRD.md",
+      "summary": "Documentation: Trd.",
+      "tags": [
+        "document",
+        "markdown"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "document:docs/UI_UX_DESIGN_BRIEF.md",
+      "type": "document",
+      "name": "UI_UX_DESIGN_BRIEF.md",
+      "filePath": "docs/UI_UX_DESIGN_BRIEF.md",
+      "summary": "Documentation: Ui Ux Design Brief.",
+      "tags": [
+        "document",
+        "markdown"
+      ],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": []
+}

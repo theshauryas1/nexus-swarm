@@ -1,0 +1,79 @@
+[
+  {
+    "order": 1,
+    "title": "NexusSwarm Architecture & Overview",
+    "description": "Understand the 28-agent hierarchical governance architecture and evaluation metrics.",
+    "nodeIds": [
+      "document:README.md",
+      "document:architecture.md"
+    ]
+  },
+  {
+    "order": 2,
+    "title": "Hierarchical Multi-Agent Governance",
+    "description": "Explore the executive, manager, and worker agent orchestration layers.",
+    "nodeIds": [
+      "file:backend/agents/__init__.py",
+      "file:backend/agents/agent_security_prompt.py",
+      "file:backend/agents/architect.py",
+      "file:backend/agents/coder.py"
+    ]
+  },
+  {
+    "order": 3,
+    "title": "Dynamic Model Router (NVIDIA NIM)",
+    "description": "Learn how the model router cuts task latency by 62% by dispatching right-sized models.",
+    "nodeIds": [
+      "file:backend/engines/model_router.py",
+      "file:backend/tests/test_model_router.py"
+    ]
+  },
+  {
+    "order": 4,
+    "title": "Enterprise Guardrails & AST Validation",
+    "description": "Inspect defense mechanisms preventing prompt injection, secret leakage, and hallucinated imports.",
+    "nodeIds": [
+      "document:SECURITY.md",
+      "file:backend/agents/agent_security_prompt.py",
+      "config:backend/benchmarks/security/tasks.json"
+    ]
+  },
+  {
+    "order": 5,
+    "title": "Memory Engine & State Synchronization",
+    "description": "Study hierarchical memory, task context retention, and cost tracking across agent cycles.",
+    "nodeIds": [
+      "document:memory.md",
+      "file:backend/engines/memory_engine.py",
+      "file:backend/memory/__init__.py"
+    ]
+  },
+  {
+    "order": 6,
+    "title": "FastAPI Backend & WebSocket Channels",
+    "description": "Review API endpoints, streaming telemetry, and AutoGen task execution triggers.",
+    "nodeIds": [
+      "file:backend/main.py"
+    ]
+  },
+  {
+    "order": 7,
+    "title": "React Frontend & Observability UI",
+    "description": "Explore the real-time operational dashboard for swarm inspection and human-in-the-loop controls.",
+    "nodeIds": [
+      "service:frontend/Dockerfile",
+      "config:deploy/cloudbuild-frontend.yaml",
+      "config:frontend/.env.production"
+    ]
+  },
+  {
+    "order": 8,
+    "title": "107-Task Benchmark & Resilience Testing",
+    "description": "Examine the 9-category benchmark test suite and vulnerability attack resilience reports.",
+    "nodeIds": [
+      "config:backend/reports/resilience_latest.json",
+      "document:backend/reports/resilience_latest.md",
+      "file:backend/scripts/resilience_tests.py"
+    ]
+  }
+]

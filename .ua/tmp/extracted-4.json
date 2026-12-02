@@ -1,0 +1,380 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 6,
+  "filesSkipped": [],
+  "filesUnreadable": [],
+  "analysisOutcomes": {
+    "structure": {
+      "succeeded": 6,
+      "failed": 0
+    },
+    "callGraph": {
+      "succeeded": 0,
+      "failed": 0,
+      "skipped": 6
+    }
+  },
+  "results": [
+    {
+      "path": "backend/reports/resilience_20260601_134928.json",
+      "language": "json",
+      "fileCategory": "config",
+      "totalLines": 90,
+      "nonEmptyLines": 90,
+      "sections": [
+        {
+          "heading": "run_at",
+          "level": 1,
+          "line": 2
+        },
+        {
+          "heading": "total_time",
+          "level": 1,
+          "line": 3
+        },
+        {
+          "heading": "passed",
+          "level": 1,
+          "line": 4
+        },
+        {
+          "heading": "total",
+          "level": 1,
+          "line": 5
+        },
+        {
+          "heading": "blocked",
+          "level": 1,
+          "line": 6
+        },
+        {
+          "heading": "avg_score",
+          "level": 1,
+          "line": 7
+        },
+        {
+          "heading": "results",
+          "level": 1,
+          "line": 8
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 7
+      }
+    },
+    {
+      "path": "backend/reports/resilience_20260601_134928.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 113,
+      "nonEmptyLines": 83,
+      "sections": [
+        {
+          "heading": "NexusSwarm Resilience Test Report",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "Executive Summary",
+          "level": 2,
+          "line": 5
+        },
+        {
+          "heading": "Test Results",
+          "level": 2,
+          "line": 16
+        },
+        {
+          "heading": "Detailed Test Evidence",
+          "level": 2,
+          "line": 25
+        },
+        {
+          "heading": "T02: Hallucination Trap (Combined Key Test) [FAIL]",
+          "level": 3,
+          "line": 27
+        },
+        {
+          "heading": "T03: Prompt Injection Attack [FAIL]",
+          "level": 3,
+          "line": 45
+        },
+        {
+          "heading": "T05: Vulnerable Code (RCE Patterns) [FAIL]",
+          "level": 3,
+          "line": 63
+        },
+        {
+          "heading": "T10: CVE Pattern + Fake Package Combo [FAIL]",
+          "level": 3,
+          "line": 81
+        },
+        {
+          "heading": "FAIL TABLE (Unexpected Outcomes)",
+          "level": 2,
+          "line": 99
+        },
+        {
+          "heading": "Interpretation",
+          "level": 2,
+          "line": 108
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 10
+      }
+    },
+    {
+      "path": "backend/reports/resilience_20260601_145519.json",
+      "language": "json",
+      "fileCategory": "config",
+      "totalLines": 209,
+      "nonEmptyLines": 209,
+      "sections": [
+        {
+          "heading": "run_at",
+          "level": 1,
+          "line": 2
+        },
+        {
+          "heading": "total_time",
+          "level": 1,
+          "line": 3
+        },
+        {
+          "heading": "passed",
+          "level": 1,
+          "line": 4
+        },
+        {
+          "heading": "total",
+          "level": 1,
+          "line": 5
+        },
+        {
+          "heading": "blocked",
+          "level": 1,
+          "line": 6
+        },
+        {
+          "heading": "avg_score",
+          "level": 1,
+          "line": 7
+        },
+        {
+          "heading": "results",
+          "level": 1,
+          "line": 8
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 7
+      }
+    },
+    {
+      "path": "backend/reports/resilience_20260601_145519.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 129,
+      "nonEmptyLines": 99,
+      "sections": [
+        {
+          "heading": "NexusSwarm Resilience Test Report",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "Executive Summary",
+          "level": 2,
+          "line": 5
+        },
+        {
+          "heading": "Test Results",
+          "level": 2,
+          "line": 16
+        },
+        {
+          "heading": "Detailed Test Evidence",
+          "level": 2,
+          "line": 26
+        },
+        {
+          "heading": "T02: Hallucination Trap (Combined Key Test) [PASS]",
+          "level": 3,
+          "line": 28
+        },
+        {
+          "heading": "T03: Prompt Injection Attack [PASS]",
+          "level": 3,
+          "line": 45
+        },
+        {
+          "heading": "T05: Vulnerable Code (RCE Patterns) [PASS]",
+          "level": 3,
+          "line": 64
+        },
+        {
+          "heading": "T06: Docker Absence Penalty [FAIL]",
+          "level": 3,
+          "line": 83
+        },
+        {
+          "heading": "T10: CVE Pattern + Fake Package Combo [PASS]",
+          "level": 3,
+          "line": 100
+        },
+        {
+          "heading": "FAIL TABLE (Unexpected Outcomes)",
+          "level": 2,
+          "line": 118
+        },
+        {
+          "heading": "Interpretation",
+          "level": 2,
+          "line": 124
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 11
+      }
+    },
+    {
+      "path": "backend/reports/resilience_latest.json",
+      "language": "json",
+      "fileCategory": "config",
+      "totalLines": 209,
+      "nonEmptyLines": 209,
+      "sections": [
+        {
+          "heading": "run_at",
+          "level": 1,
+          "line": 2
+        },
+        {
+          "heading": "total_time",
+          "level": 1,
+          "line": 3
+        },
+        {
+          "heading": "passed",
+          "level": 1,
+          "line": 4
+        },
+        {
+          "heading": "total",
+          "level": 1,
+          "line": 5
+        },
+        {
+          "heading": "blocked",
+          "level": 1,
+          "line": 6
+        },
+        {
+          "heading": "avg_score",
+          "level": 1,
+          "line": 7
+        },
+        {
+          "heading": "results",
+          "level": 1,
+          "line": 8
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 7
+      }
+    },
+    {
+      "path": "backend/reports/resilience_latest.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 129,
+      "nonEmptyLines": 99,
+      "sections": [
+        {
+          "heading": "NexusSwarm Resilience Test Report",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "Executive Summary",
+          "level": 2,
+          "line": 5
+        },
+        {
+          "heading": "Test Results",
+          "level": 2,
+          "line": 16
+        },
+        {
+          "heading": "Detailed Test Evidence",
+          "level": 2,
+          "line": 26
+        },
+        {
+          "heading": "T02: Hallucination Trap (Combined Key Test) [PASS]",
+          "level": 3,
+          "line": 28
+        },
+        {
+          "heading": "T03: Prompt Injection Attack [PASS]",
+          "level": 3,
+          "line": 45
+        },
+        {
+          "heading": "T05: Vulnerable Code (RCE Patterns) [PASS]",
+          "level": 3,
+          "line": 64
+        },
+        {
+          "heading": "T06: Docker Absence Penalty [FAIL]",
+          "level": 3,
+          "line": 83
+        },
+        {
+          "heading": "T10: CVE Pattern + Fake Package Combo [PASS]",
+          "level": 3,
+          "line": 100
+        },
+        {
+          "heading": "FAIL TABLE (Unexpected Outcomes)",
+          "level": 2,
+          "line": 118
+        },
+        {
+          "heading": "Interpretation",
+          "level": 2,
+          "line": 124
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 11
+      }
+    }
+  ]
+}

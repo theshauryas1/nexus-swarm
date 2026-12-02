@@ -1,0 +1,65 @@
+{
+  "nodes": [
+    {
+      "id": "document:brag-output/composition/AGENTS.md",
+      "type": "document",
+      "name": "AGENTS.md",
+      "filePath": "brag-output/composition/AGENTS.md",
+      "summary": "Documentation: Agents.",
+      "tags": [
+        "document",
+        "markdown"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:brag-output/composition/CLAUDE.md",
+      "type": "document",
+      "name": "CLAUDE.md",
+      "filePath": "brag-output/composition/CLAUDE.md",
+      "summary": "Documentation: Claude.",
+      "tags": [
+        "document",
+        "markdown"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "config:brag-output/composition/hyperframes.json",
+      "type": "config",
+      "name": "hyperframes.json",
+      "filePath": "brag-output/composition/hyperframes.json",
+      "summary": "Config hyperframes.json in NexusSwarm.",
+      "tags": [
+        "config",
+        "json"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:brag-output/composition/meta.json",
+      "type": "config",
+      "name": "meta.json",
+      "filePath": "brag-output/composition/meta.json",
+      "summary": "Config meta.json in NexusSwarm.",
+      "tags": [
+        "config",
+        "json"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:brag-output/composition/package.json",
+      "type": "config",
+      "name": "package.json",
+      "filePath": "brag-output/composition/package.json",
+      "summary": "Config package.json in NexusSwarm.",
+      "tags": [
+        "config",
+        "json"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": []
+}

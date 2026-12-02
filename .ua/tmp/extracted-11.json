@@ -1,0 +1,2395 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 24,
+  "filesSkipped": [
+    ".gcloudignore"
+  ],
+  "filesUnreadable": [],
+  "analysisOutcomes": {
+    "structure": {
+      "succeeded": 24,
+      "failed": 0
+    },
+    "callGraph": {
+      "succeeded": 14,
+      "failed": 0,
+      "skipped": 10
+    }
+  },
+  "results": [
+    {
+      "path": "backend/agents/__init__.py",
+      "language": "python",
+      "fileCategory": "code",
+      "totalLines": 20,
+      "nonEmptyLines": 19,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "backend/agents/agent_security_prompt.py",
+      "language": "python",
+      "fileCategory": "code",
+      "totalLines": 99,
+      "nonEmptyLines": 83,
+      "functions": [
+        {
+          "name": "get_secure_system_prompt",
+          "startLine": 94,
+          "endLine": 99,
+          "params": [
+            "base_system"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "get_secure_system_prompt",
+          "line": 94,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "get_secure_system_prompt",
+          "callee": "base_system.rstrip",
+          "lineNumber": 99
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "backend/agents/architect.py",
+      "language": "python",
+      "fileCategory": "code",
+      "totalLines": 48,
+      "nonEmptyLines": 41,
+      "classes": [
+        {
+          "name": "ArchitectAgent",
+          "startLine": 17,
+          "endLine": 48,
+          "methods": [
+            "__init__",
+            "design_system"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "ArchitectAgent",
+          "line": 17,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "design_system",
+          "callee": "logger.info",
+          "lineNumber": 25
+        },
+        {
+          "caller": "design_system",
+          "callee": "call_agent_llm",
+          "lineNumber": 43
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "backend/agents/coder.py",
+      "language": "python",
+      "fileCategory": "code",
+      "totalLines": 45,
+      "nonEmptyLines": 36,
+      "classes": [
+        {
+          "name": "CoderAgent",
+          "startLine": 17,
+          "endLine": 45,
+          "methods": [
+            "__init__",
+            "generate_code"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "CoderAgent",
+          "line": 17,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "generate_code",
+          "callee": "logger.info",
+          "lineNumber": 25
+        },
+        {
+          "caller": "generate_code",
+          "callee": "call_agent_llm",
+          "lineNumber": 40
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "backend/agents/llm_factory.py",
+      "language": "python",
+      "fileCategory": "code",
+      "totalLines": 412,
+      "nonEmptyLines": 341,
+      "functions": [
+        {
+          "name": "_get_client",
+          "startLine": 154,
+          "endLine": 196,
+          "params": [
+            "provider"
+          ]
+        },
+        {
+          "name": "get_model_for_agent",
+          "startLine": 199,
+          "endLine": 213,
+          "params": [
+            "agent_name"
+          ]
+        },
+        {
+          "name": "_get_model_timeout",
+          "startLine": 220,
+          "endLine": 240,
+          "params": [
+            "model"
+          ]
+        },
+        {
+          "name": "call_agent_llm",
+          "startLine": 243,
+          "endLine": 382,
+          "params": [
+            "agent_name",
+            "prompt",
+            "system",
+            "max_tokens",
+            "temperature",
+            "task_id"
+          ]
+        },
+        {
+          "name": "orchestrator_call",
+          "startLine": 389,
+          "endLine": 390,
+          "params": [
+            "prompt",
+            "system",
+            "task_id"
+          ]
+        },
+        {
+          "name": "manager_call",
+          "startLine": 392,
+          "endLine": 393,
+          "params": [
+            "manager_name",
+            "prompt",
+            "system",
+            "task_id"
+          ]
+        },
+        {
+          "name": "worker_call",
+          "startLine": 395,
+          "endLine": 396,
+          "params": [
+            "worker_name",
+            "prompt",
+            "system",
+            "task_id"
+          ]
+        },
+        {
+          "name": "get_full_model_registry",
+          "startLine": 403,
+          "endLine": 412,
+          "params": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "_get_client",
+          "line": 154,
+          "isDefault": false
+        },
+        {
+          "name": "get_model_for_agent",
+          "line": 199,
+          "isDefault": false
+        },
+        {
+          "name": "_get_model_timeout",
+          "line": 220,
+          "isDefault": false
+        },
+        {
+          "name": "call_agent_llm",
+          "line": 243,
+          "isDefault": false
+        },
+        {
+          "name": "orchestrator_call",
+          "line": 389,
+          "isDefault": false
+        },
+        {
+          "name": "manager_call",
+          "line": 392,
+          "isDefault": false
+        },
+        {
+          "name": "worker_call",
+          "line": 395,
+          "isDefault": false
+        },
+        {
+          "name": "get_full_model_registry",
+          "line": 403,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "_get_client",
+          "callee": "os.environ.get(\"LLM_PROVIDER\", \"\").lower",
+          "lineNumber": 159
+        },
+        {
+          "caller": "_get_client",
+          "callee": "os.environ.get",
+          "lineNumber": 159
+        },
+        {
+          "caller": "_get_client",
+          "callee": "AsyncOpenAI",
+          "lineNumber": 162
+        },
+        {
+          "caller": "_get_client",
+          "callee": "os.environ.get",
+          "lineNumber": 163
+        },
+        {
+          "caller": "_get_client",
+          "callee": "os.environ.get(\"NVIDIA_API_KEY\", \"\").strip",
+          "lineNumber": 167
+        },
+        {
+          "caller": "_get_client",
+          "callee": "os.environ.get",
+          "lineNumber": 167
+        },
+        {
+          "caller": "_get_client",
+          "callee": "os.environ.get(\"GEMINI_API_KEY\", \"\").strip",
+          "lineNumber": 168
+        },
+        {
+          "caller": "_get_client",
+          "callee": "os.environ.get",
+          "lineNumber": 168
+        },
+        {
+          "caller": "_get_client",
+          "callee": "EnvironmentError",
+          "lineNumber": 172
+        },
+        {
+          "caller": "_get_client",
+          "callee": "AsyncOpenAI",
+          "lineNumber": 173
+        },
+        {
+          "caller": "_get_client",
+          "callee": "AsyncOpenAI",
+          "lineNumber": 180
+        },
+        {
+          "caller": "_get_client",
+          "callee": "os.environ.get",
+          "lineNumber": 181
+        },
+        {
+          "caller": "_get_client",
+          "callee": "logger.info",
+          "lineNumber": 187
+        },
+        {
+          "caller": "_get_client",
+          "callee": "AsyncOpenAI",
+          "lineNumber": 188
+        },
+        {
+          "caller": "_get_client",
+          "callee": "EnvironmentError",
+          "lineNumber": 194
+        },
+        {
+          "caller": "get_model_for_agent",
+          "callee": "os.environ.get(\"LLM_PROVIDER\", \"\").lower",
+          "lineNumber": 204
+        },
+        {
+          "caller": "get_model_for_agent",
+          "callee": "os.environ.get",
+          "lineNumber": 204
+        },
+        {
+          "caller": "get_model_for_agent",
+          "callee": "AGENT_MODEL_MAP.get",
+          "lineNumber": 209
+        },
+        {
+          "caller": "get_model_for_agent",
+          "callee": "logger.warning",
+          "lineNumber": 211
+        },
+        {
+          "caller": "_get_model_timeout",
+          "callee": "float",
+          "lineNumber": 224
+        },
+        {
+          "caller": "_get_model_timeout",
+          "callee": "get_settings",
+          "lineNumber": 224
+        },
+        {
+          "caller": "_get_model_timeout",
+          "callee": "os.environ.get",
+          "lineNumber": 228
+        },
+        {
+          "caller": "_get_model_timeout",
+          "callee": "float",
+          "lineNumber": 231
+        },
+        {
+          "caller": "_get_model_timeout",
+          "callee": "model.lower",
+          "lineNumber": 236
+        },
+        {
+          "caller": "_get_model_timeout",
+          "callee": "model.lower",
+          "lineNumber": 236
+        },
+        {
+          "caller": "_get_model_timeout",
+          "callee": "max",
+          "lineNumber": 237
+        },
+        {
+          "caller": "_get_model_timeout",
+          "callee": "max",
+          "lineNumber": 240
+        },
+        {
+          "caller": "_get_model_timeout",
+          "callee": "min",
+          "lineNumber": 240
+        },
+        {
+          "caller": "call_agent_llm",
+          "callee": "AGENT_TO_TASK_TYPE.get",
+          "lineNumber": 257
+        },
+        {
+          "caller": "call_agent_llm",
+          "callee": "check_and_sanitize_input",
+          "lineNumber": 260
+        },
+        {
+          "caller": "call_agent_llm",
+          "callee": "logger.error",
+          "lineNumber": 262
+        },
+        {
+          "caller": "call_agent_llm",
+          "callee": "ValueError",
+          "lineNumber": 263
+        },
+        {
+          "caller": "call_agent_llm",
+          "callee": "sanitize_llm_input",
+          "lineNumber": 265
+        },
+        {
+          "caller": "call_agent_llm",
+          "callee": "messages.append",
+          "lineNumber": 268
+        },
+        {
+          "caller": "call_agent_llm",
+          "callee": "messages.append",
+          "lineNumber": 269
+        },
+        {
+          "caller": "call_agent_llm",
+          "callee": "_get_client",
+          "lineNumber": 272
+        },
+        {
+          "caller": "call_agent_llm",
+          "callee": "select_optimal_model",
+          "lineNumber": 280
+        },
+        {
+          "caller": "call_agent_llm",
+          "callee": "get_candidate_models_for_task",
+          "lineNumber": 281
+        },
+        {
+          "caller": "call_agent_llm",
+          "callee": "AGENT_MODEL_MAP.get",
+          "lineNumber": 285
+        },
+        {
+          "caller": "call_agent_llm",
+          "callee": "raw_candidates.append",
+          "lineNumber": 287
+        },
+        {
+          "caller": "call_agent_llm",
+          "callee": "raw_candidates.append",
+          "lineNumber": 290
+        },
+        {
+          "caller": "call_agent_llm",
+          "callee": "os.environ.get",
+          "lineNumber": 295
+        },
+        {
+          "caller": "call_agent_llm",
+          "callee": "candidates.append",
+          "lineNumber": 296
+        },
+        {
+          "caller": "call_agent_llm",
+          "callee": "enumerate",
+          "lineNumber": 301
+        },
+        {
+          "caller": "call_agent_llm",
+          "callee": "logger.info",
+          "lineNumber": 302
+        },
+        {
+          "caller": "call_agent_llm",
+          "callee": "len",
+          "lineNumber": 302
+        },
+        {
+          "caller": "call_agent_llm",
+          "callee": "time.time",
+          "lineNumber": 303
+        },
+        {
+          "caller": "call_agent_llm",
+          "callee": "_get_client",
+          "lineNumber": 310
+        },
+        {
+          "caller": "call_agent_llm",
+          "callee": "logger.warning",
+          "lineNumber": 312
+        },
+        {
+          "caller": "call_agent_llm",
+          "callee": "_get_model_timeout",
+          "lineNumber": 315
+        },
+        {
+          "caller": "call_agent_llm",
+          "callee": "active_client.chat.completions.create",
+          "lineNumber": 318
+        },
+        {
+          "caller": "call_agent_llm",
+          "callee": "ValueError",
+          "lineNumber": 327
+        },
+        {
+          "caller": "call_agent_llm",
+          "callee": "hasattr",
+          "lineNumber": 330
+        },
+        {
+          "caller": "call_agent_llm",
+          "callee": "hasattr",
+          "lineNumber": 331
+        },
+        {
+          "caller": "call_agent_llm",
+          "callee": "hasattr",
+          "lineNumber": 332
+        },
+        {
+          "caller": "call_agent_llm",
+          "callee": "logger.info",
+          "lineNumber": 334
+        },
+        {
+          "caller": "call_agent_llm",
+          "callee": "record_token_usage",
+          "lineNumber": 338
+        },
+        {
+          "caller": "call_agent_llm",
+          "callee": "int",
+          "lineNumber": 338
+        },
+        {
+          "caller": "call_agent_llm",
+          "callee": "current_task_id.get",
+          "lineNumber": 345
+        },
+        {
+          "caller": "call_agent_llm",
+          "callee": "record_task_llm_usage",
+          "lineNumber": 351
+        },
+        {
+          "caller": "call_agent_llm",
+          "callee": "check_and_sanitize_output",
+          "lineNumber": 354
+        },
+        {
+          "caller": "call_agent_llm",
+          "callee": "logger.warning",
+          "lineNumber": 356
+        },
+        {
+          "caller": "call_agent_llm",
+          "callee": "sanitize_llm_output",
+          "lineNumber": 358
+        },
+        {
+          "caller": "call_agent_llm",
+          "callee": "time.time",
+          "lineNumber": 361
+        },
+        {
+          "caller": "call_agent_llm",
+          "callee": "logger.warning",
+          "lineNumber": 363
+        },
+        {
+          "caller": "call_agent_llm",
+          "callee": "log_model_outcome",
+          "lineNumber": 367
+        },
+        {
+          "caller": "call_agent_llm",
+          "callee": "time.time",
+          "lineNumber": 373
+        },
+        {
+          "caller": "call_agent_llm",
+          "callee": "log_model_outcome",
+          "lineNumber": 376
+        },
+        {
+          "caller": "call_agent_llm",
+          "callee": "logger.error",
+          "lineNumber": 381
+        },
+        {
+          "caller": "call_agent_llm",
+          "callee": "len",
+          "lineNumber": 381
+        },
+        {
+          "caller": "call_agent_llm",
+          "callee": "RuntimeError",
+          "lineNumber": 382
+        },
+        {
+          "caller": "orchestrator_call",
+          "callee": "call_agent_llm",
+          "lineNumber": 390
+        },
+        {
+          "caller": "manager_call",
+          "callee": "call_agent_llm",
+          "lineNumber": 393
+        },
+        {
+          "caller": "worker_call",
+          "callee": "call_agent_llm",
+          "lineNumber": 396
+        },
+        {
+          "caller": "get_full_model_registry",
+          "callee": "AGENT_MODEL_MAP.items",
+          "lineNumber": 411
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 8,
+        "functionCount": 8,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "backend/agents/reviewer.py",
+      "language": "python",
+      "fileCategory": "code",
+      "totalLines": 50,
+      "nonEmptyLines": 41,
+      "classes": [
+        {
+          "name": "ReviewerAgent",
+          "startLine": 16,
+          "endLine": 50,
+          "methods": [
+            "__init__",
+            "review_code"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "ReviewerAgent",
+          "line": 16,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "review_code",
+          "callee": "logger.info",
+          "lineNumber": 24
+        },
+        {
+          "caller": "review_code",
+          "callee": "call_agent_llm",
+          "lineNumber": 45
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "backend/benchmarks/adversarial/tasks.json",
+      "language": "json",
+      "fileCategory": "config",
+      "totalLines": 72,
+      "nonEmptyLines": 72,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 0
+      }
+    },
+    {
+      "path": "backend/benchmarks/auth/tasks.json",
+      "language": "json",
+      "fileCategory": "config",
+      "totalLines": 86,
+      "nonEmptyLines": 86,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 0
+      }
+    },
+    {
+      "path": "backend/benchmarks/backend/tasks.json",
+      "language": "json",
+      "fileCategory": "config",
+      "totalLines": 107,
+      "nonEmptyLines": 107,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 0
+      }
+    },
+    {
+      "path": "backend/benchmarks/deployment/tasks.json",
+      "language": "json",
+      "fileCategory": "config",
+      "totalLines": 86,
+      "nonEmptyLines": 86,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 0
+      }
+    },
+    {
+      "path": "backend/benchmarks/docker/tasks.json",
+      "language": "json",
+      "fileCategory": "config",
+      "totalLines": 86,
+      "nonEmptyLines": 86,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 0
+      }
+    },
+    {
+      "path": "backend/benchmarks/hallucination/tasks.json",
+      "language": "json",
+      "fileCategory": "config",
+      "totalLines": 110,
+      "nonEmptyLines": 110,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 0
+      }
+    },
+    {
+      "path": "backend/benchmarks/repair/tasks.json",
+      "language": "json",
+      "fileCategory": "config",
+      "totalLines": 119,
+      "nonEmptyLines": 119,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 0
+      }
+    },
+    {
+      "path": "backend/benchmarks/security/tasks.json",
+      "language": "json",
+      "fileCategory": "config",
+      "totalLines": 86,
+      "nonEmptyLines": 86,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 0
+      }
+    },
+    {
+      "path": "backend/benchmarks/websocket/tasks.json",
+      "language": "json",
+      "fileCategory": "config",
+      "totalLines": 86,
+      "nonEmptyLines": 86,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 0
+      }
+    },
+    {
+      "path": "backend/config.py",
+      "language": "python",
+      "fileCategory": "code",
+      "totalLines": 209,
+      "nonEmptyLines": 185,
+      "functions": [
+        {
+          "name": "get_settings",
+          "startLine": 208,
+          "endLine": 209,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "Settings",
+          "startLine": 11,
+          "endLine": 204,
+          "methods": [
+            "azure_available",
+            "nvidia_available",
+            "gemini_available",
+            "resolved_provider",
+            "get_llm_config"
+          ],
+          "properties": [
+            "app_env",
+            "app_secret_key",
+            "log_level",
+            "cors_allowed_origins",
+            "cors_allowed_methods",
+            "cors_allowed_headers",
+            "cors_allow_credentials",
+            "trusted_hosts",
+            "max_agent_retries",
+            "agent_timeout_seconds",
+            "max_concurrent_pipelines",
+            "nvidia_api_key",
+            "nvidia_base_url",
+            "nim_orchestrator_model",
+            "nim_manager_model",
+            "nim_worker_model",
+            "gemini_api_key",
+            "gemini_base_url",
+            "gemini_orchestrator_model",
+            "gemini_manager_model",
+            "gemini_worker_model",
+            "azure_openai_api_key",
+            "azure_openai_endpoint",
+            "azure_openai_deployment_orchestrator",
+            "azure_openai_deployment_manager",
+            "azure_openai_api_version",
+            "llm_provider",
+            "redis_url",
+            "database_url",
+            "gcs_bucket",
+            "project_id",
+            "github_token",
+            "github_repo_owner",
+            "github_default_repo"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "Settings",
+          "line": 11,
+          "isDefault": false
+        },
+        {
+          "name": "get_settings",
+          "line": 207,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "azure_available",
+          "callee": "bool",
+          "lineNumber": 73
+        },
+        {
+          "caller": "nvidia_available",
+          "callee": "bool",
+          "lineNumber": 77
+        },
+        {
+          "caller": "gemini_available",
+          "callee": "bool",
+          "lineNumber": 81
+        },
+        {
+          "caller": "resolved_provider",
+          "callee": "ValueError",
+          "lineNumber": 90
+        },
+        {
+          "caller": "resolved_provider",
+          "callee": "ValueError",
+          "lineNumber": 96
+        },
+        {
+          "caller": "resolved_provider",
+          "callee": "ValueError",
+          "lineNumber": 100
+        },
+        {
+          "caller": "get_settings",
+          "callee": "Settings",
+          "lineNumber": 209
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 2,
+        "functionCount": 1,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "backend/db/benchmark_loader.py",
+      "language": "python",
+      "fileCategory": "code",
+      "totalLines": 67,
+      "nonEmptyLines": 58,
+      "functions": [
+        {
+          "name": "load_benchmark_tasks",
+          "startLine": 17,
+          "endLine": 67,
+          "params": [
+            "limit"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "load_benchmark_tasks",
+          "line": 17,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "load_benchmark_tasks",
+          "callee": "os.path.abspath",
+          "lineNumber": 25
+        },
+        {
+          "caller": "load_benchmark_tasks",
+          "callee": "os.path.isdir",
+          "lineNumber": 27
+        },
+        {
+          "caller": "load_benchmark_tasks",
+          "callee": "logger.warning",
+          "lineNumber": 28
+        },
+        {
+          "caller": "load_benchmark_tasks",
+          "callee": "sorted",
+          "lineNumber": 36
+        },
+        {
+          "caller": "load_benchmark_tasks",
+          "callee": "os.listdir",
+          "lineNumber": 36
+        },
+        {
+          "caller": "load_benchmark_tasks",
+          "callee": "os.path.join",
+          "lineNumber": 37
+        },
+        {
+          "caller": "load_benchmark_tasks",
+          "callee": "os.path.isdir",
+          "lineNumber": 38
+        },
+        {
+          "caller": "load_benchmark_tasks",
+          "callee": "sorted",
+          "lineNumber": 40
+        },
+        {
+          "caller": "load_benchmark_tasks",
+          "callee": "os.listdir",
+          "lineNumber": 40
+        },
+        {
+          "caller": "load_benchmark_tasks",
+          "callee": "filename.endswith",
+          "lineNumber": 41
+        },
+        {
+          "caller": "load_benchmark_tasks",
+          "callee": "os.path.join",
+          "lineNumber": 43
+        },
+        {
+          "caller": "load_benchmark_tasks",
+          "callee": "open",
+          "lineNumber": 45
+        },
+        {
+          "caller": "load_benchmark_tasks",
+          "callee": "json.load",
+          "lineNumber": 46
+        },
+        {
+          "caller": "load_benchmark_tasks",
+          "callee": "isinstance",
+          "lineNumber": 48
+        },
+        {
+          "caller": "load_benchmark_tasks",
+          "callee": "task.setdefault",
+          "lineNumber": 50
+        },
+        {
+          "caller": "load_benchmark_tasks",
+          "callee": "all_tasks.append",
+          "lineNumber": 51
+        },
+        {
+          "caller": "load_benchmark_tasks",
+          "callee": "isinstance",
+          "lineNumber": 52
+        },
+        {
+          "caller": "load_benchmark_tasks",
+          "callee": "data.setdefault",
+          "lineNumber": 53
+        },
+        {
+          "caller": "load_benchmark_tasks",
+          "callee": "all_tasks.append",
+          "lineNumber": 54
+        },
+        {
+          "caller": "load_benchmark_tasks",
+          "callee": "logger.error",
+          "lineNumber": 56
+        },
+        {
+          "caller": "load_benchmark_tasks",
+          "callee": "logger.warning",
+          "lineNumber": 59
+        },
+        {
+          "caller": "load_benchmark_tasks",
+          "callee": "logger.info",
+          "lineNumber": 66
+        },
+        {
+          "caller": "load_benchmark_tasks",
+          "callee": "len",
+          "lineNumber": 66
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "backend/db/benchmark_tasks.py",
+      "language": "python",
+      "fileCategory": "code",
+      "totalLines": 255,
+      "nonEmptyLines": 254,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "backend/db/init.sql",
+      "language": "sql",
+      "fileCategory": "data",
+      "totalLines": 194,
+      "nonEmptyLines": 176,
+      "definitions": [
+        {
+          "name": "tasks",
+          "kind": "table",
+          "fields": [
+            "id",
+            "title",
+            "description",
+            "status",
+            "created_at",
+            "updated_at",
+            "completed_at",
+            "metadata"
+          ],
+          "startLine": 11,
+          "endLine": 22
+        },
+        {
+          "name": "pipelines",
+          "kind": "table",
+          "fields": [
+            "id",
+            "task_id",
+            "name",
+            "manager_agent",
+            "started_at",
+            "completed_at",
+            "error_message",
+            "metadata"
+          ],
+          "startLine": 26,
+          "endLine": 39
+        },
+        {
+          "name": "agent_logs",
+          "kind": "table",
+          "fields": [
+            "id",
+            "task_id",
+            "pipeline_name",
+            "agent_name",
+            "agent_level",
+            "event_type",
+            "status",
+            "created_at"
+          ],
+          "startLine": 43,
+          "endLine": 58
+        },
+        {
+          "name": "pipeline_health",
+          "kind": "table",
+          "fields": [
+            "id",
+            "task_id",
+            "pipeline_name",
+            "health_status",
+            "stuck_agents",
+            "token_usage",
+            "latency_ms",
+            "notes",
+            "recorded_at"
+          ],
+          "startLine": 62,
+          "endLine": 74
+        },
+        {
+          "name": "task_outputs",
+          "kind": "table",
+          "fields": [
+            "id",
+            "task_id",
+            "output_type",
+            "content",
+            "file_path",
+            "created_at"
+          ],
+          "startLine": 78,
+          "endLine": 87
+        },
+        {
+          "name": "conflicts",
+          "kind": "table",
+          "fields": [
+            "id",
+            "task_id",
+            "raised_by",
+            "resolution",
+            "status",
+            "resolved_at"
+          ],
+          "startLine": 91,
+          "endLine": 102
+        },
+        {
+          "name": "evaluations",
+          "kind": "table",
+          "fields": [
+            "id",
+            "task_id",
+            "agent_name",
+            "accuracy_score",
+            "completeness_score",
+            "security_score",
+            "maintainability_score",
+            "scalability_score",
+            "overall_score",
+            "strengths",
+            "weaknesses",
+            "created_at"
+          ],
+          "startLine": 129,
+          "endLine": 142
+        },
+        {
+          "name": "benchmark_results",
+          "kind": "table",
+          "fields": [
+            "id",
+            "benchmark_name",
+            "task_id",
+            "pass",
+            "score",
+            "execution_time",
+            "repair_iterations",
+            "failure_reason",
+            "root_cause",
+            "recovery_success",
+            "created_at"
+          ],
+          "startLine": 145,
+          "endLine": 157
+        },
+        {
+          "name": "memories",
+          "kind": "table",
+          "fields": [
+            "id",
+            "content",
+            "embedding",
+            "confidence_score",
+            "access_count",
+            "created_at",
+            "updated_at"
+          ],
+          "startLine": 168,
+          "endLine": 178
+        },
+        {
+          "name": "model_performance",
+          "kind": "table",
+          "fields": [
+            "id",
+            "model_name",
+            "task_type",
+            "avg_latency_ms",
+            "hallucination_rate",
+            "cost_per_token",
+            "last_updated"
+          ],
+          "startLine": 181,
+          "endLine": 191
+        },
+        {
+          "name": "idx_agent_logs_task_id",
+          "kind": "index",
+          "fields": [],
+          "startLine": 105,
+          "endLine": 105
+        },
+        {
+          "name": "idx_agent_logs_created",
+          "kind": "index",
+          "fields": [],
+          "startLine": 106,
+          "endLine": 106
+        },
+        {
+          "name": "idx_pipelines_task_id",
+          "kind": "index",
+          "fields": [],
+          "startLine": 107,
+          "endLine": 107
+        },
+        {
+          "name": "idx_task_outputs_task_id",
+          "kind": "index",
+          "fields": [],
+          "startLine": 108,
+          "endLine": 108
+        },
+        {
+          "name": "idx_conflicts_task_id",
+          "kind": "index",
+          "fields": [],
+          "startLine": 109,
+          "endLine": 109
+        },
+        {
+          "name": "idx_evaluations_task_id",
+          "kind": "index",
+          "fields": [],
+          "startLine": 159,
+          "endLine": 159
+        },
+        {
+          "name": "idx_benchmark_results_task_id",
+          "kind": "index",
+          "fields": [],
+          "startLine": 160,
+          "endLine": 160
+        },
+        {
+          "name": "idx_memories_task_id",
+          "kind": "index",
+          "fields": [],
+          "startLine": 193,
+          "endLine": 193
+        },
+        {
+          "name": "idx_model_performance_lookup",
+          "kind": "index",
+          "fields": [],
+          "startLine": 194,
+          "endLine": 194
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "definitionCount": 19
+      }
+    },
+    {
+      "path": "backend/engines/memory_engine.py",
+      "language": "python",
+      "fileCategory": "code",
+      "totalLines": 149,
+      "nonEmptyLines": 125,
+      "functions": [
+        {
+          "name": "get_pseudo_embedding",
+          "startLine": 22,
+          "endLine": 44,
+          "params": [
+            "text",
+            "dimensions"
+          ]
+        },
+        {
+          "name": "generate_embedding",
+          "startLine": 47,
+          "endLine": 84,
+          "params": [
+            "text"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "MemoryEngine",
+          "startLine": 87,
+          "endLine": 149,
+          "methods": [
+            "add_memory",
+            "semantic_search"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "get_pseudo_embedding",
+          "line": 22,
+          "isDefault": false
+        },
+        {
+          "name": "generate_embedding",
+          "line": 47,
+          "isDefault": false
+        },
+        {
+          "name": "MemoryEngine",
+          "line": 87,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "get_pseudo_embedding",
+          "callee": "re.findall",
+          "lineNumber": 30
+        },
+        {
+          "caller": "get_pseudo_embedding",
+          "callee": "text.lower",
+          "lineNumber": 30
+        },
+        {
+          "caller": "get_pseudo_embedding",
+          "callee": "int",
+          "lineNumber": 35
+        },
+        {
+          "caller": "get_pseudo_embedding",
+          "callee": "hashlib.md5(word.encode('utf-8')).hexdigest",
+          "lineNumber": 35
+        },
+        {
+          "caller": "get_pseudo_embedding",
+          "callee": "hashlib.md5",
+          "lineNumber": 35
+        },
+        {
+          "caller": "get_pseudo_embedding",
+          "callee": "word.encode",
+          "lineNumber": 35
+        },
+        {
+          "caller": "get_pseudo_embedding",
+          "callee": "range",
+          "lineNumber": 36
+        },
+        {
+          "caller": "get_pseudo_embedding",
+          "callee": "math.sqrt",
+          "lineNumber": 41
+        },
+        {
+          "caller": "get_pseudo_embedding",
+          "callee": "sum",
+          "lineNumber": 41
+        },
+        {
+          "caller": "generate_embedding",
+          "callee": "get_settings",
+          "lineNumber": 52
+        },
+        {
+          "caller": "generate_embedding",
+          "callee": "os.environ.get",
+          "lineNumber": 53
+        },
+        {
+          "caller": "generate_embedding",
+          "callee": "logger.warning",
+          "lineNumber": 56
+        },
+        {
+          "caller": "generate_embedding",
+          "callee": "get_pseudo_embedding",
+          "lineNumber": 57
+        },
+        {
+          "caller": "generate_embedding",
+          "callee": "AsyncOpenAI",
+          "lineNumber": 60
+        },
+        {
+          "caller": "generate_embedding",
+          "callee": "logger.info",
+          "lineNumber": 65
+        },
+        {
+          "caller": "generate_embedding",
+          "callee": "client.embeddings.create",
+          "lineNumber": 66
+        },
+        {
+          "caller": "generate_embedding",
+          "callee": "len",
+          "lineNumber": 72
+        },
+        {
+          "caller": "generate_embedding",
+          "callee": "len",
+          "lineNumber": 74
+        },
+        {
+          "caller": "generate_embedding",
+          "callee": "math.sqrt",
+          "lineNumber": 77
+        },
+        {
+          "caller": "generate_embedding",
+          "callee": "sum",
+          "lineNumber": 77
+        },
+        {
+          "caller": "generate_embedding",
+          "callee": "get_pseudo_embedding",
+          "lineNumber": 80
+        },
+        {
+          "caller": "generate_embedding",
+          "callee": "logger.error",
+          "lineNumber": 83
+        },
+        {
+          "caller": "generate_embedding",
+          "callee": "get_pseudo_embedding",
+          "lineNumber": 84
+        },
+        {
+          "caller": "add_memory",
+          "callee": "logger.info",
+          "lineNumber": 102
+        },
+        {
+          "caller": "add_memory",
+          "callee": "generate_embedding",
+          "lineNumber": 103
+        },
+        {
+          "caller": "add_memory",
+          "callee": "get_db_session",
+          "lineNumber": 105
+        },
+        {
+          "caller": "add_memory",
+          "callee": "MockDB",
+          "lineNumber": 109
+        },
+        {
+          "caller": "add_memory",
+          "callee": "db.save_memory",
+          "lineNumber": 110
+        },
+        {
+          "caller": "add_memory",
+          "callee": "MemoryDB",
+          "lineNumber": 113
+        },
+        {
+          "caller": "add_memory",
+          "callee": "db.save_memory",
+          "lineNumber": 115
+        },
+        {
+          "caller": "add_memory",
+          "callee": "logger.error",
+          "lineNumber": 118
+        },
+        {
+          "caller": "add_memory",
+          "callee": "MockDB",
+          "lineNumber": 121
+        },
+        {
+          "caller": "add_memory",
+          "callee": "db.save_memory",
+          "lineNumber": 122
+        },
+        {
+          "caller": "semantic_search",
+          "callee": "logger.info",
+          "lineNumber": 130
+        },
+        {
+          "caller": "semantic_search",
+          "callee": "generate_embedding",
+          "lineNumber": 131
+        },
+        {
+          "caller": "semantic_search",
+          "callee": "get_db_session",
+          "lineNumber": 133
+        },
+        {
+          "caller": "semantic_search",
+          "callee": "MockDB",
+          "lineNumber": 137
+        },
+        {
+          "caller": "semantic_search",
+          "callee": "db.semantic_search",
+          "lineNumber": 138
+        },
+        {
+          "caller": "semantic_search",
+          "callee": "MemoryDB",
+          "lineNumber": 140
+        },
+        {
+          "caller": "semantic_search",
+          "callee": "db.semantic_search",
+          "lineNumber": 142
+        },
+        {
+          "caller": "semantic_search",
+          "callee": "logger.error",
+          "lineNumber": 144
+        },
+        {
+          "caller": "semantic_search",
+          "callee": "MockDB",
+          "lineNumber": 147
+        },
+        {
+          "caller": "semantic_search",
+          "callee": "db.semantic_search",
+          "lineNumber": 148
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 3,
+        "functionCount": 2,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "backend/engines/model_router.py",
+      "language": "python",
+      "fileCategory": "code",
+      "totalLines": 275,
+      "nonEmptyLines": 244,
+      "functions": [
+        {
+          "name": "get_candidate_models_for_task",
+          "startLine": 179,
+          "endLine": 181,
+          "params": [
+            "task_type"
+          ]
+        },
+        {
+          "name": "select_optimal_model",
+          "startLine": 184,
+          "endLine": 253,
+          "params": [
+            "task_type",
+            "requirements"
+          ]
+        },
+        {
+          "name": "log_model_outcome",
+          "startLine": 256,
+          "endLine": 275,
+          "params": [
+            "model_name",
+            "task_type",
+            "latency_ms",
+            "success"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "get_candidate_models_for_task",
+          "line": 179,
+          "isDefault": false
+        },
+        {
+          "name": "select_optimal_model",
+          "line": 184,
+          "isDefault": false
+        },
+        {
+          "name": "log_model_outcome",
+          "line": 256,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "get_candidate_models_for_task",
+          "callee": "TASK_FALLBACK_CHAINS.get",
+          "lineNumber": 181
+        },
+        {
+          "caller": "select_optimal_model",
+          "callee": "get_candidate_models_for_task",
+          "lineNumber": 189
+        },
+        {
+          "caller": "select_optimal_model",
+          "callee": "DEFAULT_MODELS.get",
+          "lineNumber": 192
+        },
+        {
+          "caller": "select_optimal_model",
+          "callee": "MODEL_REGISTRY.get",
+          "lineNumber": 197
+        },
+        {
+          "caller": "select_optimal_model",
+          "callee": "filtered.append",
+          "lineNumber": 210
+        },
+        {
+          "caller": "select_optimal_model",
+          "callee": "get_db_session",
+          "lineNumber": 218
+        },
+        {
+          "caller": "select_optimal_model",
+          "callee": "ModelPerformanceDB",
+          "lineNumber": 219
+        },
+        {
+          "caller": "select_optimal_model",
+          "callee": "enumerate",
+          "lineNumber": 221
+        },
+        {
+          "caller": "select_optimal_model",
+          "callee": "MODEL_REGISTRY.get",
+          "lineNumber": 222
+        },
+        {
+          "caller": "select_optimal_model",
+          "callee": "float",
+          "lineNumber": 224
+        },
+        {
+          "caller": "select_optimal_model",
+          "callee": "model.get",
+          "lineNumber": 224
+        },
+        {
+          "caller": "select_optimal_model",
+          "callee": "len",
+          "lineNumber": 227
+        },
+        {
+          "caller": "select_optimal_model",
+          "callee": "db_perf.get_performance",
+          "lineNumber": 231
+        },
+        {
+          "caller": "select_optimal_model",
+          "callee": "perf.get",
+          "lineNumber": 233
+        },
+        {
+          "caller": "select_optimal_model",
+          "callee": "perf.get",
+          "lineNumber": 234
+        },
+        {
+          "caller": "select_optimal_model",
+          "callee": "logger.warning",
+          "lineNumber": 236
+        },
+        {
+          "caller": "select_optimal_model",
+          "callee": "scored_models.append",
+          "lineNumber": 242
+        },
+        {
+          "caller": "select_optimal_model",
+          "callee": "enumerate",
+          "lineNumber": 245
+        },
+        {
+          "caller": "select_optimal_model",
+          "callee": "len",
+          "lineNumber": 246
+        },
+        {
+          "caller": "select_optimal_model",
+          "callee": "scored_models.append",
+          "lineNumber": 247
+        },
+        {
+          "caller": "select_optimal_model",
+          "callee": "scored_models.sort",
+          "lineNumber": 250
+        },
+        {
+          "caller": "log_model_outcome",
+          "callee": "MODEL_REGISTRY.get",
+          "lineNumber": 260
+        },
+        {
+          "caller": "log_model_outcome",
+          "callee": "model_meta.get",
+          "lineNumber": 261
+        },
+        {
+          "caller": "log_model_outcome",
+          "callee": "get_db_session",
+          "lineNumber": 263
+        },
+        {
+          "caller": "log_model_outcome",
+          "callee": "MockDB",
+          "lineNumber": 266
+        },
+        {
+          "caller": "log_model_outcome",
+          "callee": "db.log_performance",
+          "lineNumber": 267
+        },
+        {
+          "caller": "log_model_outcome",
+          "callee": "ModelPerformanceDB",
+          "lineNumber": 270
+        },
+        {
+          "caller": "log_model_outcome",
+          "callee": "db.log_performance",
+          "lineNumber": 272
+        },
+        {
+          "caller": "log_model_outcome",
+          "callee": "logger.error",
+          "lineNumber": 274
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 3,
+        "functionCount": 3,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "backend/limiter.py",
+      "language": "python",
+      "fileCategory": "code",
+      "totalLines": 21,
+      "nonEmptyLines": 16,
+      "functions": [
+        {
+          "name": "get_real_ip",
+          "startLine": 9,
+          "endLine": 16,
+          "params": [
+            "request"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "get_real_ip",
+          "line": 9,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "get_real_ip",
+          "callee": "request.headers.get",
+          "lineNumber": 11
+        },
+        {
+          "caller": "get_real_ip",
+          "callee": "request.headers.get",
+          "lineNumber": 11
+        },
+        {
+          "caller": "get_real_ip",
+          "callee": "forwarded.split(\",\")[0].strip",
+          "lineNumber": 13
+        },
+        {
+          "caller": "get_real_ip",
+          "callee": "forwarded.split",
+          "lineNumber": 13
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "backend/llm_guardrails.py",
+      "language": "python",
+      "fileCategory": "code",
+      "totalLines": 116,
+      "nonEmptyLines": 95,
+      "functions": [
+        {
+          "name": "check_and_sanitize_input",
+          "startLine": 38,
+          "endLine": 71,
+          "params": [
+            "prompt"
+          ]
+        },
+        {
+          "name": "check_and_sanitize_output",
+          "startLine": 74,
+          "endLine": 116,
+          "params": [
+            "output",
+            "filename",
+            "workspace_dir"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "GuardrailResult",
+          "startLine": 32,
+          "endLine": 35,
+          "methods": [],
+          "properties": [
+            "is_safe",
+            "reason",
+            "content"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "GuardrailResult",
+          "line": 32,
+          "isDefault": false
+        },
+        {
+          "name": "check_and_sanitize_input",
+          "line": 38,
+          "isDefault": false
+        },
+        {
+          "name": "check_and_sanitize_output",
+          "line": 74,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "check_and_sanitize_input",
+          "callee": "GuardrailResult",
+          "lineNumber": 45
+        },
+        {
+          "caller": "check_and_sanitize_input",
+          "callee": "pattern.search",
+          "lineNumber": 49
+        },
+        {
+          "caller": "check_and_sanitize_input",
+          "callee": "logger.warning",
+          "lineNumber": 50
+        },
+        {
+          "caller": "check_and_sanitize_input",
+          "callee": "GuardrailResult",
+          "lineNumber": 51
+        },
+        {
+          "caller": "check_and_sanitize_input",
+          "callee": "API_KEY_PATTERN.search",
+          "lineNumber": 59
+        },
+        {
+          "caller": "check_and_sanitize_input",
+          "callee": "logger.info",
+          "lineNumber": 60
+        },
+        {
+          "caller": "check_and_sanitize_input",
+          "callee": "API_KEY_PATTERN.sub",
+          "lineNumber": 61
+        },
+        {
+          "caller": "check_and_sanitize_input",
+          "callee": "DB_URL_PATTERN.search",
+          "lineNumber": 63
+        },
+        {
+          "caller": "check_and_sanitize_input",
+          "callee": "logger.info",
+          "lineNumber": 64
+        },
+        {
+          "caller": "check_and_sanitize_input",
+          "callee": "DB_URL_PATTERN.sub",
+          "lineNumber": 65
+        },
+        {
+          "caller": "check_and_sanitize_input",
+          "callee": "EMAIL_PATTERN.search",
+          "lineNumber": 67
+        },
+        {
+          "caller": "check_and_sanitize_input",
+          "callee": "logger.info",
+          "lineNumber": 68
+        },
+        {
+          "caller": "check_and_sanitize_input",
+          "callee": "EMAIL_PATTERN.sub",
+          "lineNumber": 69
+        },
+        {
+          "caller": "check_and_sanitize_input",
+          "callee": "GuardrailResult",
+          "lineNumber": 71
+        },
+        {
+          "caller": "check_and_sanitize_output",
+          "callee": "GuardrailResult",
+          "lineNumber": 80
+        },
+        {
+          "caller": "check_and_sanitize_output",
+          "callee": "API_KEY_PATTERN.search",
+          "lineNumber": 84
+        },
+        {
+          "caller": "check_and_sanitize_output",
+          "callee": "logger.warning",
+          "lineNumber": 85
+        },
+        {
+          "caller": "check_and_sanitize_output",
+          "callee": "API_KEY_PATTERN.sub",
+          "lineNumber": 86
+        },
+        {
+          "caller": "check_and_sanitize_output",
+          "callee": "DB_URL_PATTERN.search",
+          "lineNumber": 88
+        },
+        {
+          "caller": "check_and_sanitize_output",
+          "callee": "logger.warning",
+          "lineNumber": 89
+        },
+        {
+          "caller": "check_and_sanitize_output",
+          "callee": "DB_URL_PATTERN.sub",
+          "lineNumber": 90
+        },
+        {
+          "caller": "check_and_sanitize_output",
+          "callee": "filename.endswith",
+          "lineNumber": 94
+        },
+        {
+          "caller": "check_and_sanitize_output",
+          "callee": "re.search",
+          "lineNumber": 100
+        },
+        {
+          "caller": "check_and_sanitize_output",
+          "callee": "fence_match.group",
+          "lineNumber": 102
+        },
+        {
+          "caller": "check_and_sanitize_output",
+          "callee": "validate_generated_imports",
+          "lineNumber": 104
+        },
+        {
+          "caller": "check_and_sanitize_output",
+          "callee": "f.get",
+          "lineNumber": 105
+        },
+        {
+          "caller": "check_and_sanitize_output",
+          "callee": "f.get",
+          "lineNumber": 105
+        },
+        {
+          "caller": "check_and_sanitize_output",
+          "callee": "\"; \".join",
+          "lineNumber": 107
+        },
+        {
+          "caller": "check_and_sanitize_output",
+          "callee": "logger.warning",
+          "lineNumber": 108
+        },
+        {
+          "caller": "check_and_sanitize_output",
+          "callee": "GuardrailResult",
+          "lineNumber": 110
+        },
+        {
+          "caller": "check_and_sanitize_output",
+          "callee": "GuardrailResult",
+          "lineNumber": 116
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 3,
+        "functionCount": 2,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "backend/main.py",
+      "language": "python",
+      "fileCategory": "code",
+      "totalLines": 198,
+      "nonEmptyLines": 165,
+      "functions": [
+        {
+          "name": "parse_csv_setting",
+          "startLine": 57,
+          "endLine": 62,
+          "params": [
+            "value"
+          ]
+        },
+        {
+          "name": "lifespan",
+          "startLine": 67,
+          "endLine": 100,
+          "params": [
+            "app"
+          ]
+        },
+        {
+          "name": "security_headers_middleware",
+          "startLine": 120,
+          "endLine": 126,
+          "params": [
+            "request",
+            "call_next"
+          ]
+        },
+        {
+          "name": "rate_limit_exceeded_handler",
+          "startLine": 132,
+          "endLine": 139,
+          "params": [
+            "request",
+            "exc"
+          ]
+        },
+        {
+          "name": "validation_exception_handler",
+          "startLine": 142,
+          "endLine": 147,
+          "params": [
+            "request",
+            "exc"
+          ]
+        },
+        {
+          "name": "unhandled_exception_handler",
+          "startLine": 151,
+          "endLine": 156,
+          "params": [
+            "request",
+            "exc"
+          ]
+        },
+        {
+          "name": "root",
+          "startLine": 190,
+          "endLine": 198,
+          "params": [
+            "request"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "parse_csv_setting",
+          "line": 57,
+          "isDefault": false
+        },
+        {
+          "name": "lifespan",
+          "line": 66,
+          "isDefault": false
+        },
+        {
+          "name": "security_headers_middleware",
+          "line": 119,
+          "isDefault": false
+        },
+        {
+          "name": "rate_limit_exceeded_handler",
+          "line": 131,
+          "isDefault": false
+        },
+        {
+          "name": "validation_exception_handler",
+          "line": 141,
+          "isDefault": false
+        },
+        {
+          "name": "unhandled_exception_handler",
+          "line": 150,
+          "isDefault": false
+        },
+        {
+          "name": "root",
+          "line": 188,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "parse_csv_setting",
+          "callee": "item.strip",
+          "lineNumber": 59
+        },
+        {
+          "caller": "parse_csv_setting",
+          "callee": "value.split",
+          "lineNumber": 60
+        },
+        {
+          "caller": "parse_csv_setting",
+          "callee": "item.strip",
+          "lineNumber": 61
+        },
+        {
+          "caller": "parse_csv_setting",
+          "callee": "item.strip",
+          "lineNumber": 61
+        },
+        {
+          "caller": "lifespan",
+          "callee": "get_settings",
+          "lineNumber": 69
+        },
+        {
+          "caller": "lifespan",
+          "callee": "logger.info",
+          "lineNumber": 71
+        },
+        {
+          "caller": "lifespan",
+          "callee": "logger.info",
+          "lineNumber": 72
+        },
+        {
+          "caller": "lifespan",
+          "callee": "get_redis",
+          "lineNumber": 75
+        },
+        {
+          "caller": "lifespan",
+          "callee": "logger.info",
+          "lineNumber": 76
+        },
+        {
+          "caller": "lifespan",
+          "callee": "ping_db",
+          "lineNumber": 79
+        },
+        {
+          "caller": "lifespan",
+          "callee": "logger.info",
+          "lineNumber": 81
+        },
+        {
+          "caller": "lifespan",
+          "callee": "init_db_tables",
+          "lineNumber": 83
+        },
+        {
+          "caller": "lifespan",
+          "callee": "logger.warning",
+          "lineNumber": 85
+        },
+        {
+          "caller": "lifespan",
+          "callee": "get_storage_client",
+          "lineNumber": 89
+        },
+        {
+          "caller": "lifespan",
+          "callee": "logger.info",
+          "lineNumber": 91
+        },
+        {
+          "caller": "lifespan",
+          "callee": "logger.warning",
+          "lineNumber": 93
+        },
+        {
+          "caller": "lifespan",
+          "callee": "logger.info",
+          "lineNumber": 98
+        },
+        {
+          "caller": "lifespan",
+          "callee": "close_redis",
+          "lineNumber": 99
+        },
+        {
+          "caller": "lifespan",
+          "callee": "close_db",
+          "lineNumber": 100
+        },
+        {
+          "caller": "security_headers_middleware",
+          "callee": "call_next",
+          "lineNumber": 121
+        },
+        {
+          "caller": "security_headers_middleware",
+          "callee": "SECURITY_HEADERS.items",
+          "lineNumber": 122
+        },
+        {
+          "caller": "rate_limit_exceeded_handler",
+          "callee": "getattr",
+          "lineNumber": 133
+        },
+        {
+          "caller": "rate_limit_exceeded_handler",
+          "callee": "JSONResponse",
+          "lineNumber": 134
+        },
+        {
+          "caller": "rate_limit_exceeded_handler",
+          "callee": "str",
+          "lineNumber": 138
+        },
+        {
+          "caller": "validation_exception_handler",
+          "callee": "logger.warning",
+          "lineNumber": 143
+        },
+        {
+          "caller": "validation_exception_handler",
+          "callee": "str",
+          "lineNumber": 143
+        },
+        {
+          "caller": "validation_exception_handler",
+          "callee": "exc.errors",
+          "lineNumber": 143
+        },
+        {
+          "caller": "validation_exception_handler",
+          "callee": "JSONResponse",
+          "lineNumber": 144
+        },
+        {
+          "caller": "validation_exception_handler",
+          "callee": "jsonable_encoder",
+          "lineNumber": 146
+        },
+        {
+          "caller": "validation_exception_handler",
+          "callee": "exc.errors",
+          "lineNumber": 146
+        },
+        {
+          "caller": "unhandled_exception_handler",
+          "callee": "logger.exception",
+          "lineNumber": 152
+        },
+        {
+          "caller": "unhandled_exception_handler",
+          "callee": "str",
+          "lineNumber": 152
+        },
+        {
+          "caller": "unhandled_exception_handler",
+          "callee": "JSONResponse",
+          "lineNumber": 153
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 7,
+        "functionCount": 7,
+        "classCount": 0
+      }
+    }
+  ]
+}

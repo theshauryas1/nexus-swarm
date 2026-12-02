@@ -1,139 +1,101 @@
-# Developer Onboarding Guide
+# NexusSwarm v2 Developer Onboarding Guide
 
-Welcome to the **NexusSwarm v2** workspace! This guide walks you through setting up your local development environment, running tests, launching services via Docker, and executing benchmark scripts.
-
----
-
-## 1. Local Development Setup
-
-### 1.1. System Requirements
-- **Python**: Version 3.11 recommended.
-- **Node.js**: Version 18+ and npm installed.
-- **Docker Desktop**: Required to run database (PostgreSQL), cache (Redis), and local LLM (Ollama) infrastructure containerized.
-- **API Keys**: Access key for **NVIDIA NIM** (`NVIDIA_API_KEY`) or **Azure OpenAI** (`AZURE_OPENAI_API_KEY`) to enable live agent runs.
-
-### 1.2. Backend Installation
-1. Navigate to the project directory:
-   ```bash
-   cd nexus-swarm
-   ```
-2. Create and activate a Python virtual environment:
-   ```bash
-   python -m venv .venv
-   # Windows (PowerShell):
-   .\.venv\Scripts\Activate.ps1
-   # macOS/Linux:
-   source .venv/bin/activate
-   ```
-3. Install the dependencies:
-   ```bash
-   pip install -r backend/requirements.txt
-   ```
-4. Copy the environment template and configure your keys:
-   ```bash
-   cp .env.example .env
-   ```
-   Edit `.env` to supply:
-   - `NVIDIA_API_KEY` (if using NVIDIA NIM)
-   - `AZURE_OPENAI_API_KEY` + `AZURE_OPENAI_ENDPOINT` (if using Azure OpenAI)
-   - `LLM_PROVIDER="auto"` (routes dynamically between available endpoints)
-5. Start the FastAPI development server:
-   ```bash
-   uvicorn backend.main:app --host 127.0.0.1 --port 8000 --reload
-   ```
-   The interactive Swagger documentation will be available at `http://localhost:8000/docs`.
-
-### 1.3. Frontend Installation
-1. Open a new terminal window and navigate to the frontend folder:
-   ```bash
-   cd frontend
-   ```
-2. Install Node packages:
-   ```bash
-   npm install
-   ```
-3. Run the development server:
-   ```bash
-   npm run dev
-   ```
-   The dashboard UI will be live at `http://localhost:3000`.
+Welcome to **NexusSwarm v2** — a hierarchical multi-agent governance and AI engineering operating system mirroring enterprise engineering divisions, automating software development from requirements through deployment with 28 agents, AST guardrails, and dynamic model routing.
 
 ---
 
-## 2. Docker Compose Environment (All-in-One)
+## 🏛️ Project Overview
 
-To spin up the entire system including PostgreSQL, Redis, Frontend, and Backend with hot-reloading:
+- **Primary Languages**: Python, TypeScript, JavaScript, Dockerfile, YAML, Markdown
+- **Core Frameworks**: Microsoft AutoGen, FastAPI, React, NVIDIA NIM, Pytest
+- **Infrastructure**: Docker Compose, Nginx, GCP Cloud Run deployment
+- **Key Breakthroughs**:
+  - **62% Latency Reduction** via dynamic model routing across NVIDIA NIM endpoints.
+  - **Zero Import Hallucinations** enforced by runtime AST static parsing.
+  - **Self-Healing QA Loop** with automated Pytest tracebacks triaged by QAManager and patched by CoderAgent.
+
+---
+
+## 🏗️ Architecture Layers
+
+NexusSwarm is organized into 8 distinct architectural layers:
+
+1. **Multi-Agent Governance & Engines (`layer:governance`)**:
+   Executive, Manager, and Worker tiers coordinating Planning, Engineering, QA, Security, Reliability, and DevOps.
+2. **Backend API & Services (`layer:api`)**:
+   FastAPI HTTP endpoints, WebSocket telemetry channels, database ORM schemas, and core services.
+3. **Frontend Web Application (`layer:frontend`)**:
+   React client interface, real-time agent hierarchy graph visualization, live terminal stream, and token spend telemetry.
+4. **Evaluation & Test Benchmark Suite (`layer:testing`)**:
+   107-task, 9-category benchmark suite (`adversarial`, `hallucination`, `security`, `repair`, `auth`, `backend`, `docker`, `deployment`, `websocket`) and live attack resilience runners.
+5. **Benchmark & Resilience Reports (`layer:reports`)**:
+   JSON and markdown evaluation audit logs, vulnerability test traces, and latency benchmarks.
+6. **Documentation & Architecture Specs (`layer:documentation`)**:
+   System design, memory engine specifications, API contracts, and security rules (`architecture.md`, `api.md`, `memory.md`, `CONTEXT.md`).
+7. **Infrastructure & Deployment (`layer:infrastructure`)**:
+   Multi-container orchestration (`docker-compose.yml`, `backend/Dockerfile`, `frontend/Dockerfile`), Nginx reverse proxy configs, and Cloud Run deploy scripts.
+8. **Launch Media & Visual Assets (`layer:brag`)**:
+   Hyperframes project video launch compositions and asset pipelines.
+
+---
+
+## 🔑 Key Concepts & Mental Models
+
+- **Hierarchical Governance**: Agents do not talk in an unconstrained free-for-all. Strict organizational tiers (Executive → Manager → Worker) govern requirements, code synthesis, testing, and deployment.
+- **Dynamic Model Router**: Avoids bottlenecking all agent steps on a monolithic LLM. Lightweight tasks use faster models (e.g., `nemotron-3-nano-30b`), while high-complexity synthesis routes to larger models (e.g., `nemotron-3-super-120b`).
+- **AST Guardrail Defense**: Generated Python code is parsed into an Abstract Syntax Tree before execution to detect and reject hallucinated package imports and malicious payloads.
+- **Memory Engine & Cost Tracking**: Manages hierarchical session memory, cross-agent context sharing, and real-time dollar/token spend tracking.
+
+---
+
+## 🗺️ Guided Learning Tour
+
+Follow these 8 steps to master the NexusSwarm codebase:
+
+1. **NexusSwarm Architecture & Overview**:
+   Read `README.md` and `architecture.md` to grasp the 28-agent organizational chart and 107-task benchmark.
+2. **Hierarchical Multi-Agent Governance**:
+   Inspect `backend/engines/memory_engine.py` and `backend/engines/` to see how agent turns and executive directives are dispatched.
+3. **Dynamic Model Router (NVIDIA NIM)**:
+   Study `backend/tests/test_model_router.py` to examine how task difficulty is classified and models are assigned.
+4. **Enterprise Guardrails & AST Validation**:
+   Review the security guardrails and AST import validation logic blocking prompt injections and hallucinated packages.
+5. **Memory Engine & State Synchronization**:
+   Check `backend/memory/cost_tracker.py` and `memory.md` to see context window management and cost tracking.
+6. **FastAPI Backend & WebSocket Channels**:
+   Review `backend/` HTTP routers and streaming WebSocket connections pushing real-time telemetry.
+7. **React Frontend & Observability UI**:
+   Explore `frontend/src/` to see how the swarm hierarchy and real-time agent thought streams are rendered.
+8. **107-Task Benchmark & Resilience Testing**:
+   Inspect `backend/tests/` and `backend/reports/` to run and evaluate automated benchmark cycles.
+
+---
+
+## ⚠️ Complexity Hotspots
+
+| Component | Complexity | Key Responsibilities |
+| :--- | :--- | :--- |
+| `backend/engines/memory_engine.py` | **Complex** | Agent state synchronization, hierarchical memory retention, and context compression |
+| `backend/tests/test_model_router.py` | **Complex** | Model routing heuristics, latency benchmarks, and fallback strategies |
+| `frontend/src/App.tsx` | **Complex** | Real-time WebSocket subscriptions, agent node layout, and state orchestration |
+| `backend/memory/cost_tracker.py` | **Moderate** | Token budgeting, model rate tracking, and cost calculation |
+
+---
+
+## 🚀 Running NexusSwarm Locally
 
 ```bash
-docker compose up --build
+# 1. Environment configuration
+cp .env.example .env
+
+# 2. Launch with Docker Compose (Backend, Frontend, Nginx)
+docker compose up --build -d
+
+# 3. Access local endpoints
+# Frontend Dashboard: http://localhost:3000
+# Backend FastAPI API: http://localhost:8000/docs
+# Telemetry Stream:   ws://localhost:8000/ws/telemetry
+
+# 4. Run automated test benchmarks
+pytest backend/tests/ -v
 ```
-
-**Services Mapping**:
-- Frontend Dashboard: `http://localhost:3000`
-- Backend API Gateway: `http://localhost:8000`
-- Nginx Proxy: `http://localhost:80`
-
----
-
-## 3. Validation & Testing
-
-### 3.1. Running the Test Suite
-Ensure your virtual environment is active, then run:
-```bash
-cd backend
-pytest -v
-```
-This will run the entire suite of agent routing, database, and token budget tests.
-
-### 3.2. Running Script Utilities
-The project includes specialized development scripts located in [backend/scripts](file:///c:/hack/backend/scripts/):
-
-- **Test NIM Pipeline**: Verifies that your NVIDIA NIM API key is working and model endpoints are reachable:
-  ```bash
-  python backend/scripts/test_nim_pipeline.py
-  ```
-- **Run SuperAuth Test**: Audits Google authentication integration and role mapping checks:
-  ```bash
-  python backend/scripts/run_superauth_test.py
-  ```
-- **Execute Agent Benchmarks**: Measures agent decomposition latency, token consumption, and success rates:
-  ```bash
-  python backend/scripts/run_benchmarks.py
-  ```
-- **Audit Dependencies**: Analyzes packages for vulnerabilities and security scans:
-  ```bash
-  python backend/scripts/audit_deps.py
-  ```
-- **Sanitize Workspace**: Clears temporary code file outputs from the sandboxed environment:
-  ```bash
-  python backend/scripts/sanitize_workspace.py
-  ```
-
----
-
-## 4. Google Cloud Deployments (Cloud Run + Cloud Build)
-
-NexusSwarm provides full Cloud Build CI/CD automation to deploy directly to Google Cloud Platform:
-
-### 4.1. Automated Provisioning
-Provision Cloud SQL, Secret Manager, GCS bucket, and Artifact Registry:
-```bash
-./deploy/setup.sh
-```
-
-### 4.2. Cloud Build Deployment Commands
-- **Deploy Complete Application (Frontend + Backend)**:
-  ```bash
-  gcloud builds submit --config=deploy/cloudbuild.yaml
-  ```
-- **Deploy Backend Service only**:
-  ```bash
-  gcloud builds submit --config=deploy/cloudbuild-backend.yaml
-  ```
-- **Deploy Frontend Dashboard only**:
-  ```bash
-  gcloud builds submit --config=deploy/cloudbuild-frontend.yaml
-  ```
-
-For full architecture details, environment variables, and troubleshooting, see **[deploy/README.md](file:///c:/hack/deploy/README.md)** and **[docs/DEPLOYMENT_GUIDE.md](file:///c:/hack/docs/DEPLOYMENT_GUIDE.md)**.
-

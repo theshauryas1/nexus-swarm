@@ -1,0 +1,1098 @@
+{
+  "nodes": [
+    {
+      "id": "file:backend/agents/__init__.py",
+      "type": "file",
+      "name": "__init__.py",
+      "filePath": "backend/agents/__init__.py",
+      "summary": "NexusSwarm agents package.",
+      "tags": [
+        "file",
+        "python",
+        "backend",
+        "agentic"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/agents/agent_security_prompt.py",
+      "type": "file",
+      "name": "agent_security_prompt.py",
+      "filePath": "backend/agents/agent_security_prompt.py",
+      "summary": "agent_security_prompt.py \u2014 Security System Prompt for Agent-Generated Code",
+      "tags": [
+        "file",
+        "python",
+        "backend",
+        "agentic"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/agents/agent_security_prompt.py:get_secure_system_prompt",
+      "type": "function",
+      "name": "get_secure_system_prompt",
+      "filePath": "backend/agents/agent_security_prompt.py",
+      "lineRange": [
+        94,
+        99
+      ],
+      "summary": "Function get_secure_system_prompt implemented in agent_security_prompt.py.",
+      "tags": [
+        "function",
+        "python",
+        "agent-security-prompt"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/agents/architect.py",
+      "type": "file",
+      "name": "architect.py",
+      "filePath": "backend/agents/architect.py",
+      "summary": "architect.py \u2014 Architect Agent Implementation",
+      "tags": [
+        "file",
+        "python",
+        "backend",
+        "agentic"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:backend/agents/architect.py:ArchitectAgent",
+      "type": "class",
+      "name": "ArchitectAgent",
+      "filePath": "backend/agents/architect.py",
+      "lineRange": [
+        17,
+        48
+      ],
+      "summary": "Class ArchitectAgent implementing core architecture in architect.py.",
+      "tags": [
+        "class",
+        "python",
+        "architect"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:backend/agents/coder.py",
+      "type": "file",
+      "name": "coder.py",
+      "filePath": "backend/agents/coder.py",
+      "summary": "coder.py \u2014 Coder Agent Implementation",
+      "tags": [
+        "file",
+        "python",
+        "backend",
+        "agentic"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:backend/agents/coder.py:CoderAgent",
+      "type": "class",
+      "name": "CoderAgent",
+      "filePath": "backend/agents/coder.py",
+      "lineRange": [
+        17,
+        45
+      ],
+      "summary": "Class CoderAgent implementing core architecture in coder.py.",
+      "tags": [
+        "class",
+        "python",
+        "coder"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:backend/agents/llm_factory.py",
+      "type": "file",
+      "name": "llm_factory.py",
+      "filePath": "backend/agents/llm_factory.py",
+      "summary": "llm_factory.py \u2014 NexusSwarm LLM Provider & Dynamic Fallback Execution Engine",
+      "tags": [
+        "file",
+        "python",
+        "backend",
+        "agentic"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:backend/agents/llm_factory.py:_get_client",
+      "type": "function",
+      "name": "_get_client",
+      "filePath": "backend/agents/llm_factory.py",
+      "lineRange": [
+        154,
+        196
+      ],
+      "summary": "Function _get_client implemented in llm_factory.py.",
+      "tags": [
+        "function",
+        "python",
+        "llm-factory"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/agents/llm_factory.py:get_model_for_agent",
+      "type": "function",
+      "name": "get_model_for_agent",
+      "filePath": "backend/agents/llm_factory.py",
+      "lineRange": [
+        199,
+        213
+      ],
+      "summary": "Function get_model_for_agent implemented in llm_factory.py.",
+      "tags": [
+        "function",
+        "python",
+        "llm-factory"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/agents/llm_factory.py:_get_model_timeout",
+      "type": "function",
+      "name": "_get_model_timeout",
+      "filePath": "backend/agents/llm_factory.py",
+      "lineRange": [
+        220,
+        240
+      ],
+      "summary": "Function _get_model_timeout implemented in llm_factory.py.",
+      "tags": [
+        "function",
+        "python",
+        "llm-factory"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/agents/llm_factory.py:call_agent_llm",
+      "type": "function",
+      "name": "call_agent_llm",
+      "filePath": "backend/agents/llm_factory.py",
+      "lineRange": [
+        243,
+        382
+      ],
+      "summary": "Function call_agent_llm implemented in llm_factory.py.",
+      "tags": [
+        "function",
+        "python",
+        "llm-factory"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/agents/llm_factory.py:orchestrator_call",
+      "type": "function",
+      "name": "orchestrator_call",
+      "filePath": "backend/agents/llm_factory.py",
+      "lineRange": [
+        389,
+        390
+      ],
+      "summary": "Function orchestrator_call implemented in llm_factory.py.",
+      "tags": [
+        "function",
+        "python",
+        "llm-factory"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/agents/llm_factory.py:manager_call",
+      "type": "function",
+      "name": "manager_call",
+      "filePath": "backend/agents/llm_factory.py",
+      "lineRange": [
+        392,
+        393
+      ],
+      "summary": "Function manager_call implemented in llm_factory.py.",
+      "tags": [
+        "function",
+        "python",
+        "llm-factory"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/agents/llm_factory.py:worker_call",
+      "type": "function",
+      "name": "worker_call",
+      "filePath": "backend/agents/llm_factory.py",
+      "lineRange": [
+        395,
+        396
+      ],
+      "summary": "Function worker_call implemented in llm_factory.py.",
+      "tags": [
+        "function",
+        "python",
+        "llm-factory"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/agents/llm_factory.py:get_full_model_registry",
+      "type": "function",
+      "name": "get_full_model_registry",
+      "filePath": "backend/agents/llm_factory.py",
+      "lineRange": [
+        403,
+        412
+      ],
+      "summary": "Function get_full_model_registry implemented in llm_factory.py.",
+      "tags": [
+        "function",
+        "python",
+        "llm-factory"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/agents/reviewer.py",
+      "type": "file",
+      "name": "reviewer.py",
+      "filePath": "backend/agents/reviewer.py",
+      "summary": "reviewer.py \u2014 Reviewer Agent Implementation",
+      "tags": [
+        "file",
+        "python",
+        "backend",
+        "agentic"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:backend/agents/reviewer.py:ReviewerAgent",
+      "type": "class",
+      "name": "ReviewerAgent",
+      "filePath": "backend/agents/reviewer.py",
+      "lineRange": [
+        16,
+        50
+      ],
+      "summary": "Class ReviewerAgent implementing core architecture in reviewer.py.",
+      "tags": [
+        "class",
+        "python",
+        "reviewer"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "config:backend/benchmarks/adversarial/tasks.json",
+      "type": "config",
+      "name": "tasks.json",
+      "filePath": "backend/benchmarks/adversarial/tasks.json",
+      "summary": "Config tasks.json in NexusSwarm.",
+      "tags": [
+        "config",
+        "json",
+        "backend"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "config:backend/benchmarks/auth/tasks.json",
+      "type": "config",
+      "name": "tasks.json",
+      "filePath": "backend/benchmarks/auth/tasks.json",
+      "summary": "Config tasks.json in NexusSwarm.",
+      "tags": [
+        "config",
+        "json",
+        "backend"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "config:backend/benchmarks/backend/tasks.json",
+      "type": "config",
+      "name": "tasks.json",
+      "filePath": "backend/benchmarks/backend/tasks.json",
+      "summary": "Config tasks.json in NexusSwarm.",
+      "tags": [
+        "config",
+        "json",
+        "backend"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "config:backend/benchmarks/deployment/tasks.json",
+      "type": "config",
+      "name": "tasks.json",
+      "filePath": "backend/benchmarks/deployment/tasks.json",
+      "summary": "Config tasks.json in NexusSwarm.",
+      "tags": [
+        "config",
+        "json",
+        "backend",
+        "devops"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "config:backend/benchmarks/docker/tasks.json",
+      "type": "config",
+      "name": "tasks.json",
+      "filePath": "backend/benchmarks/docker/tasks.json",
+      "summary": "Container configuration tasks.json for NexusSwarm services.",
+      "tags": [
+        "config",
+        "json",
+        "backend"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "config:backend/benchmarks/hallucination/tasks.json",
+      "type": "config",
+      "name": "tasks.json",
+      "filePath": "backend/benchmarks/hallucination/tasks.json",
+      "summary": "Config tasks.json in NexusSwarm.",
+      "tags": [
+        "config",
+        "json",
+        "backend"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "config:backend/benchmarks/repair/tasks.json",
+      "type": "config",
+      "name": "tasks.json",
+      "filePath": "backend/benchmarks/repair/tasks.json",
+      "summary": "Config tasks.json in NexusSwarm.",
+      "tags": [
+        "config",
+        "json",
+        "backend"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "config:backend/benchmarks/security/tasks.json",
+      "type": "config",
+      "name": "tasks.json",
+      "filePath": "backend/benchmarks/security/tasks.json",
+      "summary": "Config tasks.json in NexusSwarm.",
+      "tags": [
+        "config",
+        "json",
+        "backend"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "config:backend/benchmarks/websocket/tasks.json",
+      "type": "config",
+      "name": "tasks.json",
+      "filePath": "backend/benchmarks/websocket/tasks.json",
+      "summary": "Config tasks.json in NexusSwarm.",
+      "tags": [
+        "config",
+        "json",
+        "backend"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:backend/config.py",
+      "type": "file",
+      "name": "config.py",
+      "filePath": "backend/config.py",
+      "summary": "NexusSwarm \u2014 Application Configuration",
+      "tags": [
+        "file",
+        "python",
+        "backend"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:backend/config.py:get_settings",
+      "type": "function",
+      "name": "get_settings",
+      "filePath": "backend/config.py",
+      "lineRange": [
+        208,
+        209
+      ],
+      "summary": "Function get_settings implemented in config.py.",
+      "tags": [
+        "function",
+        "python",
+        "config"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:backend/config.py:Settings",
+      "type": "class",
+      "name": "Settings",
+      "filePath": "backend/config.py",
+      "lineRange": [
+        11,
+        204
+      ],
+      "summary": "Class Settings implementing core architecture in config.py.",
+      "tags": [
+        "class",
+        "python",
+        "config"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:backend/db/benchmark_loader.py",
+      "type": "file",
+      "name": "benchmark_loader.py",
+      "filePath": "backend/db/benchmark_loader.py",
+      "summary": "benchmark_loader.py \u2014 NexusSwarm Benchmark Suite Loader",
+      "tags": [
+        "file",
+        "python",
+        "backend"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/db/benchmark_loader.py:load_benchmark_tasks",
+      "type": "function",
+      "name": "load_benchmark_tasks",
+      "filePath": "backend/db/benchmark_loader.py",
+      "lineRange": [
+        17,
+        67
+      ],
+      "summary": "Function load_benchmark_tasks implemented in benchmark_loader.py.",
+      "tags": [
+        "function",
+        "python",
+        "benchmark-loader"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:backend/db/benchmark_tasks.py",
+      "type": "file",
+      "name": "benchmark_tasks.py",
+      "filePath": "backend/db/benchmark_tasks.py",
+      "summary": "Module providing benchmark tasks functionality for NexusSwarm.",
+      "tags": [
+        "file",
+        "python",
+        "backend"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "schema:backend/db/init.sql",
+      "type": "schema",
+      "name": "init.sql",
+      "filePath": "backend/db/init.sql",
+      "summary": "Schema init.sql in NexusSwarm.",
+      "tags": [
+        "schema",
+        "sql",
+        "backend"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:backend/engines/memory_engine.py",
+      "type": "file",
+      "name": "memory_engine.py",
+      "filePath": "backend/engines/memory_engine.py",
+      "summary": "memory_engine.py \u2014 Long-Term Memory Engine",
+      "tags": [
+        "file",
+        "python",
+        "backend",
+        "engine",
+        "memory"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/engines/memory_engine.py:get_pseudo_embedding",
+      "type": "function",
+      "name": "get_pseudo_embedding",
+      "filePath": "backend/engines/memory_engine.py",
+      "lineRange": [
+        22,
+        44
+      ],
+      "summary": "Function get_pseudo_embedding implemented in memory_engine.py.",
+      "tags": [
+        "function",
+        "python",
+        "memory-engine"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/engines/memory_engine.py:generate_embedding",
+      "type": "function",
+      "name": "generate_embedding",
+      "filePath": "backend/engines/memory_engine.py",
+      "lineRange": [
+        47,
+        84
+      ],
+      "summary": "Function generate_embedding implemented in memory_engine.py.",
+      "tags": [
+        "function",
+        "python",
+        "memory-engine"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:backend/engines/memory_engine.py:MemoryEngine",
+      "type": "class",
+      "name": "MemoryEngine",
+      "filePath": "backend/engines/memory_engine.py",
+      "lineRange": [
+        87,
+        149
+      ],
+      "summary": "Class MemoryEngine implementing core architecture in memory_engine.py.",
+      "tags": [
+        "class",
+        "python",
+        "memory-engine"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:backend/engines/model_router.py",
+      "type": "file",
+      "name": "model_router.py",
+      "filePath": "backend/engines/model_router.py",
+      "summary": "model_router.py \u2014 Intelligent Model Selection & Dynamic Fallback Engine",
+      "tags": [
+        "file",
+        "python",
+        "backend",
+        "engine",
+        "model-router"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:backend/engines/model_router.py:get_candidate_models_for_task",
+      "type": "function",
+      "name": "get_candidate_models_for_task",
+      "filePath": "backend/engines/model_router.py",
+      "lineRange": [
+        179,
+        181
+      ],
+      "summary": "Function get_candidate_models_for_task implemented in model_router.py.",
+      "tags": [
+        "function",
+        "python",
+        "model-router"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/engines/model_router.py:select_optimal_model",
+      "type": "function",
+      "name": "select_optimal_model",
+      "filePath": "backend/engines/model_router.py",
+      "lineRange": [
+        184,
+        253
+      ],
+      "summary": "Function select_optimal_model implemented in model_router.py.",
+      "tags": [
+        "function",
+        "python",
+        "model-router"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/engines/model_router.py:log_model_outcome",
+      "type": "function",
+      "name": "log_model_outcome",
+      "filePath": "backend/engines/model_router.py",
+      "lineRange": [
+        256,
+        275
+      ],
+      "summary": "Function log_model_outcome implemented in model_router.py.",
+      "tags": [
+        "function",
+        "python",
+        "model-router"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/limiter.py",
+      "type": "file",
+      "name": "limiter.py",
+      "filePath": "backend/limiter.py",
+      "summary": "limiter.py \u2014 Shared slowapi Limiter instance for NexusSwarm API routes",
+      "tags": [
+        "file",
+        "python",
+        "backend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/limiter.py:get_real_ip",
+      "type": "function",
+      "name": "get_real_ip",
+      "filePath": "backend/limiter.py",
+      "lineRange": [
+        9,
+        16
+      ],
+      "summary": "Function get_real_ip implemented in limiter.py.",
+      "tags": [
+        "function",
+        "python",
+        "limiter"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/llm_guardrails.py",
+      "type": "file",
+      "name": "llm_guardrails.py",
+      "filePath": "backend/llm_guardrails.py",
+      "summary": "llm_guardrails.py \u2014 LLM Input and Output Guardrails",
+      "tags": [
+        "file",
+        "python",
+        "backend",
+        "guardrail"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/llm_guardrails.py:check_and_sanitize_input",
+      "type": "function",
+      "name": "check_and_sanitize_input",
+      "filePath": "backend/llm_guardrails.py",
+      "lineRange": [
+        38,
+        71
+      ],
+      "summary": "Function check_and_sanitize_input implemented in llm_guardrails.py.",
+      "tags": [
+        "function",
+        "python",
+        "llm-guardrails"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/llm_guardrails.py:check_and_sanitize_output",
+      "type": "function",
+      "name": "check_and_sanitize_output",
+      "filePath": "backend/llm_guardrails.py",
+      "lineRange": [
+        74,
+        116
+      ],
+      "summary": "Function check_and_sanitize_output implemented in llm_guardrails.py.",
+      "tags": [
+        "function",
+        "python",
+        "llm-guardrails"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:backend/llm_guardrails.py:GuardrailResult",
+      "type": "class",
+      "name": "GuardrailResult",
+      "filePath": "backend/llm_guardrails.py",
+      "lineRange": [
+        32,
+        35
+      ],
+      "summary": "Class GuardrailResult implementing core architecture in llm_guardrails.py.",
+      "tags": [
+        "class",
+        "python",
+        "llm-guardrails"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:backend/main.py",
+      "type": "file",
+      "name": "main.py",
+      "filePath": "backend/main.py",
+      "summary": "NexusSwarm \u2014 FastAPI Application Entry Point",
+      "tags": [
+        "file",
+        "python",
+        "backend"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/main.py:parse_csv_setting",
+      "type": "function",
+      "name": "parse_csv_setting",
+      "filePath": "backend/main.py",
+      "lineRange": [
+        57,
+        62
+      ],
+      "summary": "Function parse_csv_setting implemented in main.py.",
+      "tags": [
+        "function",
+        "python",
+        "main"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/main.py:lifespan",
+      "type": "function",
+      "name": "lifespan",
+      "filePath": "backend/main.py",
+      "lineRange": [
+        67,
+        100
+      ],
+      "summary": "Function lifespan implemented in main.py.",
+      "tags": [
+        "function",
+        "python",
+        "main"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/main.py:security_headers_middleware",
+      "type": "function",
+      "name": "security_headers_middleware",
+      "filePath": "backend/main.py",
+      "lineRange": [
+        120,
+        126
+      ],
+      "summary": "Function security_headers_middleware implemented in main.py.",
+      "tags": [
+        "function",
+        "python",
+        "main"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/main.py:rate_limit_exceeded_handler",
+      "type": "function",
+      "name": "rate_limit_exceeded_handler",
+      "filePath": "backend/main.py",
+      "lineRange": [
+        132,
+        139
+      ],
+      "summary": "Function rate_limit_exceeded_handler implemented in main.py.",
+      "tags": [
+        "function",
+        "python",
+        "main"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/main.py:validation_exception_handler",
+      "type": "function",
+      "name": "validation_exception_handler",
+      "filePath": "backend/main.py",
+      "lineRange": [
+        142,
+        147
+      ],
+      "summary": "Function validation_exception_handler implemented in main.py.",
+      "tags": [
+        "function",
+        "python",
+        "main"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/main.py:unhandled_exception_handler",
+      "type": "function",
+      "name": "unhandled_exception_handler",
+      "filePath": "backend/main.py",
+      "lineRange": [
+        151,
+        156
+      ],
+      "summary": "Function unhandled_exception_handler implemented in main.py.",
+      "tags": [
+        "function",
+        "python",
+        "main"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/main.py:root",
+      "type": "function",
+      "name": "root",
+      "filePath": "backend/main.py",
+      "lineRange": [
+        190,
+        198
+      ],
+      "summary": "Function root implemented in main.py.",
+      "tags": [
+        "function",
+        "python",
+        "main"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:backend/agents/agent_security_prompt.py",
+      "target": "function:backend/agents/agent_security_prompt.py:get_secure_system_prompt",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/agents/architect.py",
+      "target": "class:backend/agents/architect.py:ArchitectAgent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/agents/coder.py",
+      "target": "class:backend/agents/coder.py:CoderAgent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/agents/llm_factory.py",
+      "target": "function:backend/agents/llm_factory.py:_get_client",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/agents/llm_factory.py",
+      "target": "function:backend/agents/llm_factory.py:get_model_for_agent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/agents/llm_factory.py",
+      "target": "function:backend/agents/llm_factory.py:_get_model_timeout",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/agents/llm_factory.py",
+      "target": "function:backend/agents/llm_factory.py:call_agent_llm",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/agents/llm_factory.py",
+      "target": "function:backend/agents/llm_factory.py:orchestrator_call",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/agents/llm_factory.py",
+      "target": "function:backend/agents/llm_factory.py:manager_call",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/agents/llm_factory.py",
+      "target": "function:backend/agents/llm_factory.py:worker_call",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/agents/llm_factory.py",
+      "target": "function:backend/agents/llm_factory.py:get_full_model_registry",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/agents/reviewer.py",
+      "target": "class:backend/agents/reviewer.py:ReviewerAgent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/config.py",
+      "target": "function:backend/config.py:get_settings",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/config.py",
+      "target": "class:backend/config.py:Settings",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/db/benchmark_loader.py",
+      "target": "function:backend/db/benchmark_loader.py:load_benchmark_tasks",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/engines/memory_engine.py",
+      "target": "function:backend/engines/memory_engine.py:get_pseudo_embedding",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/engines/memory_engine.py",
+      "target": "function:backend/engines/memory_engine.py:generate_embedding",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/engines/memory_engine.py",
+      "target": "class:backend/engines/memory_engine.py:MemoryEngine",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/engines/model_router.py",
+      "target": "function:backend/engines/model_router.py:get_candidate_models_for_task",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/engines/model_router.py",
+      "target": "function:backend/engines/model_router.py:select_optimal_model",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/engines/model_router.py",
+      "target": "function:backend/engines/model_router.py:log_model_outcome",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/limiter.py",
+      "target": "function:backend/limiter.py:get_real_ip",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/llm_guardrails.py",
+      "target": "function:backend/llm_guardrails.py:check_and_sanitize_input",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/llm_guardrails.py",
+      "target": "function:backend/llm_guardrails.py:check_and_sanitize_output",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/llm_guardrails.py",
+      "target": "class:backend/llm_guardrails.py:GuardrailResult",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/main.py",
+      "target": "function:backend/main.py:parse_csv_setting",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/main.py",
+      "target": "function:backend/main.py:lifespan",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/main.py",
+      "target": "function:backend/main.py:security_headers_middleware",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/main.py",
+      "target": "function:backend/main.py:rate_limit_exceeded_handler",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/main.py",
+      "target": "function:backend/main.py:validation_exception_handler",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/main.py",
+      "target": "function:backend/main.py:unhandled_exception_handler",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/main.py",
+      "target": "function:backend/main.py:root",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    }
+  ]
+}

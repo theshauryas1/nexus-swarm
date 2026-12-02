@@ -1,0 +1,97 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 1,
+  "filesSkipped": [],
+  "filesUnreadable": [],
+  "analysisOutcomes": {
+    "structure": {
+      "succeeded": 1,
+      "failed": 0
+    },
+    "callGraph": {
+      "succeeded": 0,
+      "failed": 0,
+      "skipped": 1
+    }
+  },
+  "results": [
+    {
+      "path": "backend/Dockerfile",
+      "language": "dockerfile",
+      "fileCategory": "infra",
+      "totalLines": 31,
+      "nonEmptyLines": 23,
+      "services": [
+        {
+          "name": "python",
+          "image": "python:3.12-slim",
+          "ports": [
+            8000
+          ],
+          "startLine": 1,
+          "endLine": 32
+        }
+      ],
+      "steps": [
+        {
+          "name": "FROM python:3.12-slim",
+          "startLine": 1,
+          "endLine": 1
+        },
+        {
+          "name": "WORKDIR /app",
+          "startLine": 3,
+          "endLine": 3
+        },
+        {
+          "name": "RUN apt-get update && apt-get install -y --no-install-recommends",
+          "startLine": 6,
+          "endLine": 6
+        },
+        {
+          "name": "COPY requirements.txt .",
+          "startLine": 15,
+          "endLine": 15
+        },
+        {
+          "name": "RUN pip install --no-cache-dir -r requirements.txt",
+          "startLine": 16,
+          "endLine": 16
+        },
+        {
+          "name": "RUN npm install -g \\",
+          "startLine": 19,
+          "endLine": 19
+        },
+        {
+          "name": "COPY . .",
+          "startLine": 24,
+          "endLine": 24
+        },
+        {
+          "name": "RUN mkdir -p /app/workspace",
+          "startLine": 27,
+          "endLine": 27
+        },
+        {
+          "name": "EXPOSE 8000",
+          "startLine": 29,
+          "endLine": 29
+        },
+        {
+          "name": "CMD uvicorn main:app --host 0.0.0.0 --port ${PORT:-8000}",
+          "startLine": 31,
+          "endLine": 31
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "serviceCount": 1,
+        "stepCount": 10
+      }
+    }
+  ]
+}

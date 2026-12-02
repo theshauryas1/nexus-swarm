@@ -1,0 +1,85 @@
+{
+  "nodes": [
+    {
+      "id": "document:deploy/README.md",
+      "type": "document",
+      "name": "README.md",
+      "filePath": "deploy/README.md",
+      "summary": "Documentation: Readme.",
+      "tags": [
+        "document",
+        "markdown",
+        "devops"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "config:deploy/cloudbuild-backend.yaml",
+      "type": "config",
+      "name": "cloudbuild-backend.yaml",
+      "filePath": "deploy/cloudbuild-backend.yaml",
+      "summary": "Config cloudbuild-backend.yaml in NexusSwarm.",
+      "tags": [
+        "config",
+        "yaml",
+        "backend",
+        "devops"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:deploy/cloudbuild-frontend.yaml",
+      "type": "config",
+      "name": "cloudbuild-frontend.yaml",
+      "filePath": "deploy/cloudbuild-frontend.yaml",
+      "summary": "Config cloudbuild-frontend.yaml in NexusSwarm.",
+      "tags": [
+        "config",
+        "yaml",
+        "frontend",
+        "devops"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:deploy/cloudbuild.yaml",
+      "type": "config",
+      "name": "cloudbuild.yaml",
+      "filePath": "deploy/cloudbuild.yaml",
+      "summary": "Config cloudbuild.yaml in NexusSwarm.",
+      "tags": [
+        "config",
+        "yaml",
+        "devops"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "config:deploy/cors-env.yaml",
+      "type": "config",
+      "name": "cors-env.yaml",
+      "filePath": "deploy/cors-env.yaml",
+      "summary": "Config cors-env.yaml in NexusSwarm.",
+      "tags": [
+        "config",
+        "yaml",
+        "devops"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:deploy/setup.sh",
+      "type": "file",
+      "name": "setup.sh",
+      "filePath": "deploy/setup.sh",
+      "summary": "File setup.sh in NexusSwarm.",
+      "tags": [
+        "file",
+        "shell",
+        "devops"
+      ],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": []
+}

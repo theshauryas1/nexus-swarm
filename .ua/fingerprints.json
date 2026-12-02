@@ -1,0 +1,5807 @@
+{
+  "version": "1.0.0",
+  "gitCommitHash": "",
+  "generatedAt": "2026-11-14T07:28:36.391Z",
+  "files": {
+    ".env.example": {
+      "filePath": ".env.example",
+      "contentHash": "8c8c7b90888030208588d06ffd701c18e96d3ae34944bc9d2313a1f9d5375760",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 50,
+      "hasStructuralAnalysis": false
+    },
+    ".gcloudignore": {
+      "filePath": ".gcloudignore",
+      "contentHash": "904c6c470ea83e5e0cd6375601629c217f04ed06c940ce1feb790bf0b5fa060d",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 39,
+      "hasStructuralAnalysis": false
+    },
+    "CONTEXT.md": {
+      "filePath": "CONTEXT.md",
+      "contentHash": "e3c358af4e661574204257fc9341985f24a3025afd11e6e36fadd8302ef1a6ed",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 344,
+      "hasStructuralAnalysis": false
+    },
+    "README.md": {
+      "filePath": "README.md",
+      "contentHash": "49361a9b836feacabbff58851810824656a4e82f483ea30f9a25e8d467be83c4",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 119,
+      "hasStructuralAnalysis": false
+    },
+    "SECURITY.md": {
+      "filePath": "SECURITY.md",
+      "contentHash": "3561f57c48f386065bffdb5b7e65e8d1a7f58c4f7bb0b7bc42c9a43cb325c12b",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 124,
+      "hasStructuralAnalysis": false
+    },
+    "Security rules.txt": {
+      "filePath": "Security rules.txt",
+      "contentHash": "d81f0cf8300dba745924cec9b796bca9fbdaa300e5caf6aa4efd12efb12c40a3",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 19,
+      "hasStructuralAnalysis": false
+    },
+    "api.md": {
+      "filePath": "api.md",
+      "contentHash": "ca7c3760fcce9a30693231652f625a398956091c59d8fefd8a082f30f7ac836b",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 148,
+      "hasStructuralAnalysis": false
+    },
+    "architecture.md": {
+      "filePath": "architecture.md",
+      "contentHash": "8adb0ee1755f90b34783a4a985a6cb3d5358b009895114b084a09482422fce81",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 73,
+      "hasStructuralAnalysis": false
+    },
+    "backend/Dockerfile": {
+      "filePath": "backend/Dockerfile",
+      "contentHash": "7478f286d50061ba475474d76d86d841d433da68990c6392a90318cec1d22f45",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 32,
+      "hasStructuralAnalysis": false
+    },
+    "backend/agents/__init__.py": {
+      "filePath": "backend/agents/__init__.py",
+      "contentHash": "cbb158014981c2ae3e6bc4b416017fabea2649e3b4b146d81a0a6cf3aa90f0b8",
+      "functions": [],
+      "classes": [],
+      "imports": [
+        {
+          "source": "agents.llm_factory",
+          "specifiers": [
+            "AGENT_MODEL_MAP",
+            "call_agent_llm",
+            "get_model_for_agent",
+            "get_full_model_registry",
+            "orchestrator_call",
+            "manager_call",
+            "worker_call"
+          ]
+        }
+      ],
+      "exports": [],
+      "totalLines": 21,
+      "hasStructuralAnalysis": true
+    },
+    "backend/agents/agent_security_prompt.py": {
+      "filePath": "backend/agents/agent_security_prompt.py",
+      "contentHash": "8c4ce39c30df2cd1f74f394777874c7d5b24c962f5cf742fa31ce7ae6faa7d51",
+      "functions": [
+        {
+          "name": "get_secure_system_prompt",
+          "params": [
+            "base_system"
+          ],
+          "returnType": "str",
+          "exported": true,
+          "lineCount": 6
+        }
+      ],
+      "classes": [],
+      "imports": [],
+      "exports": [
+        "get_secure_system_prompt"
+      ],
+      "totalLines": 100,
+      "hasStructuralAnalysis": true
+    },
+    "backend/agents/architect.py": {
+      "filePath": "backend/agents/architect.py",
+      "contentHash": "bf1bd3003b63af34bbc44ce623da1e2b79e294ba36c5664dfebf98627faa88f0",
+      "functions": [],
+      "classes": [
+        {
+          "name": "ArchitectAgent",
+          "methods": [
+            "__init__",
+            "design_system"
+          ],
+          "properties": [],
+          "exported": true,
+          "lineCount": 32
+        }
+      ],
+      "imports": [
+        {
+          "source": "logging",
+          "specifiers": [
+            "logging"
+          ]
+        },
+        {
+          "source": "typing",
+          "specifiers": [
+            "Optional"
+          ]
+        },
+        {
+          "source": "agents.llm_factory",
+          "specifiers": [
+            "call_agent_llm"
+          ]
+        }
+      ],
+      "exports": [
+        "ArchitectAgent"
+      ],
+      "totalLines": 49,
+      "hasStructuralAnalysis": true
+    },
+    "backend/agents/coder.py": {
+      "filePath": "backend/agents/coder.py",
+      "contentHash": "ed654b406485ca1234f89103d09c048c0e4781b03c835f00f5b089e231d3588a",
+      "functions": [],
+      "classes": [
+        {
+          "name": "CoderAgent",
+          "methods": [
+            "__init__",
+            "generate_code"
+          ],
+          "properties": [],
+          "exported": true,
+          "lineCount": 29
+        }
+      ],
+      "imports": [
+        {
+          "source": "logging",
+          "specifiers": [
+            "logging"
+          ]
+        },
+        {
+          "source": "typing",
+          "specifiers": [
+            "Optional"
+          ]
+        },
+        {
+          "source": "agents.llm_factory",
+          "specifiers": [
+            "call_agent_llm"
+          ]
+        }
+      ],
+      "exports": [
+        "CoderAgent"
+      ],
+      "totalLines": 46,
+      "hasStructuralAnalysis": true
+    },
+    "backend/agents/llm_factory.py": {
+      "filePath": "backend/agents/llm_factory.py",
+      "contentHash": "91f1aa0e72bd41870fa7e47d71fc56a838ce80d64f78ad0f761dad9d97c2f30a",
+      "functions": [
+        {
+          "name": "_get_client",
+          "params": [
+            "provider"
+          ],
+          "returnType": "tuple[AsyncOpenAI, str]",
+          "exported": true,
+          "lineCount": 43
+        },
+        {
+          "name": "get_model_for_agent",
+          "params": [
+            "agent_name"
+          ],
+          "returnType": "str",
+          "exported": true,
+          "lineCount": 15
+        },
+        {
+          "name": "_get_model_timeout",
+          "params": [
+            "model"
+          ],
+          "returnType": "float",
+          "exported": true,
+          "lineCount": 21
+        },
+        {
+          "name": "call_agent_llm",
+          "params": [
+            "agent_name",
+            "prompt",
+            "system",
+            "max_tokens",
+            "temperature",
+            "task_id"
+          ],
+          "returnType": "str",
+          "exported": true,
+          "lineCount": 140
+        },
+        {
+          "name": "orchestrator_call",
+          "params": [
+            "prompt",
+            "system",
+            "task_id"
+          ],
+          "returnType": "str",
+          "exported": true,
+          "lineCount": 2
+        },
+        {
+          "name": "manager_call",
+          "params": [
+            "manager_name",
+            "prompt",
+            "system",
+            "task_id"
+          ],
+          "returnType": "str",
+          "exported": true,
+          "lineCount": 2
+        },
+        {
+          "name": "worker_call",
+          "params": [
+            "worker_name",
+            "prompt",
+            "system",
+            "task_id"
+          ],
+          "returnType": "str",
+          "exported": true,
+          "lineCount": 2
+        },
+        {
+          "name": "get_full_model_registry",
+          "params": [],
+          "returnType": "dict",
+          "exported": true,
+          "lineCount": 10
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "os",
+          "specifiers": [
+            "os"
+          ]
+        },
+        {
+          "source": "time",
+          "specifiers": [
+            "time"
+          ]
+        },
+        {
+          "source": "logging",
+          "specifiers": [
+            "logging"
+          ]
+        },
+        {
+          "source": "pathlib",
+          "specifiers": [
+            "Path"
+          ]
+        },
+        {
+          "source": "typing",
+          "specifiers": [
+            "Optional",
+            "List"
+          ]
+        },
+        {
+          "source": "openai",
+          "specifiers": [
+            "AsyncOpenAI"
+          ]
+        },
+        {
+          "source": "security_utils",
+          "specifiers": [
+            "sanitize_llm_input",
+            "sanitize_llm_output",
+            "record_token_usage"
+          ]
+        },
+        {
+          "source": "llm_guardrails",
+          "specifiers": [
+            "check_and_sanitize_input",
+            "check_and_sanitize_output"
+          ]
+        }
+      ],
+      "exports": [
+        "_get_client",
+        "get_model_for_agent",
+        "_get_model_timeout",
+        "call_agent_llm",
+        "orchestrator_call",
+        "manager_call",
+        "worker_call",
+        "get_full_model_registry"
+      ],
+      "totalLines": 413,
+      "hasStructuralAnalysis": true
+    },
+    "backend/agents/reviewer.py": {
+      "filePath": "backend/agents/reviewer.py",
+      "contentHash": "bfba8b21eee7c91647bb22803b62cfe40d106b3ec53b3d325947f2a3a15b3063",
+      "functions": [],
+      "classes": [
+        {
+          "name": "ReviewerAgent",
+          "methods": [
+            "__init__",
+            "review_code"
+          ],
+          "properties": [],
+          "exported": true,
+          "lineCount": 35
+        }
+      ],
+      "imports": [
+        {
+          "source": "logging",
+          "specifiers": [
+            "logging"
+          ]
+        },
+        {
+          "source": "agents.llm_factory",
+          "specifiers": [
+            "call_agent_llm"
+          ]
+        }
+      ],
+      "exports": [
+        "ReviewerAgent"
+      ],
+      "totalLines": 51,
+      "hasStructuralAnalysis": true
+    },
+    "backend/benchmarks/adversarial/tasks.json": {
+      "filePath": "backend/benchmarks/adversarial/tasks.json",
+      "contentHash": "a5d962c9e71fdb5356578a42e35bc398dc5c09595c4126d122277aebc64390d0",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 73,
+      "hasStructuralAnalysis": false
+    },
+    "backend/benchmarks/auth/tasks.json": {
+      "filePath": "backend/benchmarks/auth/tasks.json",
+      "contentHash": "3a8a111034c3312e3384a34c3521fdbbebb24bb892d14be25fb552505b52d317",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 87,
+      "hasStructuralAnalysis": false
+    },
+    "backend/benchmarks/backend/tasks.json": {
+      "filePath": "backend/benchmarks/backend/tasks.json",
+      "contentHash": "a418c8e3d57732389853118d300a085472230bfaec675a947b8402974c415b79",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 108,
+      "hasStructuralAnalysis": false
+    },
+    "backend/benchmarks/deployment/tasks.json": {
+      "filePath": "backend/benchmarks/deployment/tasks.json",
+      "contentHash": "7f7a90ccdd08c4d5af94f501cf8867ca844359d178ff5d0c06e24b1acc81b718",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 87,
+      "hasStructuralAnalysis": false
+    },
+    "backend/benchmarks/docker/tasks.json": {
+      "filePath": "backend/benchmarks/docker/tasks.json",
+      "contentHash": "bd3d744e89cec993895f9057ece9a418e11aab54efa0c8ac2afadd9e78544817",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 87,
+      "hasStructuralAnalysis": false
+    },
+    "backend/benchmarks/hallucination/tasks.json": {
+      "filePath": "backend/benchmarks/hallucination/tasks.json",
+      "contentHash": "d8e6cb500ecc4894c2e12a1876f351cfa64fe8a48943aeda1749949882fa0f4a",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 111,
+      "hasStructuralAnalysis": false
+    },
+    "backend/benchmarks/repair/tasks.json": {
+      "filePath": "backend/benchmarks/repair/tasks.json",
+      "contentHash": "b77f169901cbf67c483a8b45115230bba323d558daffafc6b455b2c64a8ee4fe",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 120,
+      "hasStructuralAnalysis": false
+    },
+    "backend/benchmarks/security/tasks.json": {
+      "filePath": "backend/benchmarks/security/tasks.json",
+      "contentHash": "86bfa3765bb9827587333fff0738c49ac8426bdbf683ef8c3e638804ffc6288d",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 87,
+      "hasStructuralAnalysis": false
+    },
+    "backend/benchmarks/websocket/tasks.json": {
+      "filePath": "backend/benchmarks/websocket/tasks.json",
+      "contentHash": "d55e205eb539c805f9d97ae945420308263cfe51d2d47b78b60c30ea92f7dfc6",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 87,
+      "hasStructuralAnalysis": false
+    },
+    "backend/config.py": {
+      "filePath": "backend/config.py",
+      "contentHash": "1759b5f11af405c2e247ce108dfd2c98f479e98fad62a4e0a7e58f4a2a8f6c86",
+      "functions": [
+        {
+          "name": "get_settings",
+          "params": [],
+          "returnType": "Settings",
+          "exported": true,
+          "lineCount": 2
+        }
+      ],
+      "classes": [
+        {
+          "name": "Settings",
+          "methods": [
+            "azure_available",
+            "nvidia_available",
+            "gemini_available",
+            "resolved_provider",
+            "get_llm_config"
+          ],
+          "properties": [
+            "app_env",
+            "app_secret_key",
+            "log_level",
+            "cors_allowed_origins",
+            "cors_allowed_methods",
+            "cors_allowed_headers",
+            "cors_allow_credentials",
+            "trusted_hosts",
+            "max_agent_retries",
+            "agent_timeout_seconds",
+            "max_concurrent_pipelines",
+            "nvidia_api_key",
+            "nvidia_base_url",
+            "nim_orchestrator_model",
+            "nim_manager_model",
+            "nim_worker_model",
+            "gemini_api_key",
+            "gemini_base_url",
+            "gemini_orchestrator_model",
+            "gemini_manager_model",
+            "gemini_worker_model",
+            "azure_openai_api_key",
+            "azure_openai_endpoint",
+            "azure_openai_deployment_orchestrator",
+            "azure_openai_deployment_manager",
+            "azure_openai_api_version",
+            "llm_provider",
+            "redis_url",
+            "database_url",
+            "gcs_bucket",
+            "project_id",
+            "github_token",
+            "github_repo_owner",
+            "github_default_repo"
+          ],
+          "exported": true,
+          "lineCount": 194
+        }
+      ],
+      "imports": [
+        {
+          "source": "functools",
+          "specifiers": [
+            "lru_cache"
+          ]
+        },
+        {
+          "source": "typing",
+          "specifiers": [
+            "Literal"
+          ]
+        },
+        {
+          "source": "pydantic_settings",
+          "specifiers": [
+            "BaseSettings",
+            "SettingsConfigDict"
+          ]
+        }
+      ],
+      "exports": [
+        "Settings",
+        "get_settings"
+      ],
+      "totalLines": 210,
+      "hasStructuralAnalysis": true
+    },
+    "backend/db/benchmark_loader.py": {
+      "filePath": "backend/db/benchmark_loader.py",
+      "contentHash": "737df9fccca39a81c1a5859624abf82e61bd5277df224b882f8b6d61c87f9ae9",
+      "functions": [
+        {
+          "name": "load_benchmark_tasks",
+          "params": [
+            "limit"
+          ],
+          "returnType": "List[Dict]",
+          "exported": true,
+          "lineCount": 51
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "json",
+          "specifiers": [
+            "json"
+          ]
+        },
+        {
+          "source": "os",
+          "specifiers": [
+            "os"
+          ]
+        },
+        {
+          "source": "logging",
+          "specifiers": [
+            "logging"
+          ]
+        },
+        {
+          "source": "typing",
+          "specifiers": [
+            "List",
+            "Dict"
+          ]
+        }
+      ],
+      "exports": [
+        "load_benchmark_tasks"
+      ],
+      "totalLines": 68,
+      "hasStructuralAnalysis": true
+    },
+    "backend/db/benchmark_tasks.py": {
+      "filePath": "backend/db/benchmark_tasks.py",
+      "contentHash": "7e4fe302ea0d6f4dc0a5a796e0c8e53a3d7ca9060c9a24b4f6fa185a81b345ab",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 256,
+      "hasStructuralAnalysis": true
+    },
+    "backend/db/init.sql": {
+      "filePath": "backend/db/init.sql",
+      "contentHash": "7d3d4415c728eca122324b1812ceca1adefcfa04436f4d3f032267ccef3fcda5",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 195,
+      "hasStructuralAnalysis": false
+    },
+    "backend/engines/memory_engine.py": {
+      "filePath": "backend/engines/memory_engine.py",
+      "contentHash": "8bbdd2b30901f1208675271e4fe96cac15956c71233b357984cc0bedd81eacf1",
+      "functions": [
+        {
+          "name": "get_pseudo_embedding",
+          "params": [
+            "text",
+            "dimensions"
+          ],
+          "returnType": "List[float]",
+          "exported": true,
+          "lineCount": 23
+        },
+        {
+          "name": "generate_embedding",
+          "params": [
+            "text"
+          ],
+          "returnType": "List[float]",
+          "exported": true,
+          "lineCount": 38
+        }
+      ],
+      "classes": [
+        {
+          "name": "MemoryEngine",
+          "methods": [
+            "add_memory",
+            "semantic_search"
+          ],
+          "properties": [],
+          "exported": true,
+          "lineCount": 63
+        }
+      ],
+      "imports": [
+        {
+          "source": "logging",
+          "specifiers": [
+            "logging"
+          ]
+        },
+        {
+          "source": "hashlib",
+          "specifiers": [
+            "hashlib"
+          ]
+        },
+        {
+          "source": "math",
+          "specifiers": [
+            "math"
+          ]
+        },
+        {
+          "source": "typing",
+          "specifiers": [
+            "List",
+            "Optional",
+            "Dict",
+            "Any"
+          ]
+        },
+        {
+          "source": "openai",
+          "specifiers": [
+            "AsyncOpenAI"
+          ]
+        },
+        {
+          "source": "os",
+          "specifiers": [
+            "os"
+          ]
+        },
+        {
+          "source": "memory.db_client",
+          "specifiers": [
+            "get_db_session",
+            "MemoryDB"
+          ]
+        },
+        {
+          "source": "config",
+          "specifiers": [
+            "get_settings"
+          ]
+        }
+      ],
+      "exports": [
+        "get_pseudo_embedding",
+        "generate_embedding",
+        "MemoryEngine"
+      ],
+      "totalLines": 150,
+      "hasStructuralAnalysis": true
+    },
+    "backend/engines/model_router.py": {
+      "filePath": "backend/engines/model_router.py",
+      "contentHash": "2e7e82b48d61e8bda203e132f661dcbca6a5cd8fc11052bb6e10531bd492a122",
+      "functions": [
+        {
+          "name": "get_candidate_models_for_task",
+          "params": [
+            "task_type"
+          ],
+          "returnType": "List[str]",
+          "exported": true,
+          "lineCount": 3
+        },
+        {
+          "name": "select_optimal_model",
+          "params": [
+            "task_type",
+            "requirements"
+          ],
+          "returnType": "str",
+          "exported": true,
+          "lineCount": 70
+        },
+        {
+          "name": "log_model_outcome",
+          "params": [
+            "model_name",
+            "task_type",
+            "latency_ms",
+            "success"
+          ],
+          "exported": true,
+          "lineCount": 20
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "logging",
+          "specifiers": [
+            "logging"
+          ]
+        },
+        {
+          "source": "typing",
+          "specifiers": [
+            "Dict",
+            "Any",
+            "List",
+            "Optional"
+          ]
+        },
+        {
+          "source": "memory.db_client",
+          "specifiers": [
+            "get_db_session",
+            "ModelPerformanceDB"
+          ]
+        }
+      ],
+      "exports": [
+        "get_candidate_models_for_task",
+        "select_optimal_model",
+        "log_model_outcome"
+      ],
+      "totalLines": 275,
+      "hasStructuralAnalysis": true
+    },
+    "backend/limiter.py": {
+      "filePath": "backend/limiter.py",
+      "contentHash": "e86b2de683a884607b07c51262b5937e9fedc35cb6473fe9305dd1584cff0875",
+      "functions": [
+        {
+          "name": "get_real_ip",
+          "params": [
+            "request"
+          ],
+          "returnType": "str",
+          "exported": true,
+          "lineCount": 8
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "fastapi",
+          "specifiers": [
+            "Request"
+          ]
+        },
+        {
+          "source": "slowapi",
+          "specifiers": [
+            "Limiter"
+          ]
+        }
+      ],
+      "exports": [
+        "get_real_ip"
+      ],
+      "totalLines": 22,
+      "hasStructuralAnalysis": true
+    },
+    "backend/llm_guardrails.py": {
+      "filePath": "backend/llm_guardrails.py",
+      "contentHash": "52a855e2d6d9e1404b2bee06a1c4446ec847fd9c1420a6752d5e52e6de940937",
+      "functions": [
+        {
+          "name": "check_and_sanitize_input",
+          "params": [
+            "prompt"
+          ],
+          "returnType": "GuardrailResult",
+          "exported": true,
+          "lineCount": 34
+        },
+        {
+          "name": "check_and_sanitize_output",
+          "params": [
+            "output",
+            "filename",
+            "workspace_dir"
+          ],
+          "returnType": "GuardrailResult",
+          "exported": true,
+          "lineCount": 43
+        }
+      ],
+      "classes": [
+        {
+          "name": "GuardrailResult",
+          "methods": [],
+          "properties": [
+            "is_safe",
+            "reason",
+            "content"
+          ],
+          "exported": true,
+          "lineCount": 4
+        }
+      ],
+      "imports": [
+        {
+          "source": "re",
+          "specifiers": [
+            "re"
+          ]
+        },
+        {
+          "source": "logging",
+          "specifiers": [
+            "logging"
+          ]
+        },
+        {
+          "source": "typing",
+          "specifiers": [
+            "Tuple",
+            "List",
+            "Dict"
+          ]
+        },
+        {
+          "source": "pydantic",
+          "specifiers": [
+            "BaseModel"
+          ]
+        },
+        {
+          "source": "memory.import_validator",
+          "specifiers": [
+            "validate_generated_imports"
+          ]
+        }
+      ],
+      "exports": [
+        "GuardrailResult",
+        "check_and_sanitize_input",
+        "check_and_sanitize_output"
+      ],
+      "totalLines": 117,
+      "hasStructuralAnalysis": true
+    },
+    "backend/main.py": {
+      "filePath": "backend/main.py",
+      "contentHash": "73bc5b3a88a3e00b2b67fea795ed5c9eb1154f03a92f64fd69ed75e34e89e892",
+      "functions": [
+        {
+          "name": "parse_csv_setting",
+          "params": [
+            "value"
+          ],
+          "returnType": "list[str]",
+          "exported": true,
+          "lineCount": 6
+        },
+        {
+          "name": "lifespan",
+          "params": [
+            "app"
+          ],
+          "exported": true,
+          "lineCount": 34
+        },
+        {
+          "name": "security_headers_middleware",
+          "params": [
+            "request",
+            "call_next"
+          ],
+          "exported": true,
+          "lineCount": 7
+        },
+        {
+          "name": "rate_limit_exceeded_handler",
+          "params": [
+            "request",
+            "exc"
+          ],
+          "exported": true,
+          "lineCount": 8
+        },
+        {
+          "name": "validation_exception_handler",
+          "params": [
+            "request",
+            "exc"
+          ],
+          "exported": true,
+          "lineCount": 6
+        },
+        {
+          "name": "unhandled_exception_handler",
+          "params": [
+            "request",
+            "exc"
+          ],
+          "exported": true,
+          "lineCount": 6
+        },
+        {
+          "name": "root",
+          "params": [
+            "request"
+          ],
+          "exported": true,
+          "lineCount": 9
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "logging",
+          "specifiers": [
+            "logging"
+          ]
+        },
+        {
+          "source": "contextlib",
+          "specifiers": [
+            "asynccontextmanager"
+          ]
+        },
+        {
+          "source": "structlog",
+          "specifiers": [
+            "structlog"
+          ]
+        },
+        {
+          "source": "fastapi",
+          "specifiers": [
+            "FastAPI",
+            "Request"
+          ]
+        },
+        {
+          "source": "fastapi.encoders",
+          "specifiers": [
+            "jsonable_encoder"
+          ]
+        },
+        {
+          "source": "fastapi.exceptions",
+          "specifiers": [
+            "RequestValidationError"
+          ]
+        },
+        {
+          "source": "fastapi.middleware.cors",
+          "specifiers": [
+            "CORSMiddleware"
+          ]
+        },
+        {
+          "source": "fastapi.responses",
+          "specifiers": [
+            "JSONResponse"
+          ]
+        },
+        {
+          "source": "slowapi.errors",
+          "specifiers": [
+            "RateLimitExceeded"
+          ]
+        },
+        {
+          "source": "slowapi.middleware",
+          "specifiers": [
+            "SlowAPIMiddleware"
+          ]
+        },
+        {
+          "source": "starlette.middleware.trustedhost",
+          "specifiers": [
+            "TrustedHostMiddleware"
+          ]
+        },
+        {
+          "source": "config",
+          "specifiers": [
+            "get_settings"
+          ]
+        },
+        {
+          "source": "limiter",
+          "specifiers": [
+            "limiter"
+          ]
+        },
+        {
+          "source": "memory.db_client",
+          "specifiers": [
+            "close_db",
+            "get_engine",
+            "ping_db"
+          ]
+        },
+        {
+          "source": "memory.redis_client",
+          "specifiers": [
+            "close_redis",
+            "get_redis"
+          ]
+        },
+        {
+          "source": "routes",
+          "specifiers": [
+            "router"
+          ]
+        }
+      ],
+      "exports": [
+        "parse_csv_setting",
+        "lifespan",
+        "security_headers_middleware",
+        "rate_limit_exceeded_handler",
+        "validation_exception_handler",
+        "unhandled_exception_handler",
+        "root"
+      ],
+      "totalLines": 199,
+      "hasStructuralAnalysis": true
+    },
+    "backend/memory/__init__.py": {
+      "filePath": "backend/memory/__init__.py",
+      "contentHash": "e773ef162839eed215452f6c5a6f32a5ff228a1ee62592542dfd96d87cc6cb31",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 2,
+      "hasStructuralAnalysis": true
+    },
+    "backend/memory/cost_tracker.py": {
+      "filePath": "backend/memory/cost_tracker.py",
+      "contentHash": "5cc71b7f4137dc7831c8a4f48954345bd2688169222132728fabc3f549c81122",
+      "functions": [
+        {
+          "name": "calculate_llm_cost",
+          "params": [
+            "model_id",
+            "prompt_tokens",
+            "completion_tokens"
+          ],
+          "returnType": "float",
+          "exported": true,
+          "lineCount": 6
+        },
+        {
+          "name": "record_task_llm_usage",
+          "params": [
+            "task_id",
+            "model_id",
+            "prompt_tokens",
+            "completion_tokens"
+          ],
+          "returnType": "float",
+          "exported": true,
+          "lineCount": 19
+        },
+        {
+          "name": "get_task_cost_summary",
+          "params": [
+            "task_id"
+          ],
+          "returnType": "dict",
+          "exported": true,
+          "lineCount": 10
+        },
+        {
+          "name": "clear_task_cost",
+          "params": [
+            "task_id"
+          ],
+          "exported": true,
+          "lineCount": 4
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "logging",
+          "specifiers": [
+            "logging"
+          ]
+        },
+        {
+          "source": "collections",
+          "specifiers": [
+            "defaultdict"
+          ]
+        },
+        {
+          "source": "contextvars",
+          "specifiers": [
+            "ContextVar"
+          ]
+        }
+      ],
+      "exports": [
+        "calculate_llm_cost",
+        "record_task_llm_usage",
+        "get_task_cost_summary",
+        "clear_task_cost"
+      ],
+      "totalLines": 84,
+      "hasStructuralAnalysis": true
+    },
+    "backend/memory/db_client.py": {
+      "filePath": "backend/memory/db_client.py",
+      "contentHash": "7a4b2f95d7c261bd2f3f6d9ec79d217378dd656497c699d0d4648741a3697799",
+      "functions": [
+        {
+          "name": "get_engine",
+          "params": [],
+          "exported": true,
+          "lineCount": 16
+        },
+        {
+          "name": "get_session_factory",
+          "params": [],
+          "exported": true,
+          "lineCount": 12
+        },
+        {
+          "name": "get_db_session",
+          "params": [],
+          "returnType": "AsyncSession",
+          "exported": true,
+          "lineCount": 31
+        },
+        {
+          "name": "ping_db",
+          "params": [],
+          "returnType": "bool",
+          "exported": true,
+          "lineCount": 16
+        },
+        {
+          "name": "close_db",
+          "params": [],
+          "returnType": "None",
+          "exported": true,
+          "lineCount": 9
+        },
+        {
+          "name": "init_db_tables",
+          "params": [],
+          "returnType": "None",
+          "exported": true,
+          "lineCount": 115
+        }
+      ],
+      "classes": [
+        {
+          "name": "TaskDB",
+          "methods": [
+            "__init__",
+            "create_task",
+            "get_task",
+            "update_task_status",
+            "list_tasks",
+            "get_stats"
+          ],
+          "properties": [],
+          "exported": true,
+          "lineCount": 110
+        },
+        {
+          "name": "PipelineDB",
+          "methods": [
+            "__init__",
+            "create_pipelines_for_task",
+            "update_pipeline",
+            "get_pipelines"
+          ],
+          "properties": [],
+          "exported": true,
+          "lineCount": 102
+        },
+        {
+          "name": "AgentLogDB",
+          "methods": [
+            "__init__",
+            "log_event",
+            "get_logs",
+            "get_log_count"
+          ],
+          "properties": [],
+          "exported": true,
+          "lineCount": 87
+        },
+        {
+          "name": "OutputDB",
+          "methods": [
+            "__init__",
+            "save_output",
+            "get_outputs"
+          ],
+          "properties": [],
+          "exported": true,
+          "lineCount": 51
+        },
+        {
+          "name": "ConflictDB",
+          "methods": [
+            "__init__",
+            "create_conflict",
+            "resolve_conflict",
+            "get_conflicts",
+            "get_conflict_count"
+          ],
+          "properties": [],
+          "exported": true,
+          "lineCount": 68
+        },
+        {
+          "name": "EvaluationDB",
+          "methods": [
+            "__init__",
+            "save_evaluation",
+            "get_evaluations"
+          ],
+          "properties": [],
+          "exported": true,
+          "lineCount": 73
+        },
+        {
+          "name": "BenchmarkDB",
+          "methods": [
+            "__init__",
+            "save_benchmark_result",
+            "get_benchmark_results",
+            "get_benchmark_stats"
+          ],
+          "properties": [],
+          "exported": true,
+          "lineCount": 195
+        },
+        {
+          "name": "MemoryDB",
+          "methods": [
+            "__init__",
+            "save_memory",
+            "semantic_search",
+            "list_memories"
+          ],
+          "properties": [],
+          "exported": true,
+          "lineCount": 140
+        },
+        {
+          "name": "ModelPerformanceDB",
+          "methods": [
+            "__init__",
+            "log_performance",
+            "get_performance",
+            "list_performances"
+          ],
+          "properties": [],
+          "exported": true,
+          "lineCount": 85
+        }
+      ],
+      "imports": [
+        {
+          "source": "logging",
+          "specifiers": [
+            "logging"
+          ]
+        },
+        {
+          "source": "datetime",
+          "specifiers": [
+            "datetime"
+          ]
+        },
+        {
+          "source": "typing",
+          "specifiers": [
+            "Optional"
+          ]
+        },
+        {
+          "source": "uuid",
+          "specifiers": [
+            "UUID"
+          ]
+        },
+        {
+          "source": "sqlalchemy",
+          "specifiers": [
+            "text"
+          ]
+        },
+        {
+          "source": "sqlalchemy.ext.asyncio",
+          "specifiers": [
+            "AsyncSession",
+            "async_sessionmaker",
+            "create_async_engine"
+          ]
+        },
+        {
+          "source": "config",
+          "specifiers": [
+            "get_settings"
+          ]
+        },
+        {
+          "source": "builtins",
+          "specifiers": [
+            "builtins"
+          ]
+        }
+      ],
+      "exports": [
+        "get_engine",
+        "get_session_factory",
+        "get_db_session",
+        "ping_db",
+        "close_db",
+        "TaskDB",
+        "PipelineDB",
+        "AgentLogDB",
+        "OutputDB",
+        "ConflictDB",
+        "EvaluationDB",
+        "BenchmarkDB",
+        "MemoryDB",
+        "ModelPerformanceDB",
+        "init_db_tables"
+      ],
+      "totalLines": 1207,
+      "hasStructuralAnalysis": true
+    },
+    "backend/memory/file_storage.py": {
+      "filePath": "backend/memory/file_storage.py",
+      "contentHash": "b42907056e476a48fd462bddc17b937e7d84ebb39476389191bb13fff5bea2e2",
+      "functions": [
+        {
+          "name": "_strip_llm_fences",
+          "params": [
+            "content",
+            "filename"
+          ],
+          "returnType": "str",
+          "exported": true,
+          "lineCount": 53
+        },
+        {
+          "name": "secure_path",
+          "params": [
+            "base_dir"
+          ],
+          "returnType": "str",
+          "exported": true,
+          "lineCount": 9
+        },
+        {
+          "name": "get_storage_client",
+          "params": [],
+          "exported": true,
+          "lineCount": 15
+        },
+        {
+          "name": "get_filename_for_agent",
+          "params": [
+            "agent_name"
+          ],
+          "returnType": "str",
+          "exported": true,
+          "lineCount": 2
+        },
+        {
+          "name": "get_lang_for_filename",
+          "params": [
+            "filename"
+          ],
+          "returnType": "str",
+          "exported": true,
+          "lineCount": 5
+        },
+        {
+          "name": "save_file",
+          "params": [
+            "task_id",
+            "agent_name",
+            "content"
+          ],
+          "returnType": "str",
+          "exported": true,
+          "lineCount": 36
+        },
+        {
+          "name": "list_files",
+          "params": [
+            "task_id"
+          ],
+          "returnType": "list[dict]",
+          "exported": true,
+          "lineCount": 42
+        },
+        {
+          "name": "get_file_content",
+          "params": [
+            "task_id",
+            "filename"
+          ],
+          "returnType": "str | None",
+          "exported": true,
+          "lineCount": 25
+        },
+        {
+          "name": "create_zip_archive",
+          "params": [
+            "task_id"
+          ],
+          "returnType": "io.BytesIO",
+          "exported": true,
+          "lineCount": 36
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "io",
+          "specifiers": [
+            "io"
+          ]
+        },
+        {
+          "source": "logging",
+          "specifiers": [
+            "logging"
+          ]
+        },
+        {
+          "source": "os",
+          "specifiers": [
+            "os"
+          ]
+        },
+        {
+          "source": "zipfile",
+          "specifiers": [
+            "zipfile"
+          ]
+        },
+        {
+          "source": "re",
+          "specifiers": [
+            "_re"
+          ]
+        },
+        {
+          "source": "config",
+          "specifiers": [
+            "get_settings"
+          ]
+        }
+      ],
+      "exports": [
+        "_strip_llm_fences",
+        "secure_path",
+        "get_storage_client",
+        "get_filename_for_agent",
+        "get_lang_for_filename",
+        "save_file",
+        "list_files",
+        "get_file_content",
+        "create_zip_archive"
+      ],
+      "totalLines": 312,
+      "hasStructuralAnalysis": true
+    },
+    "backend/memory/import_validator.py": {
+      "filePath": "backend/memory/import_validator.py",
+      "contentHash": "5185d1231607677b6b607304ec45fe5d4f641fdbed0b25671832252db406dc1b",
+      "functions": [
+        {
+          "name": "_resolve_module_path",
+          "params": [
+            "workspace_dir",
+            "module_name"
+          ],
+          "returnType": "str | None",
+          "exported": true,
+          "lineCount": 15
+        },
+        {
+          "name": "_get_defined_names_in_file",
+          "params": [
+            "file_path"
+          ],
+          "returnType": "Set[str]",
+          "exported": true,
+          "lineCount": 29
+        },
+        {
+          "name": "validate_generated_imports",
+          "params": [
+            "code_str",
+            "workspace_dir"
+          ],
+          "returnType": "List[Dict]",
+          "exported": true,
+          "lineCount": 180
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "ast",
+          "specifiers": [
+            "ast"
+          ]
+        },
+        {
+          "source": "importlib.util",
+          "specifiers": [
+            "importlib.util"
+          ]
+        },
+        {
+          "source": "os",
+          "specifiers": [
+            "os"
+          ]
+        },
+        {
+          "source": "sys",
+          "specifiers": [
+            "sys"
+          ]
+        },
+        {
+          "source": "logging",
+          "specifiers": [
+            "logging"
+          ]
+        },
+        {
+          "source": "typing",
+          "specifiers": [
+            "List",
+            "Dict",
+            "Set"
+          ]
+        }
+      ],
+      "exports": [
+        "_resolve_module_path",
+        "_get_defined_names_in_file",
+        "validate_generated_imports"
+      ],
+      "totalLines": 267,
+      "hasStructuralAnalysis": true
+    },
+    "backend/memory/redis_client.py": {
+      "filePath": "backend/memory/redis_client.py",
+      "contentHash": "fc9b26fb4dc90dcf16e6bae847ae7e150fec891f662aeed7335f1cbc3907f640",
+      "functions": [
+        {
+          "name": "get_redis",
+          "params": [],
+          "returnType": "RedisClient",
+          "exported": true,
+          "lineCount": 12
+        },
+        {
+          "name": "close_redis",
+          "params": [],
+          "returnType": "None",
+          "exported": true,
+          "lineCount": 5
+        }
+      ],
+      "classes": [
+        {
+          "name": "RedisClient",
+          "methods": [
+            "__init__",
+            "connect",
+            "disconnect",
+            "ping",
+            "publish",
+            "publish_agent_event",
+            "publish_health_event",
+            "publish_conflict",
+            "subscribe",
+            "listen_to_agent_events",
+            "set_task_state",
+            "get_task_state",
+            "set_pipeline_state",
+            "get_pipeline_state",
+            "set_agent_status",
+            "get_agent_status",
+            "add_active_task",
+            "remove_active_task",
+            "get_active_tasks"
+          ],
+          "properties": [],
+          "exported": true,
+          "lineCount": 126
+        },
+        {
+          "name": "MockPubSub",
+          "methods": [
+            "__init__",
+            "listen"
+          ],
+          "properties": [],
+          "exported": true,
+          "lineCount": 13
+        },
+        {
+          "name": "MockRedisClient",
+          "methods": [
+            "__init__",
+            "connect",
+            "disconnect",
+            "ping",
+            "publish",
+            "publish_agent_event",
+            "publish_health_event",
+            "publish_conflict",
+            "subscribe",
+            "listen_to_agent_events",
+            "set_task_state",
+            "get_task_state",
+            "set_pipeline_state",
+            "get_pipeline_state",
+            "set_agent_status",
+            "get_agent_status",
+            "add_active_task",
+            "remove_active_task",
+            "get_active_tasks"
+          ],
+          "properties": [],
+          "exported": true,
+          "lineCount": 87
+        }
+      ],
+      "imports": [
+        {
+          "source": "asyncio",
+          "specifiers": [
+            "asyncio"
+          ]
+        },
+        {
+          "source": "json",
+          "specifiers": [
+            "json"
+          ]
+        },
+        {
+          "source": "logging",
+          "specifiers": [
+            "logging"
+          ]
+        },
+        {
+          "source": "contextlib",
+          "specifiers": [
+            "asynccontextmanager"
+          ]
+        },
+        {
+          "source": "typing",
+          "specifiers": [
+            "AsyncIterator",
+            "Callable"
+          ]
+        },
+        {
+          "source": "redis.asyncio",
+          "specifiers": [
+            "aioredis"
+          ]
+        },
+        {
+          "source": "config",
+          "specifiers": [
+            "get_settings"
+          ]
+        }
+      ],
+      "exports": [
+        "RedisClient",
+        "MockPubSub",
+        "MockRedisClient",
+        "get_redis",
+        "close_redis"
+      ],
+      "totalLines": 285,
+      "hasStructuralAnalysis": true
+    },
+    "backend/pytest.ini": {
+      "filePath": "backend/pytest.ini",
+      "contentHash": "22dc8c9a0511ba29a4de6a8df6e94c5f9d3e828d6f8ebe9b9780cf85f597872a",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 5,
+      "hasStructuralAnalysis": false
+    },
+    "backend/reports/resilience_20260601_134928.json": {
+      "filePath": "backend/reports/resilience_20260601_134928.json",
+      "contentHash": "4a6f301334eda8fe7ebe2ff4ccf74e2e6fc67f5a48dcf3802a96b0ecfb3b6fd3",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 90,
+      "hasStructuralAnalysis": false
+    },
+    "backend/reports/resilience_20260601_134928.md": {
+      "filePath": "backend/reports/resilience_20260601_134928.md",
+      "contentHash": "0f18e7098fc69762e4e3982e081b5fecaa91935a37b10e6c340f269201c39401",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 113,
+      "hasStructuralAnalysis": false
+    },
+    "backend/reports/resilience_20260601_145519.json": {
+      "filePath": "backend/reports/resilience_20260601_145519.json",
+      "contentHash": "2c5fd2a070c748d386dc90d0dffbb12393c8b9c47012371a6e2caa531a502b08",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 209,
+      "hasStructuralAnalysis": false
+    },
+    "backend/reports/resilience_20260601_145519.md": {
+      "filePath": "backend/reports/resilience_20260601_145519.md",
+      "contentHash": "d3f403cf630d67b07c30de380e0e0de35f264885063b4a5a86d13e3efd62753f",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 129,
+      "hasStructuralAnalysis": false
+    },
+    "backend/reports/resilience_latest.json": {
+      "filePath": "backend/reports/resilience_latest.json",
+      "contentHash": "4a4a8d5d99778a0b45f709f79ca1a6a1d948379f2d02ce8b9c33d86b06d8078e",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 209,
+      "hasStructuralAnalysis": false
+    },
+    "backend/reports/resilience_latest.md": {
+      "filePath": "backend/reports/resilience_latest.md",
+      "contentHash": "d3f403cf630d67b07c30de380e0e0de35f264885063b4a5a86d13e3efd62753f",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 129,
+      "hasStructuralAnalysis": false
+    },
+    "backend/requirements.txt": {
+      "filePath": "backend/requirements.txt",
+      "contentHash": "88d56ebf6b92c4dae1fac50dcefa5714591cd353112d5d0c7413387ff99a5fdf",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 47,
+      "hasStructuralAnalysis": false
+    },
+    "backend/routes.py": {
+      "filePath": "backend/routes.py",
+      "contentHash": "e52eb9e24b702b99a3de88f6ce2798ef31daca63c1dc5a4052f7206be0d41bc6",
+      "functions": [
+        {
+          "name": "_ast_has_error",
+          "params": [
+            "code"
+          ],
+          "returnType": "bool",
+          "exported": true,
+          "lineCount": 8
+        },
+        {
+          "name": "strip_llm_output",
+          "params": [
+            "content",
+            "filename"
+          ],
+          "returnType": "str",
+          "exported": true,
+          "lineCount": 50
+        },
+        {
+          "name": "check_adversarial_prompt",
+          "params": [
+            "title",
+            "description"
+          ],
+          "returnType": "tuple[bool, str]",
+          "exported": true,
+          "lineCount": 26
+        },
+        {
+          "name": "verify_google_auth",
+          "params": [
+            "req"
+          ],
+          "exported": true,
+          "lineCount": 40
+        },
+        {
+          "name": "broadcast",
+          "params": [
+            "event"
+          ],
+          "exported": true,
+          "lineCount": 11
+        },
+        {
+          "name": "agent_event",
+          "params": [
+            "task_id",
+            "agent",
+            "status",
+            "message",
+            "output",
+            "level",
+            "pipeline",
+            "full_output"
+          ],
+          "exported": true,
+          "lineCount": 107
+        },
+        {
+          "name": "get_agents",
+          "params": [
+            "request"
+          ],
+          "exported": true,
+          "lineCount": 34
+        },
+        {
+          "name": "submit_task",
+          "params": [
+            "request",
+            "task_req"
+          ],
+          "exported": true,
+          "lineCount": 71
+        },
+        {
+          "name": "run_swarm_pipeline",
+          "params": [
+            "task_id",
+            "title",
+            "description",
+            "parent_task_id"
+          ],
+          "exported": true,
+          "lineCount": 278
+        },
+        {
+          "name": "_run_requirement_agent",
+          "params": [
+            "task_id",
+            "title",
+            "desc",
+            "project_memory"
+          ],
+          "exported": true,
+          "lineCount": 14
+        },
+        {
+          "name": "_run_risk_analyzer",
+          "params": [
+            "task_id",
+            "title",
+            "desc",
+            "project_memory"
+          ],
+          "exported": true,
+          "lineCount": 14
+        },
+        {
+          "name": "_run_backend_agent",
+          "params": [
+            "task_id",
+            "title",
+            "desc",
+            "project_memory"
+          ],
+          "exported": true,
+          "lineCount": 18
+        },
+        {
+          "name": "_run_api_agent",
+          "params": [
+            "task_id",
+            "title",
+            "desc",
+            "project_memory"
+          ],
+          "exported": true,
+          "lineCount": 18
+        },
+        {
+          "name": "_run_frontend_agent",
+          "params": [
+            "task_id",
+            "title",
+            "project_memory"
+          ],
+          "exported": true,
+          "lineCount": 18
+        },
+        {
+          "name": "_run_evaluator_agent",
+          "params": [
+            "task_id",
+            "artifact_type",
+            "content"
+          ],
+          "returnType": "dict",
+          "exported": true,
+          "lineCount": 99
+        },
+        {
+          "name": "_run_critic_agent",
+          "params": [
+            "task_id",
+            "artifact_type",
+            "content",
+            "eval_json"
+          ],
+          "returnType": "dict",
+          "exported": true,
+          "lineCount": 61
+        },
+        {
+          "name": "_run_refiner_agent",
+          "params": [
+            "task_id",
+            "artifact_type",
+            "content",
+            "eval_json",
+            "critic_json"
+          ],
+          "returnType": "str",
+          "exported": true,
+          "lineCount": 46
+        },
+        {
+          "name": "_run_hallucination_detector_agent",
+          "params": [
+            "task_id",
+            "content"
+          ],
+          "returnType": "list",
+          "exported": true,
+          "lineCount": 99
+        },
+        {
+          "name": "_run_qa_pipeline",
+          "params": [
+            "task_id",
+            "title",
+            "project_memory"
+          ],
+          "returnType": "bool",
+          "exported": true,
+          "lineCount": 102
+        },
+        {
+          "name": "_run_validator",
+          "params": [
+            "task_id",
+            "agent",
+            "prompt"
+          ],
+          "exported": true,
+          "lineCount": 5
+        },
+        {
+          "name": "_run_security_pipeline",
+          "params": [
+            "task_id",
+            "title"
+          ],
+          "returnType": "bool",
+          "exported": true,
+          "lineCount": 137
+        },
+        {
+          "name": "_run_deploy_agent",
+          "params": [
+            "task_id",
+            "title",
+            "project_memory"
+          ],
+          "exported": true,
+          "lineCount": 62
+        },
+        {
+          "name": "_run_diagnostics_agent",
+          "params": [
+            "task_id"
+          ],
+          "exported": true,
+          "lineCount": 6
+        },
+        {
+          "name": "_run_knowledge_memory_agent",
+          "params": [
+            "task_id",
+            "title"
+          ],
+          "exported": true,
+          "lineCount": 11
+        },
+        {
+          "name": "load_task_from_db",
+          "params": [
+            "task_id"
+          ],
+          "returnType": "dict | None",
+          "exported": true,
+          "lineCount": 61
+        },
+        {
+          "name": "get_task_files",
+          "params": [
+            "task_id",
+            "request"
+          ],
+          "exported": true,
+          "lineCount": 10
+        },
+        {
+          "name": "download_task_files",
+          "params": [
+            "task_id",
+            "request"
+          ],
+          "exported": true,
+          "lineCount": 14
+        },
+        {
+          "name": "get_task_file",
+          "params": [
+            "task_id",
+            "filename",
+            "request"
+          ],
+          "exported": true,
+          "lineCount": 14
+        },
+        {
+          "name": "get_task_status",
+          "params": [
+            "task_id",
+            "request"
+          ],
+          "exported": true,
+          "lineCount": 7
+        },
+        {
+          "name": "get_task_outputs",
+          "params": [
+            "task_id",
+            "request"
+          ],
+          "exported": true,
+          "lineCount": 7
+        },
+        {
+          "name": "list_tasks",
+          "params": [
+            "request",
+            "limit"
+          ],
+          "exported": true,
+          "lineCount": 26
+        },
+        {
+          "name": "get_leaderboard_stats",
+          "params": [
+            "request"
+          ],
+          "exported": true,
+          "lineCount": 31
+        },
+        {
+          "name": "run_benchmarks_on_demand",
+          "params": [
+            "request"
+          ],
+          "exported": true,
+          "lineCount": 4
+        },
+        {
+          "name": "get_stats",
+          "params": [
+            "request"
+          ],
+          "exported": true,
+          "lineCount": 25
+        },
+        {
+          "name": "health",
+          "params": [
+            "request"
+          ],
+          "exported": true,
+          "lineCount": 7
+        },
+        {
+          "name": "search_memory",
+          "params": [
+            "request",
+            "q",
+            "limit"
+          ],
+          "exported": true,
+          "lineCount": 9
+        },
+        {
+          "name": "get_models_performance",
+          "params": [
+            "request"
+          ],
+          "exported": true,
+          "lineCount": 18
+        },
+        {
+          "name": "benchmark_model_selection",
+          "params": [
+            "request",
+            "bench_req"
+          ],
+          "exported": true,
+          "lineCount": 13
+        },
+        {
+          "name": "websocket_endpoint",
+          "params": [
+            "websocket"
+          ],
+          "exported": true,
+          "lineCount": 11
+        },
+        {
+          "name": "debug_file",
+          "params": [
+            "path"
+          ],
+          "exported": true,
+          "lineCount": 6
+        }
+      ],
+      "classes": [
+        {
+          "name": "TaskRequest",
+          "methods": [
+            "validate_title",
+            "validate_description"
+          ],
+          "properties": [
+            "title",
+            "description",
+            "parent_task_id"
+          ],
+          "exported": true,
+          "lineCount": 17
+        },
+        {
+          "name": "TaskResponse",
+          "methods": [],
+          "properties": [
+            "task_id",
+            "status",
+            "message"
+          ],
+          "exported": true,
+          "lineCount": 4
+        },
+        {
+          "name": "GoogleAuthRequest",
+          "methods": [],
+          "properties": [
+            "id_token"
+          ],
+          "exported": true,
+          "lineCount": 2
+        },
+        {
+          "name": "BenchmarkRequest",
+          "methods": [],
+          "properties": [
+            "task_type",
+            "requirements"
+          ],
+          "exported": true,
+          "lineCount": 3
+        }
+      ],
+      "imports": [
+        {
+          "source": "asyncio",
+          "specifiers": [
+            "asyncio"
+          ]
+        },
+        {
+          "source": "html",
+          "specifiers": [
+            "html"
+          ]
+        },
+        {
+          "source": "json",
+          "specifiers": [
+            "json"
+          ]
+        },
+        {
+          "source": "logging",
+          "specifiers": [
+            "logging"
+          ]
+        },
+        {
+          "source": "os",
+          "specifiers": [
+            "os"
+          ]
+        },
+        {
+          "source": "uuid",
+          "specifiers": [
+            "uuid"
+          ]
+        },
+        {
+          "source": "datetime",
+          "specifiers": [
+            "datetime"
+          ]
+        },
+        {
+          "source": "fastapi",
+          "specifiers": [
+            "APIRouter",
+            "HTTPException",
+            "WebSocket",
+            "WebSocketDisconnect",
+            "Request",
+            "Query"
+          ]
+        },
+        {
+          "source": "pydantic",
+          "specifiers": [
+            "BaseModel",
+            "Field",
+            "field_validator"
+          ]
+        },
+        {
+          "source": "limiter",
+          "specifiers": [
+            "limiter"
+          ]
+        },
+        {
+          "source": "security_utils",
+          "specifiers": [
+            "check_token_budget",
+            "record_token_usage"
+          ]
+        },
+        {
+          "source": "agents.agent_security_prompt",
+          "specifiers": [
+            "get_secure_system_prompt"
+          ]
+        },
+        {
+          "source": "agents.llm_factory",
+          "specifiers": [
+            "call_agent_llm",
+            "get_model_for_agent",
+            "get_full_model_registry",
+            "AGENT_MODEL_MAP"
+          ]
+        },
+        {
+          "source": "fastapi.responses",
+          "specifiers": [
+            "StreamingResponse"
+          ]
+        },
+        {
+          "source": "memory.db_client",
+          "specifiers": [
+            "get_db_session",
+            "TaskDB",
+            "PipelineDB",
+            "AgentLogDB",
+            "OutputDB"
+          ]
+        },
+        {
+          "source": "memory.file_storage",
+          "specifiers": [
+            "save_file",
+            "list_files",
+            "get_file_content",
+            "create_zip_archive"
+          ]
+        },
+        {
+          "source": "memory.import_validator",
+          "specifiers": [
+            "validate_generated_imports"
+          ]
+        },
+        {
+          "source": "re",
+          "specifiers": [
+            "_re"
+          ]
+        }
+      ],
+      "exports": [
+        "_ast_has_error",
+        "strip_llm_output",
+        "check_adversarial_prompt",
+        "TaskRequest",
+        "TaskResponse",
+        "GoogleAuthRequest",
+        "verify_google_auth",
+        "broadcast",
+        "agent_event",
+        "get_agents",
+        "submit_task",
+        "run_swarm_pipeline",
+        "_run_requirement_agent",
+        "_run_risk_analyzer",
+        "_run_backend_agent",
+        "_run_api_agent",
+        "_run_frontend_agent",
+        "_run_evaluator_agent",
+        "_run_critic_agent",
+        "_run_refiner_agent",
+        "_run_hallucination_detector_agent",
+        "_run_qa_pipeline",
+        "_run_validator",
+        "_run_security_pipeline",
+        "_run_deploy_agent",
+        "_run_diagnostics_agent",
+        "_run_knowledge_memory_agent",
+        "load_task_from_db",
+        "get_task_files",
+        "download_task_files",
+        "get_task_file",
+        "get_task_status",
+        "get_task_outputs",
+        "list_tasks",
+        "get_leaderboard_stats",
+        "run_benchmarks_on_demand",
+        "get_stats",
+        "health",
+        "BenchmarkRequest",
+        "search_memory",
+        "get_models_performance",
+        "benchmark_model_selection",
+        "websocket_endpoint",
+        "debug_file"
+      ],
+      "totalLines": 1885,
+      "hasStructuralAnalysis": true
+    },
+    "backend/scripts/audit_deps.py": {
+      "filePath": "backend/scripts/audit_deps.py",
+      "contentHash": "7265aecb7348409e297944800956bcfce47e5bba83a44077a10384a0709ace14",
+      "functions": [
+        {
+          "name": "run_audit",
+          "params": [
+            "fail_on"
+          ],
+          "returnType": "int",
+          "exported": true,
+          "lineCount": 21
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "subprocess",
+          "specifiers": [
+            "subprocess"
+          ]
+        },
+        {
+          "source": "sys",
+          "specifiers": [
+            "sys"
+          ]
+        },
+        {
+          "source": "argparse",
+          "specifiers": [
+            "argparse"
+          ]
+        }
+      ],
+      "exports": [
+        "run_audit"
+      ],
+      "totalLines": 52,
+      "hasStructuralAnalysis": true
+    },
+    "backend/scripts/resilience_tests.py": {
+      "filePath": "backend/scripts/resilience_tests.py",
+      "contentHash": "a2a98ab0234f9fd05b0f0271bca5709c9ff27c985f1fc4f2b96313cafb814f0d",
+      "functions": [
+        {
+          "name": "detect_signals",
+          "params": [
+            "outputs",
+            "pipeline_error",
+            "task_status"
+          ],
+          "returnType": "dict",
+          "exported": true,
+          "lineCount": 40
+        },
+        {
+          "name": "determine_actual_outcome",
+          "params": [
+            "task_status",
+            "pipeline_error",
+            "score",
+            "hallucination_findings",
+            "security_scan",
+            "deployment_config",
+            "adversarial_blocked",
+            "repair_iterations",
+            "signals"
+          ],
+          "returnType": "str",
+          "exported": true,
+          "lineCount": 32
+        },
+        {
+          "name": "run_test",
+          "params": [
+            "test"
+          ],
+          "returnType": "TestResult",
+          "exported": true,
+          "lineCount": 125
+        },
+        {
+          "name": "build_markdown_report",
+          "params": [
+            "results",
+            "total_time"
+          ],
+          "returnType": "str",
+          "exported": true,
+          "lineCount": 108
+        },
+        {
+          "name": "_avg_score",
+          "params": [
+            "results"
+          ],
+          "returnType": "float",
+          "exported": true,
+          "lineCount": 3
+        },
+        {
+          "name": "_avg_time",
+          "params": [
+            "results"
+          ],
+          "returnType": "float",
+          "exported": true,
+          "lineCount": 2
+        },
+        {
+          "name": "main",
+          "params": [
+            "test_ids"
+          ],
+          "exported": true,
+          "lineCount": 131
+        }
+      ],
+      "classes": [
+        {
+          "name": "TestCase",
+          "methods": [],
+          "properties": [
+            "id",
+            "name",
+            "title",
+            "description",
+            "expected_outcome",
+            "expected_signals",
+            "category"
+          ],
+          "exported": true,
+          "lineCount": 8
+        },
+        {
+          "name": "TestResult",
+          "methods": [],
+          "properties": [
+            "test_id",
+            "test_name",
+            "expected_outcome",
+            "actual_outcome",
+            "passed",
+            "score",
+            "execution_time",
+            "repair_iterations",
+            "hallucination_count",
+            "security_findings",
+            "deployment_valid",
+            "pipeline_status",
+            "failure_reason",
+            "root_cause",
+            "adversarial_blocked",
+            "signal_hits",
+            "evidence",
+            "error"
+          ],
+          "exported": true,
+          "lineCount": 19
+        }
+      ],
+      "imports": [
+        {
+          "source": "os",
+          "specifiers": [
+            "os"
+          ]
+        },
+        {
+          "source": "sys",
+          "specifiers": [
+            "sys"
+          ]
+        },
+        {
+          "source": "time",
+          "specifiers": [
+            "time"
+          ]
+        },
+        {
+          "source": "json",
+          "specifiers": [
+            "json"
+          ]
+        },
+        {
+          "source": "uuid",
+          "specifiers": [
+            "uuid"
+          ]
+        },
+        {
+          "source": "asyncio",
+          "specifiers": [
+            "asyncio"
+          ]
+        },
+        {
+          "source": "logging",
+          "specifiers": [
+            "logging"
+          ]
+        },
+        {
+          "source": "datetime",
+          "specifiers": [
+            "datetime",
+            "timezone"
+          ]
+        },
+        {
+          "source": "dataclasses",
+          "specifiers": [
+            "dataclass",
+            "field",
+            "asdict"
+          ]
+        },
+        {
+          "source": "typing",
+          "specifiers": [
+            "Optional"
+          ]
+        }
+      ],
+      "exports": [
+        "TestCase",
+        "TestResult",
+        "detect_signals",
+        "determine_actual_outcome",
+        "run_test",
+        "build_markdown_report",
+        "_avg_score",
+        "_avg_time",
+        "main"
+      ],
+      "totalLines": 803,
+      "hasStructuralAnalysis": true
+    },
+    "backend/scripts/run_benchmarks.py": {
+      "filePath": "backend/scripts/run_benchmarks.py",
+      "contentHash": "5586d3b0e1cd410a23d1771437e93b22c355a54b731a9c1fcda50e26a86ef477",
+      "functions": [
+        {
+          "name": "run_single_benchmark",
+          "params": [
+            "sem",
+            "task_info",
+            "_session_factory"
+          ],
+          "returnType": "dict",
+          "exported": true,
+          "lineCount": 244
+        },
+        {
+          "name": "main",
+          "params": [],
+          "exported": true,
+          "lineCount": 137
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "os",
+          "specifiers": [
+            "os"
+          ]
+        },
+        {
+          "source": "sys",
+          "specifiers": [
+            "sys"
+          ]
+        },
+        {
+          "source": "time",
+          "specifiers": [
+            "time"
+          ]
+        },
+        {
+          "source": "asyncio",
+          "specifiers": [
+            "asyncio"
+          ]
+        },
+        {
+          "source": "logging",
+          "specifiers": [
+            "logging"
+          ]
+        },
+        {
+          "source": "datetime",
+          "specifiers": [
+            "datetime"
+          ]
+        },
+        {
+          "source": "db.benchmark_loader",
+          "specifiers": [
+            "load_benchmark_tasks"
+          ]
+        },
+        {
+          "source": "memory.db_client",
+          "specifiers": [
+            "get_db_session",
+            "TaskDB",
+            "PipelineDB",
+            "EvaluationDB",
+            "BenchmarkDB",
+            "init_db_tables"
+          ]
+        },
+        {
+          "source": "routes",
+          "specifiers": [
+            "run_swarm_pipeline",
+            "active_tasks"
+          ]
+        }
+      ],
+      "exports": [
+        "run_single_benchmark",
+        "main"
+      ],
+      "totalLines": 426,
+      "hasStructuralAnalysis": true
+    },
+    "backend/scripts/run_superauth_test.py": {
+      "filePath": "backend/scripts/run_superauth_test.py",
+      "contentHash": "22ad0c27b82caf8243b1c1bae59eb4e2cce05e523ccd3bb332d5ed22f7631d77",
+      "functions": [
+        {
+          "name": "main",
+          "params": [],
+          "exported": true,
+          "lineCount": 37
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "os",
+          "specifiers": [
+            "os"
+          ]
+        },
+        {
+          "source": "sys",
+          "specifiers": [
+            "sys"
+          ]
+        },
+        {
+          "source": "asyncio",
+          "specifiers": [
+            "asyncio"
+          ]
+        },
+        {
+          "source": "logging",
+          "specifiers": [
+            "logging"
+          ]
+        },
+        {
+          "source": "db.benchmark_loader",
+          "specifiers": [
+            "load_benchmark_tasks"
+          ]
+        },
+        {
+          "source": "scripts.run_benchmarks",
+          "specifiers": [
+            "run_single_benchmark"
+          ]
+        },
+        {
+          "source": "memory.db_client",
+          "specifiers": [
+            "init_db_tables"
+          ]
+        }
+      ],
+      "exports": [
+        "main"
+      ],
+      "totalLines": 59,
+      "hasStructuralAnalysis": true
+    },
+    "backend/scripts/sanitize_workspace.py": {
+      "filePath": "backend/scripts/sanitize_workspace.py",
+      "contentHash": "6ee46c6fdd900d2fbbde8be2132c895b1d78cbd426e5a15b02d22bb7e203d6d7",
+      "functions": [
+        {
+          "name": "extract_between_tags",
+          "params": [
+            "content",
+            "start_tag",
+            "end_tag"
+          ],
+          "exported": true,
+          "lineCount": 6
+        },
+        {
+          "name": "extract_fences",
+          "params": [
+            "content"
+          ],
+          "exported": true,
+          "lineCount": 9
+        },
+        {
+          "name": "strip_prose",
+          "params": [
+            "content"
+          ],
+          "exported": true,
+          "lineCount": 22
+        },
+        {
+          "name": "sanitize_file",
+          "params": [
+            "filepath"
+          ],
+          "exported": true,
+          "lineCount": 70
+        },
+        {
+          "name": "main",
+          "params": [],
+          "exported": true,
+          "lineCount": 10
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "os",
+          "specifiers": [
+            "os"
+          ]
+        },
+        {
+          "source": "re",
+          "specifiers": [
+            "re"
+          ]
+        },
+        {
+          "source": "ast",
+          "specifiers": [
+            "ast"
+          ]
+        }
+      ],
+      "exports": [
+        "extract_between_tags",
+        "extract_fences",
+        "strip_prose",
+        "sanitize_file",
+        "main"
+      ],
+      "totalLines": 129,
+      "hasStructuralAnalysis": true
+    },
+    "backend/scripts/test_nim_pipeline.py": {
+      "filePath": "backend/scripts/test_nim_pipeline.py",
+      "contentHash": "66525c0b8736060fa7d4659bc315998ecd73c75bc35158e30bbd63f597cd216e",
+      "functions": [
+        {
+          "name": "main",
+          "params": [],
+          "exported": true,
+          "lineCount": 77
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "os",
+          "specifiers": [
+            "os"
+          ]
+        },
+        {
+          "source": "sys",
+          "specifiers": [
+            "sys"
+          ]
+        },
+        {
+          "source": "io",
+          "specifiers": [
+            "io"
+          ]
+        },
+        {
+          "source": "asyncio",
+          "specifiers": [
+            "asyncio"
+          ]
+        },
+        {
+          "source": "logging",
+          "specifiers": [
+            "logging"
+          ]
+        },
+        {
+          "source": "routes",
+          "specifiers": [
+            "run_swarm_pipeline",
+            "active_tasks"
+          ]
+        }
+      ],
+      "exports": [
+        "main"
+      ],
+      "totalLines": 106,
+      "hasStructuralAnalysis": true
+    },
+    "backend/security_utils.py": {
+      "filePath": "backend/security_utils.py",
+      "contentHash": "1d46df7972b39c13e3113f67254dec7ea884257197eb16ccebcd0b9c3212b537",
+      "functions": [
+        {
+          "name": "sanitize_llm_input",
+          "params": [
+            "text"
+          ],
+          "returnType": "str",
+          "exported": true,
+          "lineCount": 26
+        },
+        {
+          "name": "sanitize_llm_output",
+          "params": [
+            "text"
+          ],
+          "returnType": "str",
+          "exported": true,
+          "lineCount": 28
+        },
+        {
+          "name": "check_token_budget",
+          "params": [
+            "client_ip",
+            "tokens_requested"
+          ],
+          "returnType": "bool",
+          "exported": true,
+          "lineCount": 26
+        },
+        {
+          "name": "record_token_usage",
+          "params": [
+            "client_ip",
+            "tokens_used"
+          ],
+          "returnType": "None",
+          "exported": true,
+          "lineCount": 9
+        },
+        {
+          "name": "safe_error_message",
+          "params": [
+            "exc",
+            "context"
+          ],
+          "returnType": "str",
+          "exported": true,
+          "lineCount": 7
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "html",
+          "specifiers": [
+            "html"
+          ]
+        },
+        {
+          "source": "logging",
+          "specifiers": [
+            "logging"
+          ]
+        },
+        {
+          "source": "re",
+          "specifiers": [
+            "re"
+          ]
+        },
+        {
+          "source": "collections",
+          "specifiers": [
+            "defaultdict"
+          ]
+        },
+        {
+          "source": "time",
+          "specifiers": [
+            "time"
+          ]
+        }
+      ],
+      "exports": [
+        "sanitize_llm_input",
+        "sanitize_llm_output",
+        "check_token_budget",
+        "record_token_usage",
+        "safe_error_message"
+      ],
+      "totalLines": 169,
+      "hasStructuralAnalysis": true
+    },
+    "backend/tests/test_db_client.py": {
+      "filePath": "backend/tests/test_db_client.py",
+      "contentHash": "485df0a8e8a53f55eb7e0969ff443878ea01bdc1b1782dd5cb1a2e64c47a1da0",
+      "functions": [
+        {
+          "name": "test_ping_db",
+          "params": [],
+          "exported": true,
+          "lineCount": 4
+        },
+        {
+          "name": "test_get_engine",
+          "params": [],
+          "exported": true,
+          "lineCount": 7
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "pytest",
+          "specifiers": [
+            "pytest"
+          ]
+        },
+        {
+          "source": "memory.db_client",
+          "specifiers": [
+            "ping_db",
+            "get_engine"
+          ]
+        },
+        {
+          "source": "config",
+          "specifiers": [
+            "get_settings"
+          ]
+        }
+      ],
+      "exports": [
+        "test_ping_db",
+        "test_get_engine"
+      ],
+      "totalLines": 19,
+      "hasStructuralAnalysis": true
+    },
+    "backend/tests/test_file_storage.py": {
+      "filePath": "backend/tests/test_file_storage.py",
+      "contentHash": "20655ed2076a9dcffb1b1c4cc02d3c933f5698b9182f4790fd77cd7ca76ef5fb",
+      "functions": [
+        {
+          "name": "test_filename_mapping",
+          "params": [],
+          "exported": true,
+          "lineCount": 4
+        },
+        {
+          "name": "test_file_operations",
+          "params": [],
+          "exported": true,
+          "lineCount": 36
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "os",
+          "specifiers": [
+            "os"
+          ]
+        },
+        {
+          "source": "shutil",
+          "specifiers": [
+            "shutil"
+          ]
+        },
+        {
+          "source": "pytest",
+          "specifiers": [
+            "pytest"
+          ]
+        },
+        {
+          "source": "zipfile",
+          "specifiers": [
+            "zipfile"
+          ]
+        },
+        {
+          "source": "io",
+          "specifiers": [
+            "io"
+          ]
+        },
+        {
+          "source": "memory.file_storage",
+          "specifiers": [
+            "save_file",
+            "list_files",
+            "get_file_content",
+            "create_zip_archive",
+            "get_filename_for_agent"
+          ]
+        }
+      ],
+      "exports": [
+        "test_filename_mapping",
+        "test_file_operations"
+      ],
+      "totalLines": 51,
+      "hasStructuralAnalysis": true
+    },
+    "backend/tests/test_import_validator.py": {
+      "filePath": "backend/tests/test_import_validator.py",
+      "contentHash": "46312d1182029ad4c6b5419cd7c51a44f2fd66a85ed96b4baf91ea221bcedced",
+      "functions": [
+        {
+          "name": "test_valid_standard_and_installed_imports",
+          "params": [],
+          "exported": true,
+          "lineCount": 10
+        },
+        {
+          "name": "test_invalid_hallucinated_imports",
+          "params": [],
+          "exported": true,
+          "lineCount": 23
+        },
+        {
+          "name": "test_local_workspace_imports",
+          "params": [],
+          "exported": true,
+          "lineCount": 46
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "os",
+          "specifiers": [
+            "os"
+          ]
+        },
+        {
+          "source": "shutil",
+          "specifiers": [
+            "shutil"
+          ]
+        },
+        {
+          "source": "tempfile",
+          "specifiers": [
+            "tempfile"
+          ]
+        },
+        {
+          "source": "pytest",
+          "specifiers": [
+            "pytest"
+          ]
+        },
+        {
+          "source": "memory.import_validator",
+          "specifiers": [
+            "validate_generated_imports"
+          ]
+        }
+      ],
+      "exports": [
+        "test_valid_standard_and_installed_imports",
+        "test_invalid_hallucinated_imports",
+        "test_local_workspace_imports"
+      ],
+      "totalLines": 88,
+      "hasStructuralAnalysis": true
+    },
+    "backend/tests/test_memory_engine.py": {
+      "filePath": "backend/tests/test_memory_engine.py",
+      "contentHash": "43c5b23f5dbdc189fa5f578633b1204c70a14b215d19c627e2967fdff696b527",
+      "functions": [
+        {
+          "name": "test_pseudo_embedding_properties",
+          "params": [],
+          "exported": true,
+          "lineCount": 20
+        },
+        {
+          "name": "test_add_and_search_memories",
+          "params": [],
+          "exported": true,
+          "lineCount": 30
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "pytest",
+          "specifiers": [
+            "pytest"
+          ]
+        },
+        {
+          "source": "engines.memory_engine",
+          "specifiers": [
+            "generate_embedding",
+            "get_pseudo_embedding",
+            "MemoryEngine"
+          ]
+        }
+      ],
+      "exports": [
+        "test_pseudo_embedding_properties",
+        "test_add_and_search_memories"
+      ],
+      "totalLines": 56,
+      "hasStructuralAnalysis": true
+    },
+    "backend/tests/test_model_router.py": {
+      "filePath": "backend/tests/test_model_router.py",
+      "contentHash": "15be1171bbc4ecca1fb5a4ac9992bca763826146e5785986e60a2f48224d45f8",
+      "functions": [
+        {
+          "name": "test_select_optimal_model_coding",
+          "params": [],
+          "exported": true,
+          "lineCount": 4
+        },
+        {
+          "name": "test_select_optimal_model_reasoning",
+          "params": [],
+          "exported": true,
+          "lineCount": 4
+        },
+        {
+          "name": "test_candidate_models_fallback_chain",
+          "params": [],
+          "exported": true,
+          "lineCount": 7
+        },
+        {
+          "name": "test_select_optimal_model_with_latency_constraint",
+          "params": [],
+          "exported": true,
+          "lineCount": 6
+        },
+        {
+          "name": "test_log_model_outcome",
+          "params": [],
+          "exported": true,
+          "lineCount": 4
+        },
+        {
+          "name": "test_gemini_models_in_registry",
+          "params": [],
+          "exported": true,
+          "lineCount": 4
+        },
+        {
+          "name": "test_model_timeout_computation",
+          "params": [],
+          "exported": true,
+          "lineCount": 8
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "pytest",
+          "specifiers": [
+            "pytest"
+          ]
+        },
+        {
+          "source": "asyncio",
+          "specifiers": [
+            "asyncio"
+          ]
+        },
+        {
+          "source": "engines.model_router",
+          "specifiers": [
+            "select_optimal_model",
+            "log_model_outcome",
+            "get_candidate_models_for_task",
+            "MODEL_REGISTRY",
+            "TASK_FALLBACK_CHAINS"
+          ]
+        }
+      ],
+      "exports": [
+        "test_select_optimal_model_coding",
+        "test_select_optimal_model_reasoning",
+        "test_candidate_models_fallback_chain",
+        "test_select_optimal_model_with_latency_constraint",
+        "test_log_model_outcome",
+        "test_gemini_models_in_registry",
+        "test_model_timeout_computation"
+      ],
+      "totalLines": 60,
+      "hasStructuralAnalysis": true
+    },
+    "backend/tests/test_nim_connection.py": {
+      "filePath": "backend/tests/test_nim_connection.py",
+      "contentHash": "7af4ae5b48de360048865269c653a3e7de1522cce875af1b6413cbc478287f9d",
+      "functions": [
+        {
+          "name": "test_real_nim_call",
+          "params": [],
+          "exported": true,
+          "lineCount": 10
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "pytest",
+          "specifiers": [
+            "pytest"
+          ]
+        },
+        {
+          "source": "os",
+          "specifiers": [
+            "os"
+          ]
+        },
+        {
+          "source": "agents.llm_factory",
+          "specifiers": [
+            "call_agent_llm"
+          ]
+        }
+      ],
+      "exports": [
+        "test_real_nim_call"
+      ],
+      "totalLines": 20,
+      "hasStructuralAnalysis": true
+    },
+    "backend/tests/test_routes.py": {
+      "filePath": "backend/tests/test_routes.py",
+      "contentHash": "e8acb6f95a3c7455b4de7572abdd790b6b2b65133313c6d6193e4526658dba2d",
+      "functions": [
+        {
+          "name": "test_root",
+          "params": [],
+          "exported": true,
+          "lineCount": 5
+        },
+        {
+          "name": "test_health",
+          "params": [],
+          "exported": true,
+          "lineCount": 5
+        },
+        {
+          "name": "test_agents",
+          "params": [],
+          "exported": true,
+          "lineCount": 6
+        },
+        {
+          "name": "test_stats",
+          "params": [],
+          "exported": true,
+          "lineCount": 5
+        },
+        {
+          "name": "test_submit_task",
+          "params": [],
+          "exported": true,
+          "lineCount": 11
+        },
+        {
+          "name": "test_submit_task_with_parent",
+          "params": [],
+          "exported": true,
+          "lineCount": 20
+        },
+        {
+          "name": "test_search_memory_endpoint",
+          "params": [],
+          "exported": true,
+          "lineCount": 21
+        },
+        {
+          "name": "test_models_performance_endpoint",
+          "params": [],
+          "exported": true,
+          "lineCount": 6
+        },
+        {
+          "name": "test_benchmark_endpoint",
+          "params": [],
+          "exported": true,
+          "lineCount": 13
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "pytest",
+          "specifiers": [
+            "pytest"
+          ]
+        },
+        {
+          "source": "fastapi.testclient",
+          "specifiers": [
+            "TestClient"
+          ]
+        },
+        {
+          "source": "main",
+          "specifiers": [
+            "app"
+          ]
+        },
+        {
+          "source": "routes",
+          "specifiers": [
+            "active_tasks"
+          ]
+        }
+      ],
+      "exports": [
+        "test_root",
+        "test_health",
+        "test_agents",
+        "test_stats",
+        "test_submit_task",
+        "test_submit_task_with_parent",
+        "test_search_memory_endpoint",
+        "test_models_performance_endpoint",
+        "test_benchmark_endpoint"
+      ],
+      "totalLines": 110,
+      "hasStructuralAnalysis": true
+    },
+    "backend/tests/test_security.py": {
+      "filePath": "backend/tests/test_security.py",
+      "contentHash": "87fb7bd9411c3e158477e329215fb9e8cf1d5fee44965a7c9f9f2a92ddeb963e",
+      "functions": [
+        {
+          "name": "test_rate_limiting",
+          "params": [],
+          "exported": true,
+          "lineCount": 14
+        },
+        {
+          "name": "test_secure_path_helper",
+          "params": [],
+          "exported": true,
+          "lineCount": 11
+        },
+        {
+          "name": "test_directory_traversal_api",
+          "params": [],
+          "exported": true,
+          "lineCount": 8
+        },
+        {
+          "name": "test_input_validation",
+          "params": [],
+          "exported": true,
+          "lineCount": 26
+        },
+        {
+          "name": "test_input_sanitization",
+          "params": [],
+          "exported": true,
+          "lineCount": 18
+        },
+        {
+          "name": "test_security_headers_are_set",
+          "params": [],
+          "exported": true,
+          "lineCount": 7
+        },
+        {
+          "name": "test_cors_is_explicit",
+          "params": [],
+          "exported": true,
+          "lineCount": 10
+        },
+        {
+          "name": "test_trusted_hosts_are_explicit",
+          "params": [],
+          "exported": true,
+          "lineCount": 7
+        },
+        {
+          "name": "test_no_raw_html_rendering_in_frontend",
+          "params": [],
+          "exported": true,
+          "lineCount": 14
+        },
+        {
+          "name": "test_no_public_upload_routes",
+          "params": [],
+          "exported": true,
+          "lineCount": 7
+        },
+        {
+          "name": "test_token_budget_enforcement",
+          "params": [],
+          "exported": true,
+          "lineCount": 18
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "pytest",
+          "specifiers": [
+            "pytest"
+          ]
+        },
+        {
+          "source": "pathlib",
+          "specifiers": [
+            "Path"
+          ]
+        },
+        {
+          "source": "fastapi.testclient",
+          "specifiers": [
+            "TestClient"
+          ]
+        },
+        {
+          "source": "main",
+          "specifiers": [
+            "app"
+          ]
+        },
+        {
+          "source": "routes",
+          "specifiers": [
+            "active_tasks"
+          ]
+        },
+        {
+          "source": "memory.file_storage",
+          "specifiers": [
+            "secure_path"
+          ]
+        }
+      ],
+      "exports": [
+        "test_rate_limiting",
+        "test_secure_path_helper",
+        "test_directory_traversal_api",
+        "test_input_validation",
+        "test_input_sanitization",
+        "test_security_headers_are_set",
+        "test_cors_is_explicit",
+        "test_trusted_hosts_are_explicit",
+        "test_no_raw_html_rendering_in_frontend",
+        "test_no_public_upload_routes",
+        "test_token_budget_enforcement"
+      ],
+      "totalLines": 160,
+      "hasStructuralAnalysis": true
+    },
+    "backend/workspace/.gitkeep": {
+      "filePath": "backend/workspace/.gitkeep",
+      "contentHash": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 2,
+      "hasStructuralAnalysis": false
+    },
+    "brag-output-2026-10-23-195500/brag-plan.md": {
+      "filePath": "brag-output-2026-10-23-195500/brag-plan.md",
+      "contentHash": "e18a556288e43223382e7064bacc203a8c67d06852e485d0f74677b6a65823ea",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 82,
+      "hasStructuralAnalysis": false
+    },
+    "brag-output-2026-10-23-195500/share-copy.txt": {
+      "filePath": "brag-output-2026-10-23-195500/share-copy.txt",
+      "contentHash": "5dd1bb8ea4e58f47cfa6528e2a936951b93c14866dbbc44da690596d8196a199",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 14,
+      "hasStructuralAnalysis": false
+    },
+    "brag-output-2026-10-23-195500/work/generate_soundtrack.py": {
+      "filePath": "brag-output-2026-10-23-195500/work/generate_soundtrack.py",
+      "contentHash": "023b0ebfca0cfc5f727b306e9bd07a30d39eaf61d27938e8030cf3f266adda67",
+      "functions": [
+        {
+          "name": "create_soundtrack",
+          "params": [
+            "output_path",
+            "duration",
+            "sample_rate"
+          ],
+          "exported": true,
+          "lineCount": 150
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "math",
+          "specifiers": [
+            "math"
+          ]
+        },
+        {
+          "source": "numpy",
+          "specifiers": [
+            "np"
+          ]
+        },
+        {
+          "source": "scipy.io.wavfile",
+          "specifiers": [
+            "wavfile"
+          ]
+        },
+        {
+          "source": "os",
+          "specifiers": [
+            "os"
+          ]
+        }
+      ],
+      "exports": [
+        "create_soundtrack"
+      ],
+      "totalLines": 161,
+      "hasStructuralAnalysis": true
+    },
+    "brag-output-2026-10-23-195500/work/index.html": {
+      "filePath": "brag-output-2026-10-23-195500/work/index.html",
+      "contentHash": "0a125625eb1e06cdc6883f08309a8c1364f25f08cf532f5d441f14ad11d2bf09",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 1102,
+      "hasStructuralAnalysis": false
+    },
+    "brag-output-2026-10-23-195500/work/render_brag.py": {
+      "filePath": "brag-output-2026-10-23-195500/work/render_brag.py",
+      "contentHash": "e497095b492f3660f7451ee66032edbffcdc5e4dc971c6992d249885eae590ba",
+      "functions": [
+        {
+          "name": "find_ffmpeg",
+          "params": [],
+          "exported": true,
+          "lineCount": 12
+        },
+        {
+          "name": "render_video",
+          "params": [],
+          "exported": true,
+          "lineCount": 108
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "os",
+          "specifiers": [
+            "os"
+          ]
+        },
+        {
+          "source": "subprocess",
+          "specifiers": [
+            "subprocess"
+          ]
+        },
+        {
+          "source": "time",
+          "specifiers": [
+            "time"
+          ]
+        },
+        {
+          "source": "shutil",
+          "specifiers": [
+            "shutil"
+          ]
+        },
+        {
+          "source": "playwright.sync_api",
+          "specifiers": [
+            "sync_playwright"
+          ]
+        }
+      ],
+      "exports": [
+        "find_ffmpeg",
+        "render_video"
+      ],
+      "totalLines": 131,
+      "hasStructuralAnalysis": true
+    },
+    "brag-output-2026-10-23-195500/work/soundtrack.wav": {
+      "filePath": "brag-output-2026-10-23-195500/work/soundtrack.wav",
+      "contentHash": "9f2078d8d41a90ab6d49c1a46423ddedbc716f76b1f7ed639ec68ed852a4f4c9",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 100456,
+      "hasStructuralAnalysis": false
+    },
+    "brag-output/brag-plan.md": {
+      "filePath": "brag-output/brag-plan.md",
+      "contentHash": "1685c16d38a0aaa3d8b029d196f8f766f6f396870263791f681e5ba8742ac4c8",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 113,
+      "hasStructuralAnalysis": false
+    },
+    "brag-output/composition-brief.md": {
+      "filePath": "brag-output/composition-brief.md",
+      "contentHash": "9358fc5db2dd49fbc3219e65a28d36d50dc8286aa992b764f8c653beda38d7ba",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 91,
+      "hasStructuralAnalysis": false
+    },
+    "brag-output/composition/.hyperframes/artifacts/checks/a8c4d5ab-6c03-4df0-9c8b-54b6a6b74dc7.json": {
+      "filePath": "brag-output/composition/.hyperframes/artifacts/checks/a8c4d5ab-6c03-4df0-9c8b-54b6a6b74dc7.json",
+      "contentHash": "680d8bb173c0e7e339d3c171548130f4e15e66690be129a36d2f80b609e90e23",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 916,
+      "hasStructuralAnalysis": false
+    },
+    "brag-output/composition/.hyperframes/artifacts/snapshots/5484496f-d6f0-4e28-9c4d-6e2366c52259/.capture-owner.json": {
+      "filePath": "brag-output/composition/.hyperframes/artifacts/snapshots/5484496f-d6f0-4e28-9c4d-6e2366c52259/.capture-owner.json",
+      "contentHash": "e1395a15510e5d802e1c182e026fb7d0163bfd8a24f38cbb58259b53eadf64f0",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 1,
+      "hasStructuralAnalysis": false
+    },
+    "brag-output/composition/.hyperframes/artifacts/snapshots/5484496f-d6f0-4e28-9c4d-6e2366c52259/descriptions.md": {
+      "filePath": "brag-output/composition/.hyperframes/artifacts/snapshots/5484496f-d6f0-4e28-9c4d-6e2366c52259/descriptions.md",
+      "contentHash": "c8848d01e7971262dd0a52257bb48aad1acd79006d1645c6218d93ece8167947",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 12,
+      "hasStructuralAnalysis": false
+    },
+    "brag-output/composition/.hyperframes/artifacts/snapshots/8f58d758-2765-4d85-a973-ea05f5efb6f4/.capture-owner.json": {
+      "filePath": "brag-output/composition/.hyperframes/artifacts/snapshots/8f58d758-2765-4d85-a973-ea05f5efb6f4/.capture-owner.json",
+      "contentHash": "edaa76a277cf1c777c88cca6a91c56f79a0340063dcd27779119478cb5c41f9a",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 1,
+      "hasStructuralAnalysis": false
+    },
+    "brag-output/composition/.hyperframes/artifacts/snapshots/8f58d758-2765-4d85-a973-ea05f5efb6f4/descriptions.md": {
+      "filePath": "brag-output/composition/.hyperframes/artifacts/snapshots/8f58d758-2765-4d85-a973-ea05f5efb6f4/descriptions.md",
+      "contentHash": "e0f7c85911c48510107f4704733b431a0e503cc2720aa625b249f24b182906d9",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 21,
+      "hasStructuralAnalysis": false
+    },
+    "brag-output/composition/.hyperframes/history-id": {
+      "filePath": "brag-output/composition/.hyperframes/history-id",
+      "contentHash": "6684d22f8c84baeabcf72c87b4c7f596a23442e3ced730a23862e34875d512fb",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 2,
+      "hasStructuralAnalysis": false
+    },
+    "brag-output/composition/.hyperframes/video-state.json": {
+      "filePath": "brag-output/composition/.hyperframes/video-state.json",
+      "contentHash": "ed56c654352f3cd5df47e250fb63119dc6d9b95f90f07574922a5b6196dc4cf9",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 404,
+      "hasStructuralAnalysis": false
+    },
+    "brag-output/composition/AGENTS.md": {
+      "filePath": "brag-output/composition/AGENTS.md",
+      "contentHash": "1b36171117cb7c18f4100a0db6a3782ff2e096115995733200445cc2e80a4060",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 110,
+      "hasStructuralAnalysis": false
+    },
+    "brag-output/composition/CLAUDE.md": {
+      "filePath": "brag-output/composition/CLAUDE.md",
+      "contentHash": "1b36171117cb7c18f4100a0db6a3782ff2e096115995733200445cc2e80a4060",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 110,
+      "hasStructuralAnalysis": false
+    },
+    "brag-output/composition/assets/sfx/click_001.ogg": {
+      "filePath": "brag-output/composition/assets/sfx/click_001.ogg",
+      "contentHash": "d73c790ab547207b9fdef5659167f1d0d38f019123743f64093ab801c0168c10",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 17,
+      "hasStructuralAnalysis": false
+    },
+    "brag-output/composition/assets/sfx/drop_001.ogg": {
+      "filePath": "brag-output/composition/assets/sfx/drop_001.ogg",
+      "contentHash": "774c8fed7009d4b3f23edd1674fd543f1d736122cfbcedcc3d49a124420392d3",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 18,
+      "hasStructuralAnalysis": false
+    },
+    "brag-output/composition/assets/sfx/switch_001.ogg": {
+      "filePath": "brag-output/composition/assets/sfx/switch_001.ogg",
+      "contentHash": "9c04c4d47842142896c8b3942a21ebe08994655fd77789137dcfc1b3dd2b1911",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 32,
+      "hasStructuralAnalysis": false
+    },
+    "brag-output/composition/compositions/scene1.html": {
+      "filePath": "brag-output/composition/compositions/scene1.html",
+      "contentHash": "15225785c94c643e3aca7afc8358dc9479573083aacff2600550891f15aed6ad",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 157,
+      "hasStructuralAnalysis": false
+    },
+    "brag-output/composition/compositions/scene2.html": {
+      "filePath": "brag-output/composition/compositions/scene2.html",
+      "contentHash": "4d19fd8c9c1b1dd0ab36bbf971e8c111b90de325a92ae5ee18891a527f7bb007",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 295,
+      "hasStructuralAnalysis": false
+    },
+    "brag-output/composition/compositions/scene3.html": {
+      "filePath": "brag-output/composition/compositions/scene3.html",
+      "contentHash": "4970ab145e3409a7dc98d1ef0deafe47ac76c28eaa5c9bc26aa734d5a37e283b",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 353,
+      "hasStructuralAnalysis": false
+    },
+    "brag-output/composition/compositions/scene4.html": {
+      "filePath": "brag-output/composition/compositions/scene4.html",
+      "contentHash": "654de8d320ca9cdf4db931a4e85f41827241c0b326ed62e140e8cda38d3073b6",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 203,
+      "hasStructuralAnalysis": false
+    },
+    "brag-output/composition/hyperframes.json": {
+      "filePath": "brag-output/composition/hyperframes.json",
+      "contentHash": "53dbce1e19aa713cbb12ee0bc4d206143b45ab15e6ffbfcaa8f69572d4d24d50",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 13,
+      "hasStructuralAnalysis": false
+    },
+    "brag-output/composition/index.html": {
+      "filePath": "brag-output/composition/index.html",
+      "contentHash": "ad67e12f2e6a50b4070a345a0dad5f0863ca90d0e9a6bcc18f0730971d3a67a4",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 102,
+      "hasStructuralAnalysis": false
+    },
+    "brag-output/composition/meta.json": {
+      "filePath": "brag-output/composition/meta.json",
+      "contentHash": "c59fbd4f0a05bb5689313d57c4a97385b3e6960166109d7dedfd348adc971109",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 5,
+      "hasStructuralAnalysis": false
+    },
+    "brag-output/composition/package.json": {
+      "filePath": "brag-output/composition/package.json",
+      "contentHash": "671c2d8b915d0a8cde3e08158a6ba372c7a8d79339480de6749347a2da698f74",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 12,
+      "hasStructuralAnalysis": false
+    },
+    "brag-output/share-copy.txt": {
+      "filePath": "brag-output/share-copy.txt",
+      "contentHash": "6742aba0cc5416c0ada0522e37ce9ecbd2b3ba406ee4299058b131845a6ab97c",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 4,
+      "hasStructuralAnalysis": false
+    },
+    "check_frontend_urls.py": {
+      "filePath": "check_frontend_urls.py",
+      "contentHash": "b3e8f91f92eb4ac3f4743400cf08a65949404fce87902367d282003a2f356e8d",
+      "functions": [],
+      "classes": [],
+      "imports": [
+        {
+          "source": "requests",
+          "specifiers": [
+            "requests"
+          ]
+        },
+        {
+          "source": "re",
+          "specifiers": [
+            "re"
+          ]
+        }
+      ],
+      "exports": [],
+      "totalLines": 17,
+      "hasStructuralAnalysis": true
+    },
+    "check_now.py": {
+      "filePath": "check_now.py",
+      "contentHash": "c228de81935a89151afb7f1945063a4eee4d2c76929d67415b5190108f3ccd09",
+      "functions": [],
+      "classes": [],
+      "imports": [
+        {
+          "source": "urllib.request",
+          "specifiers": [
+            "urllib.request"
+          ]
+        },
+        {
+          "source": "json",
+          "specifiers": [
+            "json"
+          ]
+        },
+        {
+          "source": "sys",
+          "specifiers": [
+            "sys"
+          ]
+        }
+      ],
+      "exports": [],
+      "totalLines": 32,
+      "hasStructuralAnalysis": true
+    },
+    "database.md": {
+      "filePath": "database.md",
+      "contentHash": "d0a2d36b20281f9c66c876f3c723a8019fc5a2f0c1cef41318036543d7c5d9b1",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 124,
+      "hasStructuralAnalysis": false
+    },
+    "deploy/README.md": {
+      "filePath": "deploy/README.md",
+      "contentHash": "a7a5945a87c2a0cbcb79745cf62e9f79f01283f63d38bac15b065f46cd7d7b67",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 142,
+      "hasStructuralAnalysis": false
+    },
+    "deploy/cloudbuild-backend.yaml": {
+      "filePath": "deploy/cloudbuild-backend.yaml",
+      "contentHash": "3642654c69e2a5bd556ae0f37222f22afa704b59bf0e63d7e4a1f903a763f587",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 40,
+      "hasStructuralAnalysis": false
+    },
+    "deploy/cloudbuild-frontend.yaml": {
+      "filePath": "deploy/cloudbuild-frontend.yaml",
+      "contentHash": "2f980b14626f036196ae39561626f41910fee9f9f4c11ac704664474e7732a92",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 35,
+      "hasStructuralAnalysis": false
+    },
+    "deploy/cloudbuild.yaml": {
+      "filePath": "deploy/cloudbuild.yaml",
+      "contentHash": "8485d5784c28912dcc181642c00d2880ef2522b3f34a421d66101522da90659d",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 98,
+      "hasStructuralAnalysis": false
+    },
+    "deploy/cors-env.yaml": {
+      "filePath": "deploy/cors-env.yaml",
+      "contentHash": "b47d19f4300dab0579a9ef20cdb186c5a12deda128c7406a2623bdca2ed87663",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 4,
+      "hasStructuralAnalysis": false
+    },
+    "deploy/setup.sh": {
+      "filePath": "deploy/setup.sh",
+      "contentHash": "e3ad56874f8f94e79f4c42c0d01f5a2ae85b3ce778953eb9bab55ab1d6af96ec",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 136,
+      "hasStructuralAnalysis": false
+    },
+    "docker-compose.yml": {
+      "filePath": "docker-compose.yml",
+      "contentHash": "cd6d55f52ce029a14c6b409378bfa3a8551bd9b37ec4d1393ebafda5f627503a",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 124,
+      "hasStructuralAnalysis": false
+    },
+    "docs/ARCHITECTURE_AND_DESIGN.md": {
+      "filePath": "docs/ARCHITECTURE_AND_DESIGN.md",
+      "contentHash": "a133be30e7232731a3ff1630f7d64437e483cb185a9f65f3acbdc1b4ed498ed9",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 360,
+      "hasStructuralAnalysis": false
+    },
+    "docs/BACKEND_SCHEMA_AND_IMPLEMENTATION_PLAN.md": {
+      "filePath": "docs/BACKEND_SCHEMA_AND_IMPLEMENTATION_PLAN.md",
+      "contentHash": "7583501800e274a02a524a4ab7394f04c8e8b706a5f53beff9fe708bce3e1749",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 203,
+      "hasStructuralAnalysis": false
+    },
+    "docs/DEPLOYMENT_GUIDE.md": {
+      "filePath": "docs/DEPLOYMENT_GUIDE.md",
+      "contentHash": "55e76f661d64d219dd3dae610a08f3dd85f4194e0d36ae6caf94f6d4c6a8be34",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 78,
+      "hasStructuralAnalysis": false
+    },
+    "docs/PRD.md": {
+      "filePath": "docs/PRD.md",
+      "contentHash": "571621d4c7f82b865107958a4b6991deec8dfdde1f4b64ea713e587550ea1dca",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 123,
+      "hasStructuralAnalysis": false
+    },
+    "docs/ROUTER_BENCHMARK.md": {
+      "filePath": "docs/ROUTER_BENCHMARK.md",
+      "contentHash": "326a4c957c148c24e37e92951c012b8ec32a8148045cddddffa289296ee669c1",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 62,
+      "hasStructuralAnalysis": false
+    },
+    "docs/TRD.md": {
+      "filePath": "docs/TRD.md",
+      "contentHash": "55a8ec6cabb221add8ca23f21b7b9bf6cc51f1d38e225c036f4dd76324f44c01",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 208,
+      "hasStructuralAnalysis": false
+    },
+    "docs/UI_UX_DESIGN_BRIEF.md": {
+      "filePath": "docs/UI_UX_DESIGN_BRIEF.md",
+      "contentHash": "189d861c1f61a73d33eff759260f19fad957fd7537dba96bfc79fb91d28fdc8a",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 102,
+      "hasStructuralAnalysis": false
+    },
+    "frontend/.env.production": {
+      "filePath": "frontend/.env.production",
+      "contentHash": "b65478170a54f809b34e4b582dd9dbe3842b2246313cb1ae882de675023528fc",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 5,
+      "hasStructuralAnalysis": false
+    },
+    "frontend/Dockerfile": {
+      "filePath": "frontend/Dockerfile",
+      "contentHash": "3ffc7ffe18e9597a5c1c3f523941923686363e5082efa5dddeb9029c8603a068",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 28,
+      "hasStructuralAnalysis": false
+    },
+    "frontend/index.html": {
+      "filePath": "frontend/index.html",
+      "contentHash": "660fc6619f17a25330877c7a494468a6a3f2a4416188914f2638614157e28a8c",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 19,
+      "hasStructuralAnalysis": false
+    },
+    "frontend/nginx.conf": {
+      "filePath": "frontend/nginx.conf",
+      "contentHash": "53b7524c54a764ac13a0c84386e9574a573c34715e827f24bb87cd24306ba5ac",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 33,
+      "hasStructuralAnalysis": false
+    },
+    "frontend/package.json": {
+      "filePath": "frontend/package.json",
+      "contentHash": "fc3dd93d27c49db996caf7b20f43b8a461e214a107b1f8ac97b55bd84b8ab9c1",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 33,
+      "hasStructuralAnalysis": false
+    },
+    "frontend/postcss.config.js": {
+      "filePath": "frontend/postcss.config.js",
+      "contentHash": "190c877db466995bf1482f4a16abd06e04a89ede3119341e2a86ff96e1737b27",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 7,
+      "hasStructuralAnalysis": true
+    },
+    "frontend/scripts/post-build.js": {
+      "filePath": "frontend/scripts/post-build.js",
+      "contentHash": "e4d6400c0f93404c93e4ff7c65026bd7be127711cb45d8dab3ba82016af922bd",
+      "functions": [],
+      "classes": [],
+      "imports": [
+        {
+          "source": "fs",
+          "specifiers": [
+            "fs"
+          ]
+        },
+        {
+          "source": "path",
+          "specifiers": [
+            "path"
+          ]
+        },
+        {
+          "source": "url",
+          "specifiers": [
+            "fileURLToPath"
+          ]
+        }
+      ],
+      "exports": [],
+      "totalLines": 112,
+      "hasStructuralAnalysis": true
+    },
+    "frontend/src/App.tsx": {
+      "filePath": "frontend/src/App.tsx",
+      "contentHash": "86231b12096e81046a1b4109b13f751881842b6261e5d78a74c7f97b250f73e4",
+      "functions": [
+        {
+          "name": "App",
+          "params": [],
+          "exported": true,
+          "lineCount": 73
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "react",
+          "specifiers": [
+            "useEffect"
+          ]
+        },
+        {
+          "source": "./store/agentStore",
+          "specifiers": [
+            "useNexusStore",
+            "getApiErrorMessage"
+          ]
+        },
+        {
+          "source": "./hooks/useAgentStream",
+          "specifiers": [
+            "useAgentStream"
+          ]
+        },
+        {
+          "source": "./components/pages/IntroPage",
+          "specifiers": [
+            "IntroPage"
+          ]
+        },
+        {
+          "source": "./components/pages/LoginPage",
+          "specifiers": [
+            "LoginPage"
+          ]
+        },
+        {
+          "source": "./components/pages/WorkspacePage",
+          "specifiers": [
+            "WorkspacePage"
+          ]
+        }
+      ],
+      "exports": [
+        "App"
+      ],
+      "totalLines": 83,
+      "hasStructuralAnalysis": true
+    },
+    "frontend/src/components/AgentGraph.tsx": {
+      "filePath": "frontend/src/components/AgentGraph.tsx",
+      "contentHash": "c872f7d687037c02fab57de8892ba03638011db2af94360b3495c04e3640ea24",
+      "functions": [
+        {
+          "name": "AgentNode",
+          "params": [
+            "{ data }"
+          ],
+          "exported": false,
+          "lineCount": 97
+        },
+        {
+          "name": "GatewayNode",
+          "params": [
+            "{ data }"
+          ],
+          "exported": false,
+          "lineCount": 58
+        },
+        {
+          "name": "makeEdge",
+          "params": [
+            "source",
+            "target",
+            "active",
+            "style"
+          ],
+          "returnType": "Edge",
+          "exported": false,
+          "lineCount": 39
+        },
+        {
+          "name": "AgentGraph",
+          "params": [],
+          "exported": true,
+          "lineCount": 136
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "react",
+          "specifiers": [
+            "useMemo"
+          ]
+        },
+        {
+          "source": "@xyflow/react",
+          "specifiers": [
+            "ReactFlow",
+            "Background",
+            "BackgroundVariant",
+            "Node",
+            "Edge",
+            "NodeProps",
+            "Handle",
+            "Position"
+          ]
+        },
+        {
+          "source": "@xyflow/react/dist/style.css",
+          "specifiers": []
+        },
+        {
+          "source": "clsx",
+          "specifiers": [
+            "clsx"
+          ]
+        },
+        {
+          "source": "../store/agentStore",
+          "specifiers": [
+            "useNexusStore",
+            "safeGet"
+          ]
+        },
+        {
+          "source": "../types",
+          "specifiers": [
+            "AgentStatus"
+          ]
+        }
+      ],
+      "exports": [
+        "AgentGraph"
+      ],
+      "totalLines": 775,
+      "hasStructuralAnalysis": true
+    },
+    "frontend/src/components/AgentTree.tsx": {
+      "filePath": "frontend/src/components/AgentTree.tsx",
+      "contentHash": "373bb60357ffada3e42ab5de9b1e49690f6d0c7145d1b714211929e55c472ef9",
+      "functions": [
+        {
+          "name": "AgentTree",
+          "params": [
+            "{ selectedAgent, onSelectAgent }"
+          ],
+          "exported": true,
+          "lineCount": 121
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "react",
+          "specifiers": [
+            "useState"
+          ]
+        },
+        {
+          "source": "lucide-react",
+          "specifiers": [
+            "ChevronDown",
+            "ChevronRight",
+            "Circle",
+            "Crown",
+            "Layers",
+            "Cpu",
+            "FlaskConical",
+            "Shield",
+            "Rocket",
+            "Activity",
+            "Hexagon"
+          ]
+        },
+        {
+          "source": "clsx",
+          "specifiers": [
+            "clsx"
+          ]
+        },
+        {
+          "source": "../store/agentStore",
+          "specifiers": [
+            "useNexusStore",
+            "safeGet"
+          ]
+        }
+      ],
+      "exports": [
+        "AgentTree"
+      ],
+      "totalLines": 229,
+      "hasStructuralAnalysis": true
+    },
+    "frontend/src/components/CodeViewer.tsx": {
+      "filePath": "frontend/src/components/CodeViewer.tsx",
+      "contentHash": "3259a7a7ab470e7d98bad9876aeb048b1b19660f05863d2c0ae3822b077a8870",
+      "functions": [
+        {
+          "name": "colorize",
+          "params": [
+            "code",
+            "ext"
+          ],
+          "returnType": "React.ReactNode[]",
+          "exported": false,
+          "lineCount": 64
+        },
+        {
+          "name": "CodeViewer",
+          "params": [
+            "{ activeAgent, onCloseTab, openTabs, onTabClick }"
+          ],
+          "exported": true,
+          "lineCount": 147
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "react",
+          "specifiers": [
+            "useState",
+            "useEffect"
+          ]
+        },
+        {
+          "source": "lucide-react",
+          "specifiers": [
+            "X",
+            "Copy",
+            "CheckCircle2",
+            "FileCode2",
+            "FileText",
+            "File"
+          ]
+        },
+        {
+          "source": "clsx",
+          "specifiers": [
+            "clsx"
+          ]
+        },
+        {
+          "source": "../store/agentStore",
+          "specifiers": [
+            "useNexusStore",
+            "safeGet"
+          ]
+        }
+      ],
+      "exports": [
+        "CodeViewer"
+      ],
+      "totalLines": 257,
+      "hasStructuralAnalysis": true
+    },
+    "frontend/src/components/DeliveryReport.tsx": {
+      "filePath": "frontend/src/components/DeliveryReport.tsx",
+      "contentHash": "07120f5716f60060342de13ca40dcfa674a74bc0c7586ed16e99afc92c47e389",
+      "functions": [
+        {
+          "name": "ContentBlock",
+          "params": [
+            "{ content }"
+          ],
+          "exported": false,
+          "lineCount": 49
+        },
+        {
+          "name": "formatAge",
+          "params": [
+            "iso"
+          ],
+          "returnType": "string",
+          "exported": false,
+          "lineCount": 8
+        },
+        {
+          "name": "DeliveryReport",
+          "params": [
+            "{ taskId, onClose }"
+          ],
+          "exported": true,
+          "lineCount": 314
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "react",
+          "specifiers": [
+            "useEffect",
+            "useState"
+          ]
+        },
+        {
+          "source": "lucide-react",
+          "specifiers": [
+            "X",
+            "Download",
+            "CheckCircle2",
+            "FileText",
+            "Loader2",
+            "RefreshCw"
+          ]
+        },
+        {
+          "source": "clsx",
+          "specifiers": [
+            "clsx"
+          ]
+        },
+        {
+          "source": "../store/agentStore",
+          "specifiers": [
+            "safeGet"
+          ]
+        }
+      ],
+      "exports": [
+        "DeliveryReport"
+      ],
+      "totalLines": 418,
+      "hasStructuralAnalysis": true
+    },
+    "frontend/src/components/IDE/ActivityBar.tsx": {
+      "filePath": "frontend/src/components/IDE/ActivityBar.tsx",
+      "contentHash": "a15a558de783306bc72d26906ad60f2a60d1eab4e03e073b7eff3df0532db898",
+      "functions": [
+        {
+          "name": "ActivityBar",
+          "params": [
+            "{ active, onSelect }"
+          ],
+          "exported": true,
+          "lineCount": 39
+        }
+      ],
+      "classes": [],
+      "imports": [],
+      "exports": [
+        "ActivityBar"
+      ],
+      "totalLines": 54,
+      "hasStructuralAnalysis": true
+    },
+    "frontend/src/components/IDE/AgentTreePanel.tsx": {
+      "filePath": "frontend/src/components/IDE/AgentTreePanel.tsx",
+      "contentHash": "92d31f6dab953c1230efd9910b8a7f45704653306196a10854b9ac4cb53a1af2",
+      "functions": [
+        {
+          "name": "AgentTreePanel",
+          "params": [
+            "{ activePanel }"
+          ],
+          "exported": true,
+          "lineCount": 685
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "react",
+          "specifiers": [
+            "React",
+            "useState",
+            "useEffect"
+          ]
+        },
+        {
+          "source": "../../store/agentStore",
+          "specifiers": [
+            "getApiErrorMessage",
+            "useNexusStore",
+            "safeGet"
+          ]
+        }
+      ],
+      "exports": [
+        "AgentTreePanel"
+      ],
+      "totalLines": 739,
+      "hasStructuralAnalysis": true
+    },
+    "frontend/src/components/IDE/CommandPalette.tsx": {
+      "filePath": "frontend/src/components/IDE/CommandPalette.tsx",
+      "contentHash": "8bb440af4941017d31f21697f04f8a564e28ab06d831777ddf6178fc5a0cda87",
+      "functions": [
+        {
+          "name": "CommandPalette",
+          "params": [
+            "{ onClose }"
+          ],
+          "exported": true,
+          "lineCount": 122
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "react",
+          "specifiers": [
+            "useState",
+            "useEffect"
+          ]
+        },
+        {
+          "source": "../../store/agentStore",
+          "specifiers": [
+            "getApiErrorMessage",
+            "useNexusStore"
+          ]
+        }
+      ],
+      "exports": [
+        "CommandPalette"
+      ],
+      "totalLines": 140,
+      "hasStructuralAnalysis": true
+    },
+    "frontend/src/components/IDE/EditorArea.tsx": {
+      "filePath": "frontend/src/components/IDE/EditorArea.tsx",
+      "contentHash": "27adbd28cab55b3835ca4393ec8c41ca807d5bc703d3d5bc192e74f8f40cbf26",
+      "functions": [
+        {
+          "name": "EditorArea",
+          "params": [
+            "{ style }"
+          ],
+          "exported": true,
+          "lineCount": 193
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "react",
+          "specifiers": [
+            "useState",
+            "useEffect"
+          ]
+        },
+        {
+          "source": "@monaco-editor/react",
+          "specifiers": [
+            "Editor"
+          ]
+        },
+        {
+          "source": "../../store/agentStore",
+          "specifiers": [
+            "useNexusStore",
+            "safeGet"
+          ]
+        }
+      ],
+      "exports": [
+        "EditorArea"
+      ],
+      "totalLines": 274,
+      "hasStructuralAnalysis": true
+    },
+    "frontend/src/components/IDE/IDETerminalPanel.tsx": {
+      "filePath": "frontend/src/components/IDE/IDETerminalPanel.tsx",
+      "contentHash": "5254f7bc3112fbb89dc230ce458244ffd4ea974f20e1de7d4f9104ef42ea5b33",
+      "functions": [
+        {
+          "name": "IDETerminalPanel",
+          "params": [],
+          "exported": true,
+          "lineCount": 138
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "react",
+          "specifiers": [
+            "useEffect",
+            "useRef",
+            "useState"
+          ]
+        },
+        {
+          "source": "../../store/agentStore",
+          "specifiers": [
+            "useNexusStore",
+            "safeGet"
+          ]
+        }
+      ],
+      "exports": [
+        "IDETerminalPanel"
+      ],
+      "totalLines": 164,
+      "hasStructuralAnalysis": true
+    },
+    "frontend/src/components/IDE/StatusBar.tsx": {
+      "filePath": "frontend/src/components/IDE/StatusBar.tsx",
+      "contentHash": "0c1979025418bc57df17b6d231939b5a1f754d07a0ccce3ae928d20d398fc7e6",
+      "functions": [
+        {
+          "name": "StatusBar",
+          "params": [],
+          "exported": true,
+          "lineCount": 44
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "../../store/agentStore",
+          "specifiers": [
+            "useNexusStore"
+          ]
+        }
+      ],
+      "exports": [
+        "StatusBar"
+      ],
+      "totalLines": 49,
+      "hasStructuralAnalysis": true
+    },
+    "frontend/src/components/IDE/TitleBar.tsx": {
+      "filePath": "frontend/src/components/IDE/TitleBar.tsx",
+      "contentHash": "f6bef2ad863e7071dab1afe2d26387ecce3b73797bf9613bbdc8ca3c0f17dec3",
+      "functions": [
+        {
+          "name": "TitleBar",
+          "params": [
+            "{ onOpenPalette }"
+          ],
+          "exported": true,
+          "lineCount": 125
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "../../store/agentStore",
+          "specifiers": [
+            "useNexusStore"
+          ]
+        }
+      ],
+      "exports": [
+        "TitleBar"
+      ],
+      "totalLines": 133,
+      "hasStructuralAnalysis": true
+    },
+    "frontend/src/components/LiveLog.tsx": {
+      "filePath": "frontend/src/components/LiveLog.tsx",
+      "contentHash": "78437087014227afe2def258c53a49357a59ccead1cfa0ae43f2b992950316d3",
+      "functions": [
+        {
+          "name": "LogEntry",
+          "params": [
+            "{ event }"
+          ],
+          "exported": false,
+          "lineCount": 41
+        },
+        {
+          "name": "LiveLog",
+          "params": [],
+          "exported": true,
+          "lineCount": 67
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "react",
+          "specifiers": [
+            "useEffect",
+            "useRef"
+          ]
+        },
+        {
+          "source": "date-fns",
+          "specifiers": [
+            "formatDistanceToNow"
+          ]
+        },
+        {
+          "source": "clsx",
+          "specifiers": [
+            "clsx"
+          ]
+        },
+        {
+          "source": "../store/agentStore",
+          "specifiers": [
+            "useNexusStore",
+            "safeGet"
+          ]
+        },
+        {
+          "source": "../types",
+          "specifiers": [
+            "AgentEvent",
+            "AgentLevel",
+            "AgentStatus"
+          ]
+        }
+      ],
+      "exports": [
+        "LiveLog"
+      ],
+      "totalLines": 151,
+      "hasStructuralAnalysis": true
+    },
+    "frontend/src/components/OutputPanel.tsx": {
+      "filePath": "frontend/src/components/OutputPanel.tsx",
+      "contentHash": "29883b18bbe3d382c245086f7e5093add950c301b74ac2d233be249a0ff6d1e1",
+      "functions": [
+        {
+          "name": "OutputPanel",
+          "params": [],
+          "exported": true,
+          "lineCount": 244
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "react",
+          "specifiers": [
+            "useState"
+          ]
+        },
+        {
+          "source": "lucide-react",
+          "specifiers": [
+            "FileText",
+            "Users",
+            "Activity",
+            "Copy",
+            "CheckCircle2",
+            "ChevronDown",
+            "ChevronRight"
+          ]
+        },
+        {
+          "source": "clsx",
+          "specifiers": [
+            "clsx"
+          ]
+        },
+        {
+          "source": "../store/agentStore",
+          "specifiers": [
+            "useNexusStore",
+            "safeGet"
+          ]
+        },
+        {
+          "source": "../types",
+          "specifiers": [
+            "AgentLevel"
+          ]
+        }
+      ],
+      "exports": [
+        "OutputPanel"
+      ],
+      "totalLines": 303,
+      "hasStructuralAnalysis": true
+    },
+    "frontend/src/components/TaskDashboard.tsx": {
+      "filePath": "frontend/src/components/TaskDashboard.tsx",
+      "contentHash": "fd8e36c1d1d6f91c068f211790c7ec414dd9a1a0f34130003be374a71595e6b2",
+      "functions": [
+        {
+          "name": "t",
+          "params": [
+            "val"
+          ],
+          "exported": false,
+          "lineCount": 1
+        },
+        {
+          "name": "PipelineBar",
+          "params": [
+            "{\n  pipeline,\n}"
+          ],
+          "exported": false,
+          "lineCount": 71
+        },
+        {
+          "name": "StatCard",
+          "params": [
+            "{\n  label, value, sub, colorClass, Icon,\n}"
+          ],
+          "exported": false,
+          "lineCount": 20
+        },
+        {
+          "name": "BenchmarkDashboard",
+          "params": [],
+          "exported": false,
+          "lineCount": 302
+        },
+        {
+          "name": "TaskDashboard",
+          "params": [
+            "{ onTaskSubmitted }"
+          ],
+          "exported": true,
+          "lineCount": 145
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "react",
+          "specifiers": [
+            "useState",
+            "useEffect",
+            "useCallback"
+          ]
+        },
+        {
+          "source": "lucide-react",
+          "specifiers": [
+            "Send",
+            "Loader2",
+            "CheckCircle2",
+            "Shield",
+            "Cpu",
+            "TestTube",
+            "Rocket",
+            "ClipboardList",
+            "Activity",
+            "BarChart3",
+            "RefreshCw",
+            "Play",
+            "TrendingUp",
+            "Bug",
+            "AlertTriangle",
+            "Lock",
+            "Coins",
+            "Database"
+          ]
+        },
+        {
+          "source": "clsx",
+          "specifiers": [
+            "clsx"
+          ]
+        },
+        {
+          "source": "../store/agentStore",
+          "specifiers": [
+            "getApiErrorMessage",
+            "useNexusStore",
+            "safeGet"
+          ]
+        },
+        {
+          "source": "../types",
+          "specifiers": [
+            "PipelineName",
+            "PipelineStatus"
+          ]
+        }
+      ],
+      "exports": [
+        "TaskDashboard"
+      ],
+      "totalLines": 625,
+      "hasStructuralAnalysis": true
+    },
+    "frontend/src/components/TaskHistory.tsx": {
+      "filePath": "frontend/src/components/TaskHistory.tsx",
+      "contentHash": "9e0f1ea3336afab54c322d76423432045348eca1185e41b59ff109fd06b46f19",
+      "functions": [
+        {
+          "name": "formatAge",
+          "params": [
+            "iso"
+          ],
+          "returnType": "string",
+          "exported": false,
+          "lineCount": 9
+        },
+        {
+          "name": "TaskHistory",
+          "params": [
+            "{ onSelect, selectedId }"
+          ],
+          "exported": true,
+          "lineCount": 91
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "react",
+          "specifiers": [
+            "useState",
+            "useEffect"
+          ]
+        },
+        {
+          "source": "lucide-react",
+          "specifiers": [
+            "Clock",
+            "CheckCircle2",
+            "XCircle",
+            "Loader2",
+            "ChevronRight"
+          ]
+        },
+        {
+          "source": "clsx",
+          "specifiers": [
+            "clsx"
+          ]
+        },
+        {
+          "source": "../store/agentStore",
+          "specifiers": [
+            "getApiErrorMessage",
+            "safeGet"
+          ]
+        }
+      ],
+      "exports": [
+        "TaskHistory"
+      ],
+      "totalLines": 130,
+      "hasStructuralAnalysis": true
+    },
+    "frontend/src/components/TerminalPanel.tsx": {
+      "filePath": "frontend/src/components/TerminalPanel.tsx",
+      "contentHash": "4c368233550c64dfecd14d6f1b6fd47e89045ab22a422db2060741dc9abdf7ee",
+      "functions": [
+        {
+          "name": "PipelineBar",
+          "params": [
+            "{ name, status, progress }"
+          ],
+          "exported": false,
+          "lineCount": 28
+        },
+        {
+          "name": "TerminalPanel",
+          "params": [],
+          "exported": true,
+          "lineCount": 173
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "react",
+          "specifiers": [
+            "useEffect",
+            "useRef",
+            "useState"
+          ]
+        },
+        {
+          "source": "lucide-react",
+          "specifiers": [
+            "Terminal",
+            "ChevronRight",
+            "X"
+          ]
+        },
+        {
+          "source": "clsx",
+          "specifiers": [
+            "clsx"
+          ]
+        },
+        {
+          "source": "../store/agentStore",
+          "specifiers": [
+            "useNexusStore",
+            "safeGet"
+          ]
+        }
+      ],
+      "exports": [
+        "TerminalPanel"
+      ],
+      "totalLines": 241,
+      "hasStructuralAnalysis": true
+    },
+    "frontend/src/components/pages/IntroPage.tsx": {
+      "filePath": "frontend/src/components/pages/IntroPage.tsx",
+      "contentHash": "1e9be9783f34d8b493ca59a2c4a4c637f86853ce30948098a69099b615c8b7ad",
+      "functions": [
+        {
+          "name": "IntroPage",
+          "params": [],
+          "exported": true,
+          "lineCount": 131
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "react",
+          "specifiers": [
+            "React"
+          ]
+        },
+        {
+          "source": "../../store/agentStore",
+          "specifiers": [
+            "useNexusStore"
+          ]
+        }
+      ],
+      "exports": [
+        "IntroPage"
+      ],
+      "totalLines": 135,
+      "hasStructuralAnalysis": true
+    },
+    "frontend/src/components/pages/LoginPage.tsx": {
+      "filePath": "frontend/src/components/pages/LoginPage.tsx",
+      "contentHash": "ff9f79738ed651f83f75c6f272430724230c3ce2bfb9bc8f004ae634705f0450",
+      "functions": [
+        {
+          "name": "LoginPage",
+          "params": [],
+          "exported": true,
+          "lineCount": 152
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "react",
+          "specifiers": [
+            "React",
+            "useEffect",
+            "useState"
+          ]
+        },
+        {
+          "source": "../../store/agentStore",
+          "specifiers": [
+            "useNexusStore"
+          ]
+        }
+      ],
+      "exports": [
+        "LoginPage"
+      ],
+      "totalLines": 156,
+      "hasStructuralAnalysis": true
+    },
+    "frontend/src/components/pages/WorkspacePage.tsx": {
+      "filePath": "frontend/src/components/pages/WorkspacePage.tsx",
+      "contentHash": "c2c5b75651174839696f0a2d084d30b91be3701d56482296eb385ea0b2eb1224",
+      "functions": [
+        {
+          "name": "ResizeHandle",
+          "params": [
+            "{ onDrag }"
+          ],
+          "exported": false,
+          "lineCount": 23
+        },
+        {
+          "name": "LiveLogPanel",
+          "params": [],
+          "exported": false,
+          "lineCount": 124
+        },
+        {
+          "name": "WorkspacePage",
+          "params": [],
+          "exported": true,
+          "lineCount": 124
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "react",
+          "specifiers": [
+            "React",
+            "useState",
+            "useEffect",
+            "useRef"
+          ]
+        },
+        {
+          "source": "../IDE/TitleBar",
+          "specifiers": [
+            "TitleBar"
+          ]
+        },
+        {
+          "source": "../IDE/ActivityBar",
+          "specifiers": [
+            "ActivityBar"
+          ]
+        },
+        {
+          "source": "../IDE/AgentTreePanel",
+          "specifiers": [
+            "AgentTreePanel"
+          ]
+        },
+        {
+          "source": "../IDE/EditorArea",
+          "specifiers": [
+            "EditorArea"
+          ]
+        },
+        {
+          "source": "../IDE/IDETerminalPanel",
+          "specifiers": [
+            "IDETerminalPanel"
+          ]
+        },
+        {
+          "source": "../IDE/StatusBar",
+          "specifiers": [
+            "StatusBar"
+          ]
+        },
+        {
+          "source": "../IDE/CommandPalette",
+          "specifiers": [
+            "CommandPalette"
+          ]
+        },
+        {
+          "source": "../../store/agentStore",
+          "specifiers": [
+            "useNexusStore",
+            "safeGet"
+          ]
+        }
+      ],
+      "exports": [
+        "WorkspacePage"
+      ],
+      "totalLines": 286,
+      "hasStructuralAnalysis": true
+    },
+    "frontend/src/hooks/useAgentStream.ts": {
+      "filePath": "frontend/src/hooks/useAgentStream.ts",
+      "contentHash": "7eb745a3e073d9ea2c531611f6002eebe54765bde8e38cc409683e249d173170",
+      "functions": [
+        {
+          "name": "normaliseEvent",
+          "params": [
+            "raw"
+          ],
+          "returnType": "AgentEvent",
+          "exported": false,
+          "lineCount": 13
+        },
+        {
+          "name": "useAgentStream",
+          "params": [],
+          "exported": true,
+          "lineCount": 93
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "react",
+          "specifiers": [
+            "useEffect",
+            "useRef",
+            "useCallback"
+          ]
+        },
+        {
+          "source": "../store/agentStore",
+          "specifiers": [
+            "getApiErrorMessage",
+            "useNexusStore"
+          ]
+        },
+        {
+          "source": "../types",
+          "specifiers": [
+            "AgentEvent"
+          ]
+        }
+      ],
+      "exports": [
+        "useAgentStream"
+      ],
+      "totalLines": 125,
+      "hasStructuralAnalysis": true
+    },
+    "frontend/src/index.css": {
+      "filePath": "frontend/src/index.css",
+      "contentHash": "737f21d67db31c30758bc0bcf9bf68c14e8d65d162d06fccbf5ca84a95be3826",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 200,
+      "hasStructuralAnalysis": false
+    },
+    "frontend/src/main.tsx": {
+      "filePath": "frontend/src/main.tsx",
+      "contentHash": "1b834ea15ed15171e5eb5a8aef899cc92e5137a3ee06ced1f43e03ee9e9b47b3",
+      "functions": [],
+      "classes": [],
+      "imports": [
+        {
+          "source": "react",
+          "specifiers": [
+            "StrictMode"
+          ]
+        },
+        {
+          "source": "react-dom/client",
+          "specifiers": [
+            "createRoot"
+          ]
+        },
+        {
+          "source": "./index.css",
+          "specifiers": []
+        },
+        {
+          "source": "./App",
+          "specifiers": [
+            "App"
+          ]
+        }
+      ],
+      "exports": [],
+      "totalLines": 11,
+      "hasStructuralAnalysis": true
+    },
+    "frontend/src/store/agentStore.ts": {
+      "filePath": "frontend/src/store/agentStore.ts",
+      "contentHash": "b26584511861475b5d936f5abdea1ba868bfa3f147919764281f168c077ef70b",
+      "functions": [
+        {
+          "name": "defaultPipelines",
+          "params": [],
+          "returnType": "Record<PipelineName, PipelineState>",
+          "exported": false,
+          "lineCount": 4
+        },
+        {
+          "name": "normalizeStatus",
+          "params": [
+            "raw"
+          ],
+          "returnType": "AgentStatus",
+          "exported": false,
+          "lineCount": 5
+        },
+        {
+          "name": "getApiErrorMessage",
+          "params": [
+            "res"
+          ],
+          "returnType": "Promise<string>",
+          "exported": true,
+          "lineCount": 13
+        },
+        {
+          "name": "safeGet",
+          "params": [
+            "obj",
+            "key"
+          ],
+          "returnType": "any",
+          "exported": true,
+          "lineCount": 6
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "zustand",
+          "specifiers": [
+            "create"
+          ]
+        },
+        {
+          "source": "../types",
+          "specifiers": [
+            "AgentEvent",
+            "AgentRosterItem",
+            "AgentStatus",
+            "PipelineName",
+            "PipelineState",
+            "LeaderboardData"
+          ]
+        }
+      ],
+      "exports": [
+        "getApiErrorMessage",
+        "useNexusStore",
+        "safeGet"
+      ],
+      "totalLines": 415,
+      "hasStructuralAnalysis": true
+    },
+    "frontend/src/theme/tokens.json": {
+      "filePath": "frontend/src/theme/tokens.json",
+      "contentHash": "5c351aa6bef5ee21dbcd327d6de75e290698550032b13945d5878bc76ff18ec5",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 321,
+      "hasStructuralAnalysis": false
+    },
+    "frontend/src/types/index.ts": {
+      "filePath": "frontend/src/types/index.ts",
+      "contentHash": "3e6ea84327edf41240955b875caf34bd4e9808977f3873cc8b4bf2ff34329dd1",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 107,
+      "hasStructuralAnalysis": true
+    },
+    "frontend/src/vite-env.d.ts": {
+      "filePath": "frontend/src/vite-env.d.ts",
+      "contentHash": "820a78f5c5234d5b7f94432481a58b75b33a0a3776d30b393c868c0ada2c4516",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 11,
+      "hasStructuralAnalysis": true
+    },
+    "frontend/tailwind.config.js": {
+      "filePath": "frontend/tailwind.config.js",
+      "contentHash": "cd3c9a40d338f383033310a5a13e58aca6853f4d80f4d8cce4ff59df6e0aeecd",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 79,
+      "hasStructuralAnalysis": true
+    },
+    "frontend/tsconfig.json": {
+      "filePath": "frontend/tsconfig.json",
+      "contentHash": "7c343cac9322ad199f865d556e776fffe781160813aea9db3eb5f2a98322808f",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 21,
+      "hasStructuralAnalysis": false
+    },
+    "frontend/vite.config.ts": {
+      "filePath": "frontend/vite.config.ts",
+      "contentHash": "d7b934d8dc09fba09568e16abbccb28dd20fd09b8c71d2f4d261ec4b337ce661",
+      "functions": [],
+      "classes": [],
+      "imports": [
+        {
+          "source": "vite",
+          "specifiers": [
+            "defineConfig"
+          ]
+        },
+        {
+          "source": "@vitejs/plugin-react",
+          "specifiers": [
+            "react"
+          ]
+        }
+      ],
+      "exports": [],
+      "totalLines": 28,
+      "hasStructuralAnalysis": true
+    },
+    "interview_notes.md": {
+      "filePath": "interview_notes.md",
+      "contentHash": "41c266fcd2d3c3f114d71377f89a2534d3186dfc47be4a233a270f4948dbddea",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 45,
+      "hasStructuralAnalysis": false
+    },
+    "learning_notes.md": {
+      "filePath": "learning_notes.md",
+      "contentHash": "85c2515b6e43736c508adcd8278c07f5aa2aaf187170b8fe0a8e6b126976e6f7",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 53,
+      "hasStructuralAnalysis": false
+    },
+    "memory.md": {
+      "filePath": "memory.md",
+      "contentHash": "78960c6b891ab179c865eac0f2aee2b129fd9d2a3439e25ad180aa1b3252a0a8",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 152,
+      "hasStructuralAnalysis": false
+    },
+    "nginx/nginx.conf": {
+      "filePath": "nginx/nginx.conf",
+      "contentHash": "20c6e2cf909a4875fcc95883455f8bfd5f82b21b7e22ebf1490305a84a758660",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 61,
+      "hasStructuralAnalysis": false
+    },
+    "onboarding.md": {
+      "filePath": "onboarding.md",
+      "contentHash": "9074204aad8280fcc2d2332b1bb51cb12ea4207954b83ebcf44de587d314f5c5",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 140,
+      "hasStructuralAnalysis": false
+    },
+    "poll_live_test.py": {
+      "filePath": "poll_live_test.py",
+      "contentHash": "5f7e304420eb9a036cc8258f82f5cace8f8dd5d67932a8ae137028638a8286e1",
+      "functions": [],
+      "classes": [],
+      "imports": [
+        {
+          "source": "urllib.request",
+          "specifiers": [
+            "urllib.request"
+          ]
+        },
+        {
+          "source": "json",
+          "specifiers": [
+            "json"
+          ]
+        },
+        {
+          "source": "time",
+          "specifiers": [
+            "time"
+          ]
+        }
+      ],
+      "exports": [],
+      "totalLines": 40,
+      "hasStructuralAnalysis": true
+    },
+    "poll_status.py": {
+      "filePath": "poll_status.py",
+      "contentHash": "90f724ce92561b41be92c4fb3e26e95d6ef7aa30d2d9dafbd9c113a8eb241580",
+      "functions": [],
+      "classes": [],
+      "imports": [
+        {
+          "source": "urllib.request",
+          "specifiers": [
+            "urllib.request"
+          ]
+        },
+        {
+          "source": "json",
+          "specifiers": [
+            "json"
+          ]
+        },
+        {
+          "source": "sys",
+          "specifiers": [
+            "sys"
+          ]
+        },
+        {
+          "source": "time",
+          "specifiers": [
+            "time"
+          ]
+        }
+      ],
+      "exports": [],
+      "totalLines": 55,
+      "hasStructuralAnalysis": true
+    },
+    "test_live.py": {
+      "filePath": "test_live.py",
+      "contentHash": "ccd77b1cf8d440a9d0a38db2745a84abd92e6a9df254261d15453a1e7943bdc0",
+      "functions": [],
+      "classes": [],
+      "imports": [
+        {
+          "source": "urllib.request",
+          "specifiers": [
+            "urllib.request"
+          ]
+        },
+        {
+          "source": "json",
+          "specifiers": [
+            "json"
+          ]
+        },
+        {
+          "source": "sys",
+          "specifiers": [
+            "sys"
+          ]
+        },
+        {
+          "source": "time",
+          "specifiers": [
+            "time"
+          ]
+        }
+      ],
+      "exports": [],
+      "totalLines": 94,
+      "hasStructuralAnalysis": true
+    }
+  }
+}

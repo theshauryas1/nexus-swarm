@@ -1,0 +1,232 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 6,
+  "filesSkipped": [],
+  "filesUnreadable": [],
+  "analysisOutcomes": {
+    "structure": {
+      "succeeded": 6,
+      "failed": 0
+    },
+    "callGraph": {
+      "succeeded": 0,
+      "failed": 0,
+      "skipped": 6
+    }
+  },
+  "results": [
+    {
+      "path": "deploy/README.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 141,
+      "nonEmptyLines": 109,
+      "sections": [
+        {
+          "heading": "🚀 Google Cloud Deployment Guide for NexusSwarm",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "🏗️ Architecture on GCP",
+          "level": 2,
+          "line": 7
+        },
+        {
+          "heading": "Key Deployment Services:",
+          "level": 3,
+          "line": 21
+        },
+        {
+          "heading": "📋 Prerequisites",
+          "level": 2,
+          "line": 39
+        },
+        {
+          "heading": "🛠️ Step 1: Provision Cloud Infrastructure (One-Time Setup)",
+          "level": 2,
+          "line": 52
+        },
+        {
+          "heading": "What `setup.sh` does:",
+          "level": 3,
+          "line": 61
+        },
+        {
+          "heading": "🚢 Step 2: Deploy to Cloud Run via Cloud Build",
+          "level": 2,
+          "line": 74
+        },
+        {
+          "heading": "Option A: Full Stack Deployment (Backend + Frontend)",
+          "level": 3,
+          "line": 76
+        },
+        {
+          "heading": "Option B: Deploy Backend Only",
+          "level": 3,
+          "line": 83
+        },
+        {
+          "heading": "Option C: Deploy Frontend Only",
+          "level": 3,
+          "line": 90
+        },
+        {
+          "heading": "⚙️ Cloud Run Environment Variables & Secrets Reference",
+          "level": 2,
+          "line": 99
+        },
+        {
+          "heading": "Backend (`nexusswarm-backend`)",
+          "level": 3,
+          "line": 101
+        },
+        {
+          "heading": "🔍 Troubleshooting & Cloud Run Health",
+          "level": 2,
+          "line": 119
+        },
+        {
+          "heading": "1. Request Timed Out during Swarm Execution",
+          "level": 3,
+          "line": 121
+        },
+        {
+          "heading": "2. Viewing Live Cloud Run Logs",
+          "level": 3,
+          "line": 125
+        },
+        {
+          "heading": "3. Testing Cloud Run Endpoints Directly",
+          "level": 3,
+          "line": 134
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 16
+      }
+    },
+    {
+      "path": "deploy/cloudbuild-backend.yaml",
+      "language": "yaml",
+      "fileCategory": "config",
+      "totalLines": 39,
+      "nonEmptyLines": 36,
+      "sections": [
+        {
+          "heading": "steps",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "substitutions",
+          "level": 1,
+          "line": 35
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 2
+      }
+    },
+    {
+      "path": "deploy/cloudbuild-frontend.yaml",
+      "language": "yaml",
+      "fileCategory": "config",
+      "totalLines": 34,
+      "nonEmptyLines": 32,
+      "sections": [
+        {
+          "heading": "steps",
+          "level": 1,
+          "line": 1
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 1
+      }
+    },
+    {
+      "path": "deploy/cloudbuild.yaml",
+      "language": "yaml",
+      "fileCategory": "config",
+      "totalLines": 98,
+      "nonEmptyLines": 91,
+      "sections": [
+        {
+          "heading": "steps",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "substitutions",
+          "level": 1,
+          "line": 94
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 2
+      }
+    },
+    {
+      "path": "deploy/cors-env.yaml",
+      "language": "yaml",
+      "fileCategory": "config",
+      "totalLines": 3,
+      "nonEmptyLines": 3,
+      "sections": [
+        {
+          "heading": "CORS_ALLOWED_ORIGINS",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "CORS_ALLOWED_METHODS",
+          "level": 1,
+          "line": 2
+        },
+        {
+          "heading": "CORS_ALLOWED_HEADERS",
+          "level": 1,
+          "line": 3
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 3
+      }
+    },
+    {
+      "path": "deploy/setup.sh",
+      "language": "shell",
+      "fileCategory": "script",
+      "totalLines": 136,
+      "nonEmptyLines": 114,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    }
+  ]
+}

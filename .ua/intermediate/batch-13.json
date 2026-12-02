@@ -1,0 +1,481 @@
+{
+  "nodes": [
+    {
+      "id": "document:brag-output-2026-10-23-195500/brag-plan.md",
+      "type": "document",
+      "name": "brag-plan.md",
+      "filePath": "brag-output-2026-10-23-195500/brag-plan.md",
+      "summary": "Documentation: Brag-Plan.",
+      "tags": [
+        "document",
+        "markdown"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:brag-output-2026-10-23-195500/work/generate_soundtrack.py",
+      "type": "file",
+      "name": "generate_soundtrack.py",
+      "filePath": "brag-output-2026-10-23-195500/work/generate_soundtrack.py",
+      "summary": "Module providing generate soundtrack functionality for NexusSwarm.",
+      "tags": [
+        "file",
+        "python"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:brag-output-2026-10-23-195500/work/generate_soundtrack.py:create_soundtrack",
+      "type": "function",
+      "name": "create_soundtrack",
+      "filePath": "brag-output-2026-10-23-195500/work/generate_soundtrack.py",
+      "lineRange": [
+        6,
+        155
+      ],
+      "summary": "Function create_soundtrack implemented in generate_soundtrack.py.",
+      "tags": [
+        "function",
+        "python",
+        "generate-soundtrack"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:brag-output-2026-10-23-195500/work/render_brag.py",
+      "type": "file",
+      "name": "render_brag.py",
+      "filePath": "brag-output-2026-10-23-195500/work/render_brag.py",
+      "summary": "Module providing render brag functionality for NexusSwarm.",
+      "tags": [
+        "file",
+        "python"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:brag-output-2026-10-23-195500/work/render_brag.py:find_ffmpeg",
+      "type": "function",
+      "name": "find_ffmpeg",
+      "filePath": "brag-output-2026-10-23-195500/work/render_brag.py",
+      "lineRange": [
+        7,
+        18
+      ],
+      "summary": "Function find_ffmpeg implemented in render_brag.py.",
+      "tags": [
+        "function",
+        "python",
+        "render-brag"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:brag-output-2026-10-23-195500/work/render_brag.py:render_video",
+      "type": "function",
+      "name": "render_video",
+      "filePath": "brag-output-2026-10-23-195500/work/render_brag.py",
+      "lineRange": [
+        20,
+        127
+      ],
+      "summary": "Function render_video implemented in render_brag.py.",
+      "tags": [
+        "function",
+        "python",
+        "render-brag"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "config:brag-output/composition/.hyperframes/artifacts/checks/a8c4d5ab-6c03-4df0-9c8b-54b6a6b74dc7.json",
+      "type": "config",
+      "name": "a8c4d5ab-6c03-4df0-9c8b-54b6a6b74dc7.json",
+      "filePath": "brag-output/composition/.hyperframes/artifacts/checks/a8c4d5ab-6c03-4df0-9c8b-54b6a6b74dc7.json",
+      "summary": "Config a8c4d5ab-6c03-4df0-9c8b-54b6a6b74dc7.json in NexusSwarm.",
+      "tags": [
+        "config",
+        "json"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "config:brag-output/composition/.hyperframes/artifacts/snapshots/5484496f-d6f0-4e28-9c4d-6e2366c52259/.capture-owner.json",
+      "type": "config",
+      "name": ".capture-owner.json",
+      "filePath": "brag-output/composition/.hyperframes/artifacts/snapshots/5484496f-d6f0-4e28-9c4d-6e2366c52259/.capture-owner.json",
+      "summary": "Config .capture-owner.json in NexusSwarm.",
+      "tags": [
+        "config",
+        "json"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:brag-output/composition/.hyperframes/artifacts/snapshots/5484496f-d6f0-4e28-9c4d-6e2366c52259/descriptions.md",
+      "type": "document",
+      "name": "descriptions.md",
+      "filePath": "brag-output/composition/.hyperframes/artifacts/snapshots/5484496f-d6f0-4e28-9c4d-6e2366c52259/descriptions.md",
+      "summary": "Documentation: Descriptions.",
+      "tags": [
+        "document",
+        "markdown"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:brag-output/composition/.hyperframes/artifacts/snapshots/8f58d758-2765-4d85-a973-ea05f5efb6f4/.capture-owner.json",
+      "type": "config",
+      "name": ".capture-owner.json",
+      "filePath": "brag-output/composition/.hyperframes/artifacts/snapshots/8f58d758-2765-4d85-a973-ea05f5efb6f4/.capture-owner.json",
+      "summary": "Config .capture-owner.json in NexusSwarm.",
+      "tags": [
+        "config",
+        "json"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:brag-output/composition/.hyperframes/artifacts/snapshots/8f58d758-2765-4d85-a973-ea05f5efb6f4/descriptions.md",
+      "type": "document",
+      "name": "descriptions.md",
+      "filePath": "brag-output/composition/.hyperframes/artifacts/snapshots/8f58d758-2765-4d85-a973-ea05f5efb6f4/descriptions.md",
+      "summary": "Documentation: Descriptions.",
+      "tags": [
+        "document",
+        "markdown"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:brag-output/composition/.hyperframes/video-state.json",
+      "type": "config",
+      "name": "video-state.json",
+      "filePath": "brag-output/composition/.hyperframes/video-state.json",
+      "summary": "Config video-state.json in NexusSwarm.",
+      "tags": [
+        "config",
+        "json"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:check_frontend_urls.py",
+      "type": "file",
+      "name": "check_frontend_urls.py",
+      "filePath": "check_frontend_urls.py",
+      "summary": "Module providing check frontend urls functionality for NexusSwarm.",
+      "tags": [
+        "file",
+        "python",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:check_now.py",
+      "type": "file",
+      "name": "check_now.py",
+      "filePath": "check_now.py",
+      "summary": "Module providing check now functionality for NexusSwarm.",
+      "tags": [
+        "file",
+        "python"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:frontend/postcss.config.js",
+      "type": "file",
+      "name": "postcss.config.js",
+      "filePath": "frontend/postcss.config.js",
+      "summary": "TypeScript component/utility implementing postcss.config.",
+      "tags": [
+        "file",
+        "javascript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:frontend/scripts/post-build.js",
+      "type": "file",
+      "name": "post-build.js",
+      "filePath": "frontend/scripts/post-build.js",
+      "summary": "TypeScript component/utility implementing post build.",
+      "tags": [
+        "file",
+        "javascript",
+        "frontend"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:frontend/src/App.tsx",
+      "type": "file",
+      "name": "App.tsx",
+      "filePath": "frontend/src/App.tsx",
+      "summary": "TypeScript component/utility implementing App.",
+      "tags": [
+        "file",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:frontend/src/App.tsx:App",
+      "type": "function",
+      "name": "App",
+      "filePath": "frontend/src/App.tsx",
+      "lineRange": [
+        10,
+        82
+      ],
+      "summary": "Function App implemented in App.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "App"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:frontend/src/components/AgentGraph.tsx",
+      "type": "file",
+      "name": "AgentGraph.tsx",
+      "filePath": "frontend/src/components/AgentGraph.tsx",
+      "summary": "TypeScript component/utility implementing AgentGraph.",
+      "tags": [
+        "file",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:frontend/src/components/AgentGraph.tsx:AgentNode",
+      "type": "function",
+      "name": "AgentNode",
+      "filePath": "frontend/src/components/AgentGraph.tsx",
+      "lineRange": [
+        138,
+        234
+      ],
+      "summary": "Function AgentNode implemented in AgentGraph.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "AgentGraph"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:frontend/src/components/AgentGraph.tsx:GatewayNode",
+      "type": "function",
+      "name": "GatewayNode",
+      "filePath": "frontend/src/components/AgentGraph.tsx",
+      "lineRange": [
+        239,
+        296
+      ],
+      "summary": "Function GatewayNode implemented in AgentGraph.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "AgentGraph"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:frontend/src/components/AgentGraph.tsx:makeEdge",
+      "type": "function",
+      "name": "makeEdge",
+      "filePath": "frontend/src/components/AgentGraph.tsx",
+      "lineRange": [
+        596,
+        634
+      ],
+      "summary": "Function makeEdge implemented in AgentGraph.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "AgentGraph"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:frontend/src/components/AgentGraph.tsx:AgentGraph",
+      "type": "function",
+      "name": "AgentGraph",
+      "filePath": "frontend/src/components/AgentGraph.tsx",
+      "lineRange": [
+        639,
+        774
+      ],
+      "summary": "Function AgentGraph implemented in AgentGraph.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "AgentGraph"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:frontend/src/components/AgentTree.tsx",
+      "type": "file",
+      "name": "AgentTree.tsx",
+      "filePath": "frontend/src/components/AgentTree.tsx",
+      "summary": "TypeScript component/utility implementing AgentTree.",
+      "tags": [
+        "file",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:frontend/src/components/AgentTree.tsx:AgentTree",
+      "type": "function",
+      "name": "AgentTree",
+      "filePath": "frontend/src/components/AgentTree.tsx",
+      "lineRange": [
+        108,
+        228
+      ],
+      "summary": "Function AgentTree implemented in AgentTree.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "AgentTree"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:frontend/src/components/CodeViewer.tsx",
+      "type": "file",
+      "name": "CodeViewer.tsx",
+      "filePath": "frontend/src/components/CodeViewer.tsx",
+      "summary": "TypeScript component/utility implementing CodeViewer.",
+      "tags": [
+        "file",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:frontend/src/components/CodeViewer.tsx:colorize",
+      "type": "function",
+      "name": "colorize",
+      "filePath": "frontend/src/components/CodeViewer.tsx",
+      "lineRange": [
+        38,
+        101
+      ],
+      "summary": "Function colorize implemented in CodeViewer.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "CodeViewer"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:frontend/src/components/CodeViewer.tsx:CodeViewer",
+      "type": "function",
+      "name": "CodeViewer",
+      "filePath": "frontend/src/components/CodeViewer.tsx",
+      "lineRange": [
+        110,
+        256
+      ],
+      "summary": "Function CodeViewer implemented in CodeViewer.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "CodeViewer"
+      ],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:brag-output-2026-10-23-195500/work/generate_soundtrack.py",
+      "target": "function:brag-output-2026-10-23-195500/work/generate_soundtrack.py:create_soundtrack",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:brag-output-2026-10-23-195500/work/render_brag.py",
+      "target": "function:brag-output-2026-10-23-195500/work/render_brag.py:find_ffmpeg",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:brag-output-2026-10-23-195500/work/render_brag.py",
+      "target": "function:brag-output-2026-10-23-195500/work/render_brag.py:render_video",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:frontend/src/App.tsx",
+      "target": "function:frontend/src/App.tsx:App",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:frontend/src/components/AgentGraph.tsx",
+      "target": "function:frontend/src/components/AgentGraph.tsx:AgentNode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:frontend/src/components/AgentGraph.tsx",
+      "target": "function:frontend/src/components/AgentGraph.tsx:GatewayNode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:frontend/src/components/AgentGraph.tsx",
+      "target": "function:frontend/src/components/AgentGraph.tsx:makeEdge",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:frontend/src/components/AgentGraph.tsx",
+      "target": "function:frontend/src/components/AgentGraph.tsx:AgentGraph",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:frontend/src/components/AgentTree.tsx",
+      "target": "function:frontend/src/components/AgentTree.tsx:AgentTree",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:frontend/src/components/CodeViewer.tsx",
+      "target": "function:frontend/src/components/CodeViewer.tsx:colorize",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:frontend/src/components/CodeViewer.tsx",
+      "target": "function:frontend/src/components/CodeViewer.tsx:CodeViewer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    }
+  ]
+}

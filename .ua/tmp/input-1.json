@@ -1,0 +1,1 @@
+{"projectRoot": "d:\\hack", "batchFiles": [{"path": "backend/Dockerfile", "language": "dockerfile", "sizeLines": 31, "fileCategory": "infra"}], "batchImportData": {"backend/Dockerfile": []}}

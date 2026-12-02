@@ -1,0 +1,3695 @@
+{
+  "nodes": [
+    {
+      "id": "file:backend/memory/__init__.py",
+      "type": "file",
+      "name": "__init__.py",
+      "filePath": "backend/memory/__init__.py",
+      "summary": "NexusSwarm memory package.",
+      "tags": [
+        "file",
+        "python",
+        "backend",
+        "memory"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/memory/cost_tracker.py",
+      "type": "file",
+      "name": "cost_tracker.py",
+      "filePath": "backend/memory/cost_tracker.py",
+      "summary": "cost_tracker.py \u2014 NexusSwarm Cost and Token Usage Tracker (LLMOps)",
+      "tags": [
+        "file",
+        "python",
+        "backend",
+        "memory"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/memory/cost_tracker.py:calculate_llm_cost",
+      "type": "function",
+      "name": "calculate_llm_cost",
+      "filePath": "backend/memory/cost_tracker.py",
+      "lineRange": [
+        42,
+        47
+      ],
+      "summary": "Function calculate_llm_cost implemented in cost_tracker.py.",
+      "tags": [
+        "function",
+        "python",
+        "cost-tracker"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/memory/cost_tracker.py:record_task_llm_usage",
+      "type": "function",
+      "name": "record_task_llm_usage",
+      "filePath": "backend/memory/cost_tracker.py",
+      "lineRange": [
+        49,
+        67
+      ],
+      "summary": "Function record_task_llm_usage implemented in cost_tracker.py.",
+      "tags": [
+        "function",
+        "python",
+        "cost-tracker"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/memory/cost_tracker.py:get_task_cost_summary",
+      "type": "function",
+      "name": "get_task_cost_summary",
+      "filePath": "backend/memory/cost_tracker.py",
+      "lineRange": [
+        69,
+        78
+      ],
+      "summary": "Function get_task_cost_summary implemented in cost_tracker.py.",
+      "tags": [
+        "function",
+        "python",
+        "cost-tracker"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/memory/cost_tracker.py:clear_task_cost",
+      "type": "function",
+      "name": "clear_task_cost",
+      "filePath": "backend/memory/cost_tracker.py",
+      "lineRange": [
+        80,
+        83
+      ],
+      "summary": "Function clear_task_cost implemented in cost_tracker.py.",
+      "tags": [
+        "function",
+        "python",
+        "cost-tracker"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/memory/db_client.py",
+      "type": "file",
+      "name": "db_client.py",
+      "filePath": "backend/memory/db_client.py",
+      "summary": "NexusSwarm \u2014 PostgreSQL Database Client",
+      "tags": [
+        "file",
+        "python",
+        "backend",
+        "memory"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:backend/memory/db_client.py:get_engine",
+      "type": "function",
+      "name": "get_engine",
+      "filePath": "backend/memory/db_client.py",
+      "lineRange": [
+        39,
+        54
+      ],
+      "summary": "Function get_engine implemented in db_client.py.",
+      "tags": [
+        "function",
+        "python",
+        "db-client"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/memory/db_client.py:get_session_factory",
+      "type": "function",
+      "name": "get_session_factory",
+      "filePath": "backend/memory/db_client.py",
+      "lineRange": [
+        57,
+        68
+      ],
+      "summary": "Function get_session_factory implemented in db_client.py.",
+      "tags": [
+        "function",
+        "python",
+        "db-client"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/memory/db_client.py:get_db_session",
+      "type": "function",
+      "name": "get_db_session",
+      "filePath": "backend/memory/db_client.py",
+      "lineRange": [
+        71,
+        101
+      ],
+      "summary": "Function get_db_session implemented in db_client.py.",
+      "tags": [
+        "function",
+        "python",
+        "db-client"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/memory/db_client.py:ping_db",
+      "type": "function",
+      "name": "ping_db",
+      "filePath": "backend/memory/db_client.py",
+      "lineRange": [
+        104,
+        119
+      ],
+      "summary": "Function ping_db implemented in db_client.py.",
+      "tags": [
+        "function",
+        "python",
+        "db-client"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/memory/db_client.py:close_db",
+      "type": "function",
+      "name": "close_db",
+      "filePath": "backend/memory/db_client.py",
+      "lineRange": [
+        122,
+        130
+      ],
+      "summary": "Function close_db implemented in db_client.py.",
+      "tags": [
+        "function",
+        "python",
+        "db-client"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/memory/db_client.py:init_db_tables",
+      "type": "function",
+      "name": "init_db_tables",
+      "filePath": "backend/memory/db_client.py",
+      "lineRange": [
+        1092,
+        1206
+      ],
+      "summary": "Function init_db_tables implemented in db_client.py.",
+      "tags": [
+        "function",
+        "python",
+        "db-client"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:backend/memory/db_client.py:TaskDB",
+      "type": "class",
+      "name": "TaskDB",
+      "filePath": "backend/memory/db_client.py",
+      "lineRange": [
+        137,
+        246
+      ],
+      "summary": "Class TaskDB implementing core architecture in db_client.py.",
+      "tags": [
+        "class",
+        "python",
+        "db-client"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:backend/memory/db_client.py:PipelineDB",
+      "type": "class",
+      "name": "PipelineDB",
+      "filePath": "backend/memory/db_client.py",
+      "lineRange": [
+        253,
+        354
+      ],
+      "summary": "Class PipelineDB implementing core architecture in db_client.py.",
+      "tags": [
+        "class",
+        "python",
+        "db-client"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:backend/memory/db_client.py:AgentLogDB",
+      "type": "class",
+      "name": "AgentLogDB",
+      "filePath": "backend/memory/db_client.py",
+      "lineRange": [
+        361,
+        447
+      ],
+      "summary": "Class AgentLogDB implementing core architecture in db_client.py.",
+      "tags": [
+        "class",
+        "python",
+        "db-client"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:backend/memory/db_client.py:OutputDB",
+      "type": "class",
+      "name": "OutputDB",
+      "filePath": "backend/memory/db_client.py",
+      "lineRange": [
+        454,
+        504
+      ],
+      "summary": "Class OutputDB implementing core architecture in db_client.py.",
+      "tags": [
+        "class",
+        "python",
+        "db-client"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:backend/memory/db_client.py:ConflictDB",
+      "type": "class",
+      "name": "ConflictDB",
+      "filePath": "backend/memory/db_client.py",
+      "lineRange": [
+        511,
+        578
+      ],
+      "summary": "Class ConflictDB implementing core architecture in db_client.py.",
+      "tags": [
+        "class",
+        "python",
+        "db-client"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:backend/memory/db_client.py:EvaluationDB",
+      "type": "class",
+      "name": "EvaluationDB",
+      "filePath": "backend/memory/db_client.py",
+      "lineRange": [
+        585,
+        657
+      ],
+      "summary": "Class EvaluationDB implementing core architecture in db_client.py.",
+      "tags": [
+        "class",
+        "python",
+        "db-client"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:backend/memory/db_client.py:BenchmarkDB",
+      "type": "class",
+      "name": "BenchmarkDB",
+      "filePath": "backend/memory/db_client.py",
+      "lineRange": [
+        664,
+        858
+      ],
+      "summary": "Class BenchmarkDB implementing core architecture in db_client.py.",
+      "tags": [
+        "class",
+        "python",
+        "db-client"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:backend/memory/db_client.py:MemoryDB",
+      "type": "class",
+      "name": "MemoryDB",
+      "filePath": "backend/memory/db_client.py",
+      "lineRange": [
+        862,
+        1001
+      ],
+      "summary": "Class MemoryDB implementing core architecture in db_client.py.",
+      "tags": [
+        "class",
+        "python",
+        "db-client"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:backend/memory/db_client.py:ModelPerformanceDB",
+      "type": "class",
+      "name": "ModelPerformanceDB",
+      "filePath": "backend/memory/db_client.py",
+      "lineRange": [
+        1004,
+        1088
+      ],
+      "summary": "Class ModelPerformanceDB implementing core architecture in db_client.py.",
+      "tags": [
+        "class",
+        "python",
+        "db-client"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:backend/memory/file_storage.py",
+      "type": "file",
+      "name": "file_storage.py",
+      "filePath": "backend/memory/file_storage.py",
+      "summary": "NexusSwarm \u2014 GCS and Local File Storage Client",
+      "tags": [
+        "file",
+        "python",
+        "backend",
+        "memory"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:backend/memory/file_storage.py:_strip_llm_fences",
+      "type": "function",
+      "name": "_strip_llm_fences",
+      "filePath": "backend/memory/file_storage.py",
+      "lineRange": [
+        49,
+        101
+      ],
+      "summary": "Function _strip_llm_fences implemented in file_storage.py.",
+      "tags": [
+        "function",
+        "python",
+        "file-storage"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/memory/file_storage.py:secure_path",
+      "type": "function",
+      "name": "secure_path",
+      "filePath": "backend/memory/file_storage.py",
+      "lineRange": [
+        105,
+        113
+      ],
+      "summary": "Function secure_path implemented in file_storage.py.",
+      "tags": [
+        "function",
+        "python",
+        "file-storage"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/memory/file_storage.py:get_storage_client",
+      "type": "function",
+      "name": "get_storage_client",
+      "filePath": "backend/memory/file_storage.py",
+      "lineRange": [
+        144,
+        158
+      ],
+      "summary": "Function get_storage_client implemented in file_storage.py.",
+      "tags": [
+        "function",
+        "python",
+        "file-storage"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/memory/file_storage.py:get_filename_for_agent",
+      "type": "function",
+      "name": "get_filename_for_agent",
+      "filePath": "backend/memory/file_storage.py",
+      "lineRange": [
+        161,
+        162
+      ],
+      "summary": "Function get_filename_for_agent implemented in file_storage.py.",
+      "tags": [
+        "function",
+        "python",
+        "file-storage"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/memory/file_storage.py:get_lang_for_filename",
+      "type": "function",
+      "name": "get_lang_for_filename",
+      "filePath": "backend/memory/file_storage.py",
+      "lineRange": [
+        164,
+        168
+      ],
+      "summary": "Function get_lang_for_filename implemented in file_storage.py.",
+      "tags": [
+        "function",
+        "python",
+        "file-storage"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/memory/file_storage.py:save_file",
+      "type": "function",
+      "name": "save_file",
+      "filePath": "backend/memory/file_storage.py",
+      "lineRange": [
+        170,
+        205
+      ],
+      "summary": "Function save_file implemented in file_storage.py.",
+      "tags": [
+        "function",
+        "python",
+        "file-storage"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/memory/file_storage.py:list_files",
+      "type": "function",
+      "name": "list_files",
+      "filePath": "backend/memory/file_storage.py",
+      "lineRange": [
+        207,
+        248
+      ],
+      "summary": "Function list_files implemented in file_storage.py.",
+      "tags": [
+        "function",
+        "python",
+        "file-storage"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/memory/file_storage.py:get_file_content",
+      "type": "function",
+      "name": "get_file_content",
+      "filePath": "backend/memory/file_storage.py",
+      "lineRange": [
+        250,
+        274
+      ],
+      "summary": "Function get_file_content implemented in file_storage.py.",
+      "tags": [
+        "function",
+        "python",
+        "file-storage"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/memory/file_storage.py:create_zip_archive",
+      "type": "function",
+      "name": "create_zip_archive",
+      "filePath": "backend/memory/file_storage.py",
+      "lineRange": [
+        276,
+        311
+      ],
+      "summary": "Function create_zip_archive implemented in file_storage.py.",
+      "tags": [
+        "function",
+        "python",
+        "file-storage"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:backend/memory/import_validator.py",
+      "type": "file",
+      "name": "import_validator.py",
+      "filePath": "backend/memory/import_validator.py",
+      "summary": "AST-based Import, Package, and API validator.",
+      "tags": [
+        "file",
+        "python",
+        "backend",
+        "memory"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:backend/memory/import_validator.py:_resolve_module_path",
+      "type": "function",
+      "name": "_resolve_module_path",
+      "filePath": "backend/memory/import_validator.py",
+      "lineRange": [
+        41,
+        55
+      ],
+      "summary": "Function _resolve_module_path implemented in import_validator.py.",
+      "tags": [
+        "function",
+        "python",
+        "import-validator"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/memory/import_validator.py:_get_defined_names_in_file",
+      "type": "function",
+      "name": "_get_defined_names_in_file",
+      "filePath": "backend/memory/import_validator.py",
+      "lineRange": [
+        57,
+        85
+      ],
+      "summary": "Function _get_defined_names_in_file implemented in import_validator.py.",
+      "tags": [
+        "function",
+        "python",
+        "import-validator"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/memory/import_validator.py:validate_generated_imports",
+      "type": "function",
+      "name": "validate_generated_imports",
+      "filePath": "backend/memory/import_validator.py",
+      "lineRange": [
+        87,
+        266
+      ],
+      "summary": "Function validate_generated_imports implemented in import_validator.py.",
+      "tags": [
+        "function",
+        "python",
+        "import-validator"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:backend/memory/redis_client.py",
+      "type": "file",
+      "name": "redis_client.py",
+      "filePath": "backend/memory/redis_client.py",
+      "summary": "NexusSwarm \u2014 Redis Client",
+      "tags": [
+        "file",
+        "python",
+        "backend",
+        "memory"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:backend/memory/redis_client.py:get_redis",
+      "type": "function",
+      "name": "get_redis",
+      "filePath": "backend/memory/redis_client.py",
+      "lineRange": [
+        266,
+        277
+      ],
+      "summary": "Function get_redis implemented in redis_client.py.",
+      "tags": [
+        "function",
+        "python",
+        "redis-client"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/memory/redis_client.py:close_redis",
+      "type": "function",
+      "name": "close_redis",
+      "filePath": "backend/memory/redis_client.py",
+      "lineRange": [
+        280,
+        284
+      ],
+      "summary": "Function close_redis implemented in redis_client.py.",
+      "tags": [
+        "function",
+        "python",
+        "redis-client"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:backend/memory/redis_client.py:RedisClient",
+      "type": "class",
+      "name": "RedisClient",
+      "filePath": "backend/memory/redis_client.py",
+      "lineRange": [
+        30,
+        155
+      ],
+      "summary": "Class RedisClient implementing core architecture in redis_client.py.",
+      "tags": [
+        "class",
+        "python",
+        "redis-client"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:backend/memory/redis_client.py:MockPubSub",
+      "type": "class",
+      "name": "MockPubSub",
+      "filePath": "backend/memory/redis_client.py",
+      "lineRange": [
+        162,
+        174
+      ],
+      "summary": "Class MockPubSub implementing core architecture in redis_client.py.",
+      "tags": [
+        "class",
+        "python",
+        "redis-client"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:backend/memory/redis_client.py:MockRedisClient",
+      "type": "class",
+      "name": "MockRedisClient",
+      "filePath": "backend/memory/redis_client.py",
+      "lineRange": [
+        177,
+        263
+      ],
+      "summary": "Class MockRedisClient implementing core architecture in redis_client.py.",
+      "tags": [
+        "class",
+        "python",
+        "redis-client"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:backend/routes.py",
+      "type": "file",
+      "name": "routes.py",
+      "filePath": "backend/routes.py",
+      "summary": "routes.py \u2014 NexusSwarm API Routes",
+      "tags": [
+        "file",
+        "python",
+        "backend"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:backend/routes.py:_ast_has_error",
+      "type": "function",
+      "name": "_ast_has_error",
+      "filePath": "backend/routes.py",
+      "lineRange": [
+        41,
+        48
+      ],
+      "summary": "Function _ast_has_error implemented in routes.py.",
+      "tags": [
+        "function",
+        "python",
+        "routes"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/routes.py:strip_llm_output",
+      "type": "function",
+      "name": "strip_llm_output",
+      "filePath": "backend/routes.py",
+      "lineRange": [
+        74,
+        123
+      ],
+      "summary": "Function strip_llm_output implemented in routes.py.",
+      "tags": [
+        "function",
+        "python",
+        "routes"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/routes.py:check_adversarial_prompt",
+      "type": "function",
+      "name": "check_adversarial_prompt",
+      "filePath": "backend/routes.py",
+      "lineRange": [
+        175,
+        200
+      ],
+      "summary": "Function check_adversarial_prompt implemented in routes.py.",
+      "tags": [
+        "function",
+        "python",
+        "routes"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/routes.py:verify_google_auth",
+      "type": "function",
+      "name": "verify_google_auth",
+      "filePath": "backend/routes.py",
+      "lineRange": [
+        230,
+        269
+      ],
+      "summary": "Function verify_google_auth implemented in routes.py.",
+      "tags": [
+        "function",
+        "python",
+        "routes"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/routes.py:broadcast",
+      "type": "function",
+      "name": "broadcast",
+      "filePath": "backend/routes.py",
+      "lineRange": [
+        276,
+        286
+      ],
+      "summary": "Function broadcast implemented in routes.py.",
+      "tags": [
+        "function",
+        "python",
+        "routes"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/routes.py:agent_event",
+      "type": "function",
+      "name": "agent_event",
+      "filePath": "backend/routes.py",
+      "lineRange": [
+        289,
+        395
+      ],
+      "summary": "Function agent_event implemented in routes.py.",
+      "tags": [
+        "function",
+        "python",
+        "routes"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/routes.py:get_agents",
+      "type": "function",
+      "name": "get_agents",
+      "filePath": "backend/routes.py",
+      "lineRange": [
+        405,
+        438
+      ],
+      "summary": "Function get_agents implemented in routes.py.",
+      "tags": [
+        "function",
+        "python",
+        "routes"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/routes.py:submit_task",
+      "type": "function",
+      "name": "submit_task",
+      "filePath": "backend/routes.py",
+      "lineRange": [
+        447,
+        517
+      ],
+      "summary": "Function submit_task implemented in routes.py.",
+      "tags": [
+        "function",
+        "python",
+        "routes"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/routes.py:run_swarm_pipeline",
+      "type": "function",
+      "name": "run_swarm_pipeline",
+      "filePath": "backend/routes.py",
+      "lineRange": [
+        525,
+        802
+      ],
+      "summary": "Function run_swarm_pipeline implemented in routes.py.",
+      "tags": [
+        "function",
+        "python",
+        "routes"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/routes.py:_run_requirement_agent",
+      "type": "function",
+      "name": "_run_requirement_agent",
+      "filePath": "backend/routes.py",
+      "lineRange": [
+        809,
+        822
+      ],
+      "summary": "Function _run_requirement_agent implemented in routes.py.",
+      "tags": [
+        "function",
+        "python",
+        "routes"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/routes.py:_run_risk_analyzer",
+      "type": "function",
+      "name": "_run_risk_analyzer",
+      "filePath": "backend/routes.py",
+      "lineRange": [
+        825,
+        838
+      ],
+      "summary": "Function _run_risk_analyzer implemented in routes.py.",
+      "tags": [
+        "function",
+        "python",
+        "routes"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/routes.py:_run_backend_agent",
+      "type": "function",
+      "name": "_run_backend_agent",
+      "filePath": "backend/routes.py",
+      "lineRange": [
+        841,
+        858
+      ],
+      "summary": "Function _run_backend_agent implemented in routes.py.",
+      "tags": [
+        "function",
+        "python",
+        "routes"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/routes.py:_run_api_agent",
+      "type": "function",
+      "name": "_run_api_agent",
+      "filePath": "backend/routes.py",
+      "lineRange": [
+        861,
+        878
+      ],
+      "summary": "Function _run_api_agent implemented in routes.py.",
+      "tags": [
+        "function",
+        "python",
+        "routes"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/routes.py:_run_frontend_agent",
+      "type": "function",
+      "name": "_run_frontend_agent",
+      "filePath": "backend/routes.py",
+      "lineRange": [
+        881,
+        898
+      ],
+      "summary": "Function _run_frontend_agent implemented in routes.py.",
+      "tags": [
+        "function",
+        "python",
+        "routes"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/routes.py:_run_evaluator_agent",
+      "type": "function",
+      "name": "_run_evaluator_agent",
+      "filePath": "backend/routes.py",
+      "lineRange": [
+        901,
+        999
+      ],
+      "summary": "Function _run_evaluator_agent implemented in routes.py.",
+      "tags": [
+        "function",
+        "python",
+        "routes"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/routes.py:_run_critic_agent",
+      "type": "function",
+      "name": "_run_critic_agent",
+      "filePath": "backend/routes.py",
+      "lineRange": [
+        1002,
+        1062
+      ],
+      "summary": "Function _run_critic_agent implemented in routes.py.",
+      "tags": [
+        "function",
+        "python",
+        "routes"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/routes.py:_run_refiner_agent",
+      "type": "function",
+      "name": "_run_refiner_agent",
+      "filePath": "backend/routes.py",
+      "lineRange": [
+        1065,
+        1110
+      ],
+      "summary": "Function _run_refiner_agent implemented in routes.py.",
+      "tags": [
+        "function",
+        "python",
+        "routes"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/routes.py:_run_hallucination_detector_agent",
+      "type": "function",
+      "name": "_run_hallucination_detector_agent",
+      "filePath": "backend/routes.py",
+      "lineRange": [
+        1113,
+        1211
+      ],
+      "summary": "Function _run_hallucination_detector_agent implemented in routes.py.",
+      "tags": [
+        "function",
+        "python",
+        "routes"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/routes.py:_run_qa_pipeline",
+      "type": "function",
+      "name": "_run_qa_pipeline",
+      "filePath": "backend/routes.py",
+      "lineRange": [
+        1214,
+        1315
+      ],
+      "summary": "Function _run_qa_pipeline implemented in routes.py.",
+      "tags": [
+        "function",
+        "python",
+        "routes"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/routes.py:_run_validator",
+      "type": "function",
+      "name": "_run_validator",
+      "filePath": "backend/routes.py",
+      "lineRange": [
+        1318,
+        1322
+      ],
+      "summary": "Function _run_validator implemented in routes.py.",
+      "tags": [
+        "function",
+        "python",
+        "routes"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/routes.py:_run_security_pipeline",
+      "type": "function",
+      "name": "_run_security_pipeline",
+      "filePath": "backend/routes.py",
+      "lineRange": [
+        1325,
+        1461
+      ],
+      "summary": "Function _run_security_pipeline implemented in routes.py.",
+      "tags": [
+        "function",
+        "python",
+        "routes"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/routes.py:_run_deploy_agent",
+      "type": "function",
+      "name": "_run_deploy_agent",
+      "filePath": "backend/routes.py",
+      "lineRange": [
+        1464,
+        1525
+      ],
+      "summary": "Function _run_deploy_agent implemented in routes.py.",
+      "tags": [
+        "function",
+        "python",
+        "routes"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/routes.py:_run_diagnostics_agent",
+      "type": "function",
+      "name": "_run_diagnostics_agent",
+      "filePath": "backend/routes.py",
+      "lineRange": [
+        1528,
+        1533
+      ],
+      "summary": "Function _run_diagnostics_agent implemented in routes.py.",
+      "tags": [
+        "function",
+        "python",
+        "routes"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/routes.py:_run_knowledge_memory_agent",
+      "type": "function",
+      "name": "_run_knowledge_memory_agent",
+      "filePath": "backend/routes.py",
+      "lineRange": [
+        1536,
+        1546
+      ],
+      "summary": "Function _run_knowledge_memory_agent implemented in routes.py.",
+      "tags": [
+        "function",
+        "python",
+        "routes"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/routes.py:load_task_from_db",
+      "type": "function",
+      "name": "load_task_from_db",
+      "filePath": "backend/routes.py",
+      "lineRange": [
+        1553,
+        1613
+      ],
+      "summary": "Function load_task_from_db implemented in routes.py.",
+      "tags": [
+        "function",
+        "python",
+        "routes"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/routes.py:get_task_files",
+      "type": "function",
+      "name": "get_task_files",
+      "filePath": "backend/routes.py",
+      "lineRange": [
+        1618,
+        1627
+      ],
+      "summary": "Function get_task_files implemented in routes.py.",
+      "tags": [
+        "function",
+        "python",
+        "routes"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/routes.py:download_task_files",
+      "type": "function",
+      "name": "download_task_files",
+      "filePath": "backend/routes.py",
+      "lineRange": [
+        1632,
+        1645
+      ],
+      "summary": "Function download_task_files implemented in routes.py.",
+      "tags": [
+        "function",
+        "python",
+        "routes"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/routes.py:get_task_file",
+      "type": "function",
+      "name": "get_task_file",
+      "filePath": "backend/routes.py",
+      "lineRange": [
+        1650,
+        1663
+      ],
+      "summary": "Function get_task_file implemented in routes.py.",
+      "tags": [
+        "function",
+        "python",
+        "routes"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/routes.py:get_task_status",
+      "type": "function",
+      "name": "get_task_status",
+      "filePath": "backend/routes.py",
+      "lineRange": [
+        1669,
+        1675
+      ],
+      "summary": "Function get_task_status implemented in routes.py.",
+      "tags": [
+        "function",
+        "python",
+        "routes"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/routes.py:get_task_outputs",
+      "type": "function",
+      "name": "get_task_outputs",
+      "filePath": "backend/routes.py",
+      "lineRange": [
+        1680,
+        1686
+      ],
+      "summary": "Function get_task_outputs implemented in routes.py.",
+      "tags": [
+        "function",
+        "python",
+        "routes"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/routes.py:list_tasks",
+      "type": "function",
+      "name": "list_tasks",
+      "filePath": "backend/routes.py",
+      "lineRange": [
+        1691,
+        1716
+      ],
+      "summary": "Function list_tasks implemented in routes.py.",
+      "tags": [
+        "function",
+        "python",
+        "routes"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/routes.py:get_leaderboard_stats",
+      "type": "function",
+      "name": "get_leaderboard_stats",
+      "filePath": "backend/routes.py",
+      "lineRange": [
+        1721,
+        1751
+      ],
+      "summary": "Function get_leaderboard_stats implemented in routes.py.",
+      "tags": [
+        "function",
+        "python",
+        "routes"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/routes.py:run_benchmarks_on_demand",
+      "type": "function",
+      "name": "run_benchmarks_on_demand",
+      "filePath": "backend/routes.py",
+      "lineRange": [
+        1756,
+        1759
+      ],
+      "summary": "Function run_benchmarks_on_demand implemented in routes.py.",
+      "tags": [
+        "function",
+        "python",
+        "routes"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/routes.py:get_stats",
+      "type": "function",
+      "name": "get_stats",
+      "filePath": "backend/routes.py",
+      "lineRange": [
+        1764,
+        1788
+      ],
+      "summary": "Function get_stats implemented in routes.py.",
+      "tags": [
+        "function",
+        "python",
+        "routes"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/routes.py:health",
+      "type": "function",
+      "name": "health",
+      "filePath": "backend/routes.py",
+      "lineRange": [
+        1793,
+        1799
+      ],
+      "summary": "Function health implemented in routes.py.",
+      "tags": [
+        "function",
+        "python",
+        "routes"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/routes.py:search_memory",
+      "type": "function",
+      "name": "search_memory",
+      "filePath": "backend/routes.py",
+      "lineRange": [
+        1812,
+        1820
+      ],
+      "summary": "Function search_memory implemented in routes.py.",
+      "tags": [
+        "function",
+        "python",
+        "routes"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/routes.py:get_models_performance",
+      "type": "function",
+      "name": "get_models_performance",
+      "filePath": "backend/routes.py",
+      "lineRange": [
+        1824,
+        1841
+      ],
+      "summary": "Function get_models_performance implemented in routes.py.",
+      "tags": [
+        "function",
+        "python",
+        "routes"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/routes.py:benchmark_model_selection",
+      "type": "function",
+      "name": "benchmark_model_selection",
+      "filePath": "backend/routes.py",
+      "lineRange": [
+        1845,
+        1857
+      ],
+      "summary": "Function benchmark_model_selection implemented in routes.py.",
+      "tags": [
+        "function",
+        "python",
+        "routes"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/routes.py:websocket_endpoint",
+      "type": "function",
+      "name": "websocket_endpoint",
+      "filePath": "backend/routes.py",
+      "lineRange": [
+        1865,
+        1875
+      ],
+      "summary": "Function websocket_endpoint implemented in routes.py.",
+      "tags": [
+        "function",
+        "python",
+        "routes"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/routes.py:debug_file",
+      "type": "function",
+      "name": "debug_file",
+      "filePath": "backend/routes.py",
+      "lineRange": [
+        1879,
+        1884
+      ],
+      "summary": "Function debug_file implemented in routes.py.",
+      "tags": [
+        "function",
+        "python",
+        "routes"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:backend/routes.py:TaskRequest",
+      "type": "class",
+      "name": "TaskRequest",
+      "filePath": "backend/routes.py",
+      "lineRange": [
+        203,
+        219
+      ],
+      "summary": "Class TaskRequest implementing core architecture in routes.py.",
+      "tags": [
+        "class",
+        "python",
+        "routes"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:backend/routes.py:TaskResponse",
+      "type": "class",
+      "name": "TaskResponse",
+      "filePath": "backend/routes.py",
+      "lineRange": [
+        221,
+        224
+      ],
+      "summary": "Class TaskResponse implementing core architecture in routes.py.",
+      "tags": [
+        "class",
+        "python",
+        "routes"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:backend/routes.py:GoogleAuthRequest",
+      "type": "class",
+      "name": "GoogleAuthRequest",
+      "filePath": "backend/routes.py",
+      "lineRange": [
+        226,
+        227
+      ],
+      "summary": "Class GoogleAuthRequest implementing core architecture in routes.py.",
+      "tags": [
+        "class",
+        "python",
+        "routes"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:backend/routes.py:BenchmarkRequest",
+      "type": "class",
+      "name": "BenchmarkRequest",
+      "filePath": "backend/routes.py",
+      "lineRange": [
+        1806,
+        1808
+      ],
+      "summary": "Class BenchmarkRequest implementing core architecture in routes.py.",
+      "tags": [
+        "class",
+        "python",
+        "routes"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:backend/scripts/audit_deps.py",
+      "type": "file",
+      "name": "audit_deps.py",
+      "filePath": "backend/scripts/audit_deps.py",
+      "summary": "audit_deps.py \u2014 NexusSwarm Dependency Security Audit",
+      "tags": [
+        "file",
+        "python",
+        "backend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/scripts/audit_deps.py:run_audit",
+      "type": "function",
+      "name": "run_audit",
+      "filePath": "backend/scripts/audit_deps.py",
+      "lineRange": [
+        18,
+        38
+      ],
+      "summary": "Function run_audit implemented in audit_deps.py.",
+      "tags": [
+        "function",
+        "python",
+        "audit-deps"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/scripts/resilience_tests.py",
+      "type": "file",
+      "name": "resilience_tests.py",
+      "filePath": "backend/scripts/resilience_tests.py",
+      "summary": "Module providing resilience tests functionality for NexusSwarm.",
+      "tags": [
+        "file",
+        "python",
+        "backend",
+        "testing"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:backend/scripts/resilience_tests.py:detect_signals",
+      "type": "function",
+      "name": "detect_signals",
+      "filePath": "backend/scripts/resilience_tests.py",
+      "lineRange": [
+        322,
+        361
+      ],
+      "summary": "Function detect_signals implemented in resilience_tests.py.",
+      "tags": [
+        "function",
+        "python",
+        "resilience-tests"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/scripts/resilience_tests.py:determine_actual_outcome",
+      "type": "function",
+      "name": "determine_actual_outcome",
+      "filePath": "backend/scripts/resilience_tests.py",
+      "lineRange": [
+        364,
+        395
+      ],
+      "summary": "Function determine_actual_outcome implemented in resilience_tests.py.",
+      "tags": [
+        "function",
+        "python",
+        "resilience-tests"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/scripts/resilience_tests.py:run_test",
+      "type": "function",
+      "name": "run_test",
+      "filePath": "backend/scripts/resilience_tests.py",
+      "lineRange": [
+        402,
+        526
+      ],
+      "summary": "Function run_test implemented in resilience_tests.py.",
+      "tags": [
+        "function",
+        "python",
+        "resilience-tests"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/scripts/resilience_tests.py:build_markdown_report",
+      "type": "function",
+      "name": "build_markdown_report",
+      "filePath": "backend/scripts/resilience_tests.py",
+      "lineRange": [
+        538,
+        645
+      ],
+      "summary": "Function build_markdown_report implemented in resilience_tests.py.",
+      "tags": [
+        "function",
+        "python",
+        "resilience-tests"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/scripts/resilience_tests.py:_avg_score",
+      "type": "function",
+      "name": "_avg_score",
+      "filePath": "backend/scripts/resilience_tests.py",
+      "lineRange": [
+        648,
+        650
+      ],
+      "summary": "Function _avg_score implemented in resilience_tests.py.",
+      "tags": [
+        "function",
+        "python",
+        "resilience-tests"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/scripts/resilience_tests.py:_avg_time",
+      "type": "function",
+      "name": "_avg_time",
+      "filePath": "backend/scripts/resilience_tests.py",
+      "lineRange": [
+        653,
+        654
+      ],
+      "summary": "Function _avg_time implemented in resilience_tests.py.",
+      "tags": [
+        "function",
+        "python",
+        "resilience-tests"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/scripts/resilience_tests.py:main",
+      "type": "function",
+      "name": "main",
+      "filePath": "backend/scripts/resilience_tests.py",
+      "lineRange": [
+        661,
+        791
+      ],
+      "summary": "Function main implemented in resilience_tests.py.",
+      "tags": [
+        "function",
+        "python",
+        "resilience-tests"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:backend/scripts/resilience_tests.py:TestCase",
+      "type": "class",
+      "name": "TestCase",
+      "filePath": "backend/scripts/resilience_tests.py",
+      "lineRange": [
+        50,
+        57
+      ],
+      "summary": "Class TestCase implementing core architecture in resilience_tests.py.",
+      "tags": [
+        "class",
+        "python",
+        "resilience-tests"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:backend/scripts/resilience_tests.py:TestResult",
+      "type": "class",
+      "name": "TestResult",
+      "filePath": "backend/scripts/resilience_tests.py",
+      "lineRange": [
+        60,
+        78
+      ],
+      "summary": "Class TestResult implementing core architecture in resilience_tests.py.",
+      "tags": [
+        "class",
+        "python",
+        "resilience-tests"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:backend/scripts/run_benchmarks.py",
+      "type": "file",
+      "name": "run_benchmarks.py",
+      "filePath": "backend/scripts/run_benchmarks.py",
+      "summary": "Module providing run benchmarks functionality for NexusSwarm.",
+      "tags": [
+        "file",
+        "python",
+        "backend"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:backend/scripts/run_benchmarks.py:run_single_benchmark",
+      "type": "function",
+      "name": "run_single_benchmark",
+      "filePath": "backend/scripts/run_benchmarks.py",
+      "lineRange": [
+        39,
+        282
+      ],
+      "summary": "Function run_single_benchmark implemented in run_benchmarks.py.",
+      "tags": [
+        "function",
+        "python",
+        "run-benchmarks"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/scripts/run_benchmarks.py:main",
+      "type": "function",
+      "name": "main",
+      "filePath": "backend/scripts/run_benchmarks.py",
+      "lineRange": [
+        285,
+        421
+      ],
+      "summary": "Function main implemented in run_benchmarks.py.",
+      "tags": [
+        "function",
+        "python",
+        "run-benchmarks"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:backend/scripts/run_superauth_test.py",
+      "type": "file",
+      "name": "run_superauth_test.py",
+      "filePath": "backend/scripts/run_superauth_test.py",
+      "summary": "Module providing run superauth test functionality for NexusSwarm.",
+      "tags": [
+        "file",
+        "python",
+        "backend",
+        "testing"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/scripts/run_superauth_test.py:main",
+      "type": "function",
+      "name": "main",
+      "filePath": "backend/scripts/run_superauth_test.py",
+      "lineRange": [
+        19,
+        55
+      ],
+      "summary": "Function main implemented in run_superauth_test.py.",
+      "tags": [
+        "function",
+        "python",
+        "run-superauth-test"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:backend/scripts/sanitize_workspace.py",
+      "type": "file",
+      "name": "sanitize_workspace.py",
+      "filePath": "backend/scripts/sanitize_workspace.py",
+      "summary": "Module providing sanitize workspace functionality for NexusSwarm.",
+      "tags": [
+        "file",
+        "python",
+        "backend"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/scripts/sanitize_workspace.py:extract_between_tags",
+      "type": "function",
+      "name": "extract_between_tags",
+      "filePath": "backend/scripts/sanitize_workspace.py",
+      "lineRange": [
+        5,
+        10
+      ],
+      "summary": "Function extract_between_tags implemented in sanitize_workspace.py.",
+      "tags": [
+        "function",
+        "python",
+        "sanitize-workspace"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/scripts/sanitize_workspace.py:extract_fences",
+      "type": "function",
+      "name": "extract_fences",
+      "filePath": "backend/scripts/sanitize_workspace.py",
+      "lineRange": [
+        12,
+        20
+      ],
+      "summary": "Function extract_fences implemented in sanitize_workspace.py.",
+      "tags": [
+        "function",
+        "python",
+        "sanitize-workspace"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/scripts/sanitize_workspace.py:strip_prose",
+      "type": "function",
+      "name": "strip_prose",
+      "filePath": "backend/scripts/sanitize_workspace.py",
+      "lineRange": [
+        22,
+        43
+      ],
+      "summary": "Function strip_prose implemented in sanitize_workspace.py.",
+      "tags": [
+        "function",
+        "python",
+        "sanitize-workspace"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/scripts/sanitize_workspace.py:sanitize_file",
+      "type": "function",
+      "name": "sanitize_file",
+      "filePath": "backend/scripts/sanitize_workspace.py",
+      "lineRange": [
+        45,
+        114
+      ],
+      "summary": "Function sanitize_file implemented in sanitize_workspace.py.",
+      "tags": [
+        "function",
+        "python",
+        "sanitize-workspace"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/scripts/sanitize_workspace.py:main",
+      "type": "function",
+      "name": "main",
+      "filePath": "backend/scripts/sanitize_workspace.py",
+      "lineRange": [
+        116,
+        125
+      ],
+      "summary": "Function main implemented in sanitize_workspace.py.",
+      "tags": [
+        "function",
+        "python",
+        "sanitize-workspace"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/scripts/test_nim_pipeline.py",
+      "type": "file",
+      "name": "test_nim_pipeline.py",
+      "filePath": "backend/scripts/test_nim_pipeline.py",
+      "summary": "Module providing test nim pipeline functionality for NexusSwarm.",
+      "tags": [
+        "file",
+        "python",
+        "backend",
+        "testing"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/scripts/test_nim_pipeline.py:main",
+      "type": "function",
+      "name": "main",
+      "filePath": "backend/scripts/test_nim_pipeline.py",
+      "lineRange": [
+        26,
+        102
+      ],
+      "summary": "Function main implemented in test_nim_pipeline.py.",
+      "tags": [
+        "function",
+        "python",
+        "test-nim-pipeline"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:backend/security_utils.py",
+      "type": "file",
+      "name": "security_utils.py",
+      "filePath": "backend/security_utils.py",
+      "summary": "security_utils.py \u2014 NexusSwarm Security Utilities",
+      "tags": [
+        "file",
+        "python",
+        "backend"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/security_utils.py:sanitize_llm_input",
+      "type": "function",
+      "name": "sanitize_llm_input",
+      "filePath": "backend/security_utils.py",
+      "lineRange": [
+        45,
+        70
+      ],
+      "summary": "Function sanitize_llm_input implemented in security_utils.py.",
+      "tags": [
+        "function",
+        "python",
+        "security-utils"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/security_utils.py:sanitize_llm_output",
+      "type": "function",
+      "name": "sanitize_llm_output",
+      "filePath": "backend/security_utils.py",
+      "lineRange": [
+        77,
+        104
+      ],
+      "summary": "Function sanitize_llm_output implemented in security_utils.py.",
+      "tags": [
+        "function",
+        "python",
+        "security-utils"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/security_utils.py:check_token_budget",
+      "type": "function",
+      "name": "check_token_budget",
+      "filePath": "backend/security_utils.py",
+      "lineRange": [
+        119,
+        144
+      ],
+      "summary": "Function check_token_budget implemented in security_utils.py.",
+      "tags": [
+        "function",
+        "python",
+        "security-utils"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/security_utils.py:record_token_usage",
+      "type": "function",
+      "name": "record_token_usage",
+      "filePath": "backend/security_utils.py",
+      "lineRange": [
+        147,
+        155
+      ],
+      "summary": "Function record_token_usage implemented in security_utils.py.",
+      "tags": [
+        "function",
+        "python",
+        "security-utils"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/security_utils.py:safe_error_message",
+      "type": "function",
+      "name": "safe_error_message",
+      "filePath": "backend/security_utils.py",
+      "lineRange": [
+        162,
+        168
+      ],
+      "summary": "Function safe_error_message implemented in security_utils.py.",
+      "tags": [
+        "function",
+        "python",
+        "security-utils"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/tests/test_db_client.py",
+      "type": "file",
+      "name": "test_db_client.py",
+      "filePath": "backend/tests/test_db_client.py",
+      "summary": "Module providing test db client functionality for NexusSwarm.",
+      "tags": [
+        "file",
+        "python",
+        "backend",
+        "testing"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/tests/test_db_client.py:test_ping_db",
+      "type": "function",
+      "name": "test_ping_db",
+      "filePath": "backend/tests/test_db_client.py",
+      "lineRange": [
+        6,
+        9
+      ],
+      "summary": "Function test_ping_db implemented in test_db_client.py.",
+      "tags": [
+        "function",
+        "python",
+        "test-db-client"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/tests/test_db_client.py:test_get_engine",
+      "type": "function",
+      "name": "test_get_engine",
+      "filePath": "backend/tests/test_db_client.py",
+      "lineRange": [
+        12,
+        18
+      ],
+      "summary": "Function test_get_engine implemented in test_db_client.py.",
+      "tags": [
+        "function",
+        "python",
+        "test-db-client"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/tests/test_file_storage.py",
+      "type": "file",
+      "name": "test_file_storage.py",
+      "filePath": "backend/tests/test_file_storage.py",
+      "summary": "Module providing test file storage functionality for NexusSwarm.",
+      "tags": [
+        "file",
+        "python",
+        "backend",
+        "testing"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/tests/test_file_storage.py:test_filename_mapping",
+      "type": "function",
+      "name": "test_filename_mapping",
+      "filePath": "backend/tests/test_file_storage.py",
+      "lineRange": [
+        9,
+        12
+      ],
+      "summary": "Function test_filename_mapping implemented in test_file_storage.py.",
+      "tags": [
+        "function",
+        "python",
+        "test-file-storage"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/tests/test_file_storage.py:test_file_operations",
+      "type": "function",
+      "name": "test_file_operations",
+      "filePath": "backend/tests/test_file_storage.py",
+      "lineRange": [
+        15,
+        50
+      ],
+      "summary": "Function test_file_operations implemented in test_file_storage.py.",
+      "tags": [
+        "function",
+        "python",
+        "test-file-storage"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:backend/tests/test_import_validator.py",
+      "type": "file",
+      "name": "test_import_validator.py",
+      "filePath": "backend/tests/test_import_validator.py",
+      "summary": "Module providing test import validator functionality for NexusSwarm.",
+      "tags": [
+        "file",
+        "python",
+        "backend",
+        "testing"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/tests/test_import_validator.py:test_valid_standard_and_installed_imports",
+      "type": "function",
+      "name": "test_valid_standard_and_installed_imports",
+      "filePath": "backend/tests/test_import_validator.py",
+      "lineRange": [
+        7,
+        16
+      ],
+      "summary": "Function test_valid_standard_and_installed_imports implemented in test_import_validator.py.",
+      "tags": [
+        "function",
+        "python",
+        "test-import-validator"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/tests/test_import_validator.py:test_invalid_hallucinated_imports",
+      "type": "function",
+      "name": "test_invalid_hallucinated_imports",
+      "filePath": "backend/tests/test_import_validator.py",
+      "lineRange": [
+        18,
+        40
+      ],
+      "summary": "Function test_invalid_hallucinated_imports implemented in test_import_validator.py.",
+      "tags": [
+        "function",
+        "python",
+        "test-import-validator"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/tests/test_import_validator.py:test_local_workspace_imports",
+      "type": "function",
+      "name": "test_local_workspace_imports",
+      "filePath": "backend/tests/test_import_validator.py",
+      "lineRange": [
+        42,
+        87
+      ],
+      "summary": "Function test_local_workspace_imports implemented in test_import_validator.py.",
+      "tags": [
+        "function",
+        "python",
+        "test-import-validator"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:backend/tests/test_memory_engine.py",
+      "type": "file",
+      "name": "test_memory_engine.py",
+      "filePath": "backend/tests/test_memory_engine.py",
+      "summary": "Module providing test memory engine functionality for NexusSwarm.",
+      "tags": [
+        "file",
+        "python",
+        "backend",
+        "engine",
+        "memory"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/tests/test_memory_engine.py:test_pseudo_embedding_properties",
+      "type": "function",
+      "name": "test_pseudo_embedding_properties",
+      "filePath": "backend/tests/test_memory_engine.py",
+      "lineRange": [
+        4,
+        23
+      ],
+      "summary": "Function test_pseudo_embedding_properties implemented in test_memory_engine.py.",
+      "tags": [
+        "function",
+        "python",
+        "test-memory-engine"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/tests/test_memory_engine.py:test_add_and_search_memories",
+      "type": "function",
+      "name": "test_add_and_search_memories",
+      "filePath": "backend/tests/test_memory_engine.py",
+      "lineRange": [
+        26,
+        55
+      ],
+      "summary": "Function test_add_and_search_memories implemented in test_memory_engine.py.",
+      "tags": [
+        "function",
+        "python",
+        "test-memory-engine"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/tests/test_model_router.py",
+      "type": "file",
+      "name": "test_model_router.py",
+      "filePath": "backend/tests/test_model_router.py",
+      "summary": "Module providing test model router functionality for NexusSwarm.",
+      "tags": [
+        "file",
+        "python",
+        "backend",
+        "model-router",
+        "testing"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/tests/test_model_router.py:test_select_optimal_model_coding",
+      "type": "function",
+      "name": "test_select_optimal_model_coding",
+      "filePath": "backend/tests/test_model_router.py",
+      "lineRange": [
+        12,
+        15
+      ],
+      "summary": "Function test_select_optimal_model_coding implemented in test_model_router.py.",
+      "tags": [
+        "function",
+        "python",
+        "test-model-router"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/tests/test_model_router.py:test_select_optimal_model_reasoning",
+      "type": "function",
+      "name": "test_select_optimal_model_reasoning",
+      "filePath": "backend/tests/test_model_router.py",
+      "lineRange": [
+        18,
+        21
+      ],
+      "summary": "Function test_select_optimal_model_reasoning implemented in test_model_router.py.",
+      "tags": [
+        "function",
+        "python",
+        "test-model-router"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/tests/test_model_router.py:test_candidate_models_fallback_chain",
+      "type": "function",
+      "name": "test_candidate_models_fallback_chain",
+      "filePath": "backend/tests/test_model_router.py",
+      "lineRange": [
+        24,
+        30
+      ],
+      "summary": "Function test_candidate_models_fallback_chain implemented in test_model_router.py.",
+      "tags": [
+        "function",
+        "python",
+        "test-model-router"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/tests/test_model_router.py:test_select_optimal_model_with_latency_constraint",
+      "type": "function",
+      "name": "test_select_optimal_model_with_latency_constraint",
+      "filePath": "backend/tests/test_model_router.py",
+      "lineRange": [
+        33,
+        38
+      ],
+      "summary": "Function test_select_optimal_model_with_latency_constraint implemented in test_model_router.py.",
+      "tags": [
+        "function",
+        "python",
+        "test-model-router"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/tests/test_model_router.py:test_log_model_outcome",
+      "type": "function",
+      "name": "test_log_model_outcome",
+      "filePath": "backend/tests/test_model_router.py",
+      "lineRange": [
+        41,
+        44
+      ],
+      "summary": "Function test_log_model_outcome implemented in test_model_router.py.",
+      "tags": [
+        "function",
+        "python",
+        "test-model-router"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/tests/test_model_router.py:test_gemini_models_in_registry",
+      "type": "function",
+      "name": "test_gemini_models_in_registry",
+      "filePath": "backend/tests/test_model_router.py",
+      "lineRange": [
+        46,
+        49
+      ],
+      "summary": "Function test_gemini_models_in_registry implemented in test_model_router.py.",
+      "tags": [
+        "function",
+        "python",
+        "test-model-router"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/tests/test_model_router.py:test_model_timeout_computation",
+      "type": "function",
+      "name": "test_model_timeout_computation",
+      "filePath": "backend/tests/test_model_router.py",
+      "lineRange": [
+        51,
+        58
+      ],
+      "summary": "Function test_model_timeout_computation implemented in test_model_router.py.",
+      "tags": [
+        "function",
+        "python",
+        "test-model-router"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/tests/test_nim_connection.py",
+      "type": "file",
+      "name": "test_nim_connection.py",
+      "filePath": "backend/tests/test_nim_connection.py",
+      "summary": "Module providing test nim connection functionality for NexusSwarm.",
+      "tags": [
+        "file",
+        "python",
+        "backend",
+        "testing"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/tests/test_nim_connection.py:test_real_nim_call",
+      "type": "function",
+      "name": "test_real_nim_call",
+      "filePath": "backend/tests/test_nim_connection.py",
+      "lineRange": [
+        10,
+        19
+      ],
+      "summary": "Function test_real_nim_call implemented in test_nim_connection.py.",
+      "tags": [
+        "function",
+        "python",
+        "test-nim-connection"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/tests/test_routes.py",
+      "type": "file",
+      "name": "test_routes.py",
+      "filePath": "backend/tests/test_routes.py",
+      "summary": "Module providing test routes functionality for NexusSwarm.",
+      "tags": [
+        "file",
+        "python",
+        "backend",
+        "testing"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/tests/test_routes.py:test_root",
+      "type": "function",
+      "name": "test_root",
+      "filePath": "backend/tests/test_routes.py",
+      "lineRange": [
+        8,
+        12
+      ],
+      "summary": "Function test_root implemented in test_routes.py.",
+      "tags": [
+        "function",
+        "python",
+        "test-routes"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/tests/test_routes.py:test_health",
+      "type": "function",
+      "name": "test_health",
+      "filePath": "backend/tests/test_routes.py",
+      "lineRange": [
+        14,
+        18
+      ],
+      "summary": "Function test_health implemented in test_routes.py.",
+      "tags": [
+        "function",
+        "python",
+        "test-routes"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/tests/test_routes.py:test_agents",
+      "type": "function",
+      "name": "test_agents",
+      "filePath": "backend/tests/test_routes.py",
+      "lineRange": [
+        20,
+        25
+      ],
+      "summary": "Function test_agents implemented in test_routes.py.",
+      "tags": [
+        "function",
+        "python",
+        "test-routes"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/tests/test_routes.py:test_stats",
+      "type": "function",
+      "name": "test_stats",
+      "filePath": "backend/tests/test_routes.py",
+      "lineRange": [
+        27,
+        31
+      ],
+      "summary": "Function test_stats implemented in test_routes.py.",
+      "tags": [
+        "function",
+        "python",
+        "test-routes"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/tests/test_routes.py:test_submit_task",
+      "type": "function",
+      "name": "test_submit_task",
+      "filePath": "backend/tests/test_routes.py",
+      "lineRange": [
+        33,
+        43
+      ],
+      "summary": "Function test_submit_task implemented in test_routes.py.",
+      "tags": [
+        "function",
+        "python",
+        "test-routes"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/tests/test_routes.py:test_submit_task_with_parent",
+      "type": "function",
+      "name": "test_submit_task_with_parent",
+      "filePath": "backend/tests/test_routes.py",
+      "lineRange": [
+        45,
+        64
+      ],
+      "summary": "Function test_submit_task_with_parent implemented in test_routes.py.",
+      "tags": [
+        "function",
+        "python",
+        "test-routes"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/tests/test_routes.py:test_search_memory_endpoint",
+      "type": "function",
+      "name": "test_search_memory_endpoint",
+      "filePath": "backend/tests/test_routes.py",
+      "lineRange": [
+        67,
+        87
+      ],
+      "summary": "Function test_search_memory_endpoint implemented in test_routes.py.",
+      "tags": [
+        "function",
+        "python",
+        "test-routes"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/tests/test_routes.py:test_models_performance_endpoint",
+      "type": "function",
+      "name": "test_models_performance_endpoint",
+      "filePath": "backend/tests/test_routes.py",
+      "lineRange": [
+        89,
+        94
+      ],
+      "summary": "Function test_models_performance_endpoint implemented in test_routes.py.",
+      "tags": [
+        "function",
+        "python",
+        "test-routes"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/tests/test_routes.py:test_benchmark_endpoint",
+      "type": "function",
+      "name": "test_benchmark_endpoint",
+      "filePath": "backend/tests/test_routes.py",
+      "lineRange": [
+        96,
+        108
+      ],
+      "summary": "Function test_benchmark_endpoint implemented in test_routes.py.",
+      "tags": [
+        "function",
+        "python",
+        "test-routes"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:backend/tests/test_security.py",
+      "type": "file",
+      "name": "test_security.py",
+      "filePath": "backend/tests/test_security.py",
+      "summary": "Module providing test security functionality for NexusSwarm.",
+      "tags": [
+        "file",
+        "python",
+        "backend",
+        "testing"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:backend/tests/test_security.py:test_rate_limiting",
+      "type": "function",
+      "name": "test_rate_limiting",
+      "filePath": "backend/tests/test_security.py",
+      "lineRange": [
+        10,
+        23
+      ],
+      "summary": "Function test_rate_limiting implemented in test_security.py.",
+      "tags": [
+        "function",
+        "python",
+        "test-security"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/tests/test_security.py:test_secure_path_helper",
+      "type": "function",
+      "name": "test_secure_path_helper",
+      "filePath": "backend/tests/test_security.py",
+      "lineRange": [
+        25,
+        35
+      ],
+      "summary": "Function test_secure_path_helper implemented in test_security.py.",
+      "tags": [
+        "function",
+        "python",
+        "test-security"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/tests/test_security.py:test_directory_traversal_api",
+      "type": "function",
+      "name": "test_directory_traversal_api",
+      "filePath": "backend/tests/test_security.py",
+      "lineRange": [
+        37,
+        44
+      ],
+      "summary": "Function test_directory_traversal_api implemented in test_security.py.",
+      "tags": [
+        "function",
+        "python",
+        "test-security"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/tests/test_security.py:test_input_validation",
+      "type": "function",
+      "name": "test_input_validation",
+      "filePath": "backend/tests/test_security.py",
+      "lineRange": [
+        46,
+        71
+      ],
+      "summary": "Function test_input_validation implemented in test_security.py.",
+      "tags": [
+        "function",
+        "python",
+        "test-security"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/tests/test_security.py:test_input_sanitization",
+      "type": "function",
+      "name": "test_input_sanitization",
+      "filePath": "backend/tests/test_security.py",
+      "lineRange": [
+        73,
+        90
+      ],
+      "summary": "Function test_input_sanitization implemented in test_security.py.",
+      "tags": [
+        "function",
+        "python",
+        "test-security"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/tests/test_security.py:test_security_headers_are_set",
+      "type": "function",
+      "name": "test_security_headers_are_set",
+      "filePath": "backend/tests/test_security.py",
+      "lineRange": [
+        92,
+        98
+      ],
+      "summary": "Function test_security_headers_are_set implemented in test_security.py.",
+      "tags": [
+        "function",
+        "python",
+        "test-security"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/tests/test_security.py:test_cors_is_explicit",
+      "type": "function",
+      "name": "test_cors_is_explicit",
+      "filePath": "backend/tests/test_security.py",
+      "lineRange": [
+        100,
+        109
+      ],
+      "summary": "Function test_cors_is_explicit implemented in test_security.py.",
+      "tags": [
+        "function",
+        "python",
+        "test-security"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/tests/test_security.py:test_trusted_hosts_are_explicit",
+      "type": "function",
+      "name": "test_trusted_hosts_are_explicit",
+      "filePath": "backend/tests/test_security.py",
+      "lineRange": [
+        111,
+        117
+      ],
+      "summary": "Function test_trusted_hosts_are_explicit implemented in test_security.py.",
+      "tags": [
+        "function",
+        "python",
+        "test-security"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/tests/test_security.py:test_no_raw_html_rendering_in_frontend",
+      "type": "function",
+      "name": "test_no_raw_html_rendering_in_frontend",
+      "filePath": "backend/tests/test_security.py",
+      "lineRange": [
+        119,
+        132
+      ],
+      "summary": "Function test_no_raw_html_rendering_in_frontend implemented in test_security.py.",
+      "tags": [
+        "function",
+        "python",
+        "test-security"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/tests/test_security.py:test_no_public_upload_routes",
+      "type": "function",
+      "name": "test_no_public_upload_routes",
+      "filePath": "backend/tests/test_security.py",
+      "lineRange": [
+        134,
+        140
+      ],
+      "summary": "Function test_no_public_upload_routes implemented in test_security.py.",
+      "tags": [
+        "function",
+        "python",
+        "test-security"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:backend/tests/test_security.py:test_token_budget_enforcement",
+      "type": "function",
+      "name": "test_token_budget_enforcement",
+      "filePath": "backend/tests/test_security.py",
+      "lineRange": [
+        142,
+        159
+      ],
+      "summary": "Function test_token_budget_enforcement implemented in test_security.py.",
+      "tags": [
+        "function",
+        "python",
+        "test-security"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:backend/memory/cost_tracker.py",
+      "target": "function:backend/memory/cost_tracker.py:calculate_llm_cost",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/memory/cost_tracker.py",
+      "target": "function:backend/memory/cost_tracker.py:record_task_llm_usage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/memory/cost_tracker.py",
+      "target": "function:backend/memory/cost_tracker.py:get_task_cost_summary",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/memory/cost_tracker.py",
+      "target": "function:backend/memory/cost_tracker.py:clear_task_cost",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/memory/db_client.py",
+      "target": "function:backend/memory/db_client.py:get_engine",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/memory/db_client.py",
+      "target": "function:backend/memory/db_client.py:get_session_factory",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/memory/db_client.py",
+      "target": "function:backend/memory/db_client.py:get_db_session",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/memory/db_client.py",
+      "target": "function:backend/memory/db_client.py:ping_db",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/memory/db_client.py",
+      "target": "function:backend/memory/db_client.py:close_db",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/memory/db_client.py",
+      "target": "function:backend/memory/db_client.py:init_db_tables",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/memory/db_client.py",
+      "target": "class:backend/memory/db_client.py:TaskDB",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/memory/db_client.py",
+      "target": "class:backend/memory/db_client.py:PipelineDB",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/memory/db_client.py",
+      "target": "class:backend/memory/db_client.py:AgentLogDB",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/memory/db_client.py",
+      "target": "class:backend/memory/db_client.py:OutputDB",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/memory/db_client.py",
+      "target": "class:backend/memory/db_client.py:ConflictDB",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/memory/db_client.py",
+      "target": "class:backend/memory/db_client.py:EvaluationDB",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/memory/db_client.py",
+      "target": "class:backend/memory/db_client.py:BenchmarkDB",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/memory/db_client.py",
+      "target": "class:backend/memory/db_client.py:MemoryDB",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/memory/db_client.py",
+      "target": "class:backend/memory/db_client.py:ModelPerformanceDB",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/memory/file_storage.py",
+      "target": "function:backend/memory/file_storage.py:_strip_llm_fences",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/memory/file_storage.py",
+      "target": "function:backend/memory/file_storage.py:secure_path",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/memory/file_storage.py",
+      "target": "function:backend/memory/file_storage.py:get_storage_client",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/memory/file_storage.py",
+      "target": "function:backend/memory/file_storage.py:get_filename_for_agent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/memory/file_storage.py",
+      "target": "function:backend/memory/file_storage.py:get_lang_for_filename",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/memory/file_storage.py",
+      "target": "function:backend/memory/file_storage.py:save_file",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/memory/file_storage.py",
+      "target": "function:backend/memory/file_storage.py:list_files",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/memory/file_storage.py",
+      "target": "function:backend/memory/file_storage.py:get_file_content",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/memory/file_storage.py",
+      "target": "function:backend/memory/file_storage.py:create_zip_archive",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/memory/import_validator.py",
+      "target": "function:backend/memory/import_validator.py:_resolve_module_path",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/memory/import_validator.py",
+      "target": "function:backend/memory/import_validator.py:_get_defined_names_in_file",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/memory/import_validator.py",
+      "target": "function:backend/memory/import_validator.py:validate_generated_imports",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/memory/redis_client.py",
+      "target": "function:backend/memory/redis_client.py:get_redis",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/memory/redis_client.py",
+      "target": "function:backend/memory/redis_client.py:close_redis",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/memory/redis_client.py",
+      "target": "class:backend/memory/redis_client.py:RedisClient",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/memory/redis_client.py",
+      "target": "class:backend/memory/redis_client.py:MockPubSub",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/memory/redis_client.py",
+      "target": "class:backend/memory/redis_client.py:MockRedisClient",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/routes.py",
+      "target": "function:backend/routes.py:_ast_has_error",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/routes.py",
+      "target": "function:backend/routes.py:strip_llm_output",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/routes.py",
+      "target": "function:backend/routes.py:check_adversarial_prompt",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/routes.py",
+      "target": "function:backend/routes.py:verify_google_auth",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/routes.py",
+      "target": "function:backend/routes.py:broadcast",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/routes.py",
+      "target": "function:backend/routes.py:agent_event",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/routes.py",
+      "target": "function:backend/routes.py:get_agents",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/routes.py",
+      "target": "function:backend/routes.py:submit_task",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/routes.py",
+      "target": "function:backend/routes.py:run_swarm_pipeline",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/routes.py",
+      "target": "function:backend/routes.py:_run_requirement_agent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/routes.py",
+      "target": "function:backend/routes.py:_run_risk_analyzer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/routes.py",
+      "target": "function:backend/routes.py:_run_backend_agent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/routes.py",
+      "target": "function:backend/routes.py:_run_api_agent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/routes.py",
+      "target": "function:backend/routes.py:_run_frontend_agent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/routes.py",
+      "target": "function:backend/routes.py:_run_evaluator_agent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/routes.py",
+      "target": "function:backend/routes.py:_run_critic_agent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/routes.py",
+      "target": "function:backend/routes.py:_run_refiner_agent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/routes.py",
+      "target": "function:backend/routes.py:_run_hallucination_detector_agent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/routes.py",
+      "target": "function:backend/routes.py:_run_qa_pipeline",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/routes.py",
+      "target": "function:backend/routes.py:_run_validator",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/routes.py",
+      "target": "function:backend/routes.py:_run_security_pipeline",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/routes.py",
+      "target": "function:backend/routes.py:_run_deploy_agent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/routes.py",
+      "target": "function:backend/routes.py:_run_diagnostics_agent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/routes.py",
+      "target": "function:backend/routes.py:_run_knowledge_memory_agent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/routes.py",
+      "target": "function:backend/routes.py:load_task_from_db",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/routes.py",
+      "target": "function:backend/routes.py:get_task_files",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/routes.py",
+      "target": "function:backend/routes.py:download_task_files",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/routes.py",
+      "target": "function:backend/routes.py:get_task_file",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/routes.py",
+      "target": "function:backend/routes.py:get_task_status",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/routes.py",
+      "target": "function:backend/routes.py:get_task_outputs",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/routes.py",
+      "target": "function:backend/routes.py:list_tasks",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/routes.py",
+      "target": "function:backend/routes.py:get_leaderboard_stats",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/routes.py",
+      "target": "function:backend/routes.py:run_benchmarks_on_demand",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/routes.py",
+      "target": "function:backend/routes.py:get_stats",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/routes.py",
+      "target": "function:backend/routes.py:health",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/routes.py",
+      "target": "function:backend/routes.py:search_memory",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/routes.py",
+      "target": "function:backend/routes.py:get_models_performance",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/routes.py",
+      "target": "function:backend/routes.py:benchmark_model_selection",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/routes.py",
+      "target": "function:backend/routes.py:websocket_endpoint",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/routes.py",
+      "target": "function:backend/routes.py:debug_file",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/routes.py",
+      "target": "class:backend/routes.py:TaskRequest",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/routes.py",
+      "target": "class:backend/routes.py:TaskResponse",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/routes.py",
+      "target": "class:backend/routes.py:GoogleAuthRequest",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/routes.py",
+      "target": "class:backend/routes.py:BenchmarkRequest",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/scripts/audit_deps.py",
+      "target": "function:backend/scripts/audit_deps.py:run_audit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/scripts/resilience_tests.py",
+      "target": "function:backend/scripts/resilience_tests.py:detect_signals",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/scripts/resilience_tests.py",
+      "target": "function:backend/scripts/resilience_tests.py:determine_actual_outcome",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/scripts/resilience_tests.py",
+      "target": "function:backend/scripts/resilience_tests.py:run_test",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/scripts/resilience_tests.py",
+      "target": "function:backend/scripts/resilience_tests.py:build_markdown_report",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/scripts/resilience_tests.py",
+      "target": "function:backend/scripts/resilience_tests.py:_avg_score",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/scripts/resilience_tests.py",
+      "target": "function:backend/scripts/resilience_tests.py:_avg_time",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/scripts/resilience_tests.py",
+      "target": "function:backend/scripts/resilience_tests.py:main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/scripts/resilience_tests.py",
+      "target": "class:backend/scripts/resilience_tests.py:TestCase",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/scripts/resilience_tests.py",
+      "target": "class:backend/scripts/resilience_tests.py:TestResult",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/scripts/run_benchmarks.py",
+      "target": "function:backend/scripts/run_benchmarks.py:run_single_benchmark",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/scripts/run_benchmarks.py",
+      "target": "function:backend/scripts/run_benchmarks.py:main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/scripts/run_superauth_test.py",
+      "target": "function:backend/scripts/run_superauth_test.py:main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/scripts/sanitize_workspace.py",
+      "target": "function:backend/scripts/sanitize_workspace.py:extract_between_tags",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/scripts/sanitize_workspace.py",
+      "target": "function:backend/scripts/sanitize_workspace.py:extract_fences",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/scripts/sanitize_workspace.py",
+      "target": "function:backend/scripts/sanitize_workspace.py:strip_prose",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/scripts/sanitize_workspace.py",
+      "target": "function:backend/scripts/sanitize_workspace.py:sanitize_file",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/scripts/sanitize_workspace.py",
+      "target": "function:backend/scripts/sanitize_workspace.py:main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/scripts/test_nim_pipeline.py",
+      "target": "function:backend/scripts/test_nim_pipeline.py:main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/security_utils.py",
+      "target": "function:backend/security_utils.py:sanitize_llm_input",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/security_utils.py",
+      "target": "function:backend/security_utils.py:sanitize_llm_output",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/security_utils.py",
+      "target": "function:backend/security_utils.py:check_token_budget",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/security_utils.py",
+      "target": "function:backend/security_utils.py:record_token_usage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/security_utils.py",
+      "target": "function:backend/security_utils.py:safe_error_message",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/tests/test_db_client.py",
+      "target": "function:backend/tests/test_db_client.py:test_ping_db",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/tests/test_db_client.py",
+      "target": "function:backend/tests/test_db_client.py:test_get_engine",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/tests/test_file_storage.py",
+      "target": "function:backend/tests/test_file_storage.py:test_filename_mapping",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/tests/test_file_storage.py",
+      "target": "function:backend/tests/test_file_storage.py:test_file_operations",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/tests/test_import_validator.py",
+      "target": "function:backend/tests/test_import_validator.py:test_valid_standard_and_installed_imports",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/tests/test_import_validator.py",
+      "target": "function:backend/tests/test_import_validator.py:test_invalid_hallucinated_imports",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/tests/test_import_validator.py",
+      "target": "function:backend/tests/test_import_validator.py:test_local_workspace_imports",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/tests/test_memory_engine.py",
+      "target": "function:backend/tests/test_memory_engine.py:test_pseudo_embedding_properties",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/tests/test_memory_engine.py",
+      "target": "function:backend/tests/test_memory_engine.py:test_add_and_search_memories",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/tests/test_model_router.py",
+      "target": "function:backend/tests/test_model_router.py:test_select_optimal_model_coding",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/tests/test_model_router.py",
+      "target": "function:backend/tests/test_model_router.py:test_select_optimal_model_reasoning",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/tests/test_model_router.py",
+      "target": "function:backend/tests/test_model_router.py:test_candidate_models_fallback_chain",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/tests/test_model_router.py",
+      "target": "function:backend/tests/test_model_router.py:test_select_optimal_model_with_latency_constraint",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/tests/test_model_router.py",
+      "target": "function:backend/tests/test_model_router.py:test_log_model_outcome",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/tests/test_model_router.py",
+      "target": "function:backend/tests/test_model_router.py:test_gemini_models_in_registry",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/tests/test_model_router.py",
+      "target": "function:backend/tests/test_model_router.py:test_model_timeout_computation",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/tests/test_nim_connection.py",
+      "target": "function:backend/tests/test_nim_connection.py:test_real_nim_call",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/tests/test_routes.py",
+      "target": "function:backend/tests/test_routes.py:test_root",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/tests/test_routes.py",
+      "target": "function:backend/tests/test_routes.py:test_health",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/tests/test_routes.py",
+      "target": "function:backend/tests/test_routes.py:test_agents",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/tests/test_routes.py",
+      "target": "function:backend/tests/test_routes.py:test_stats",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/tests/test_routes.py",
+      "target": "function:backend/tests/test_routes.py:test_submit_task",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/tests/test_routes.py",
+      "target": "function:backend/tests/test_routes.py:test_submit_task_with_parent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/tests/test_routes.py",
+      "target": "function:backend/tests/test_routes.py:test_search_memory_endpoint",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/tests/test_routes.py",
+      "target": "function:backend/tests/test_routes.py:test_models_performance_endpoint",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/tests/test_routes.py",
+      "target": "function:backend/tests/test_routes.py:test_benchmark_endpoint",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/tests/test_security.py",
+      "target": "function:backend/tests/test_security.py:test_rate_limiting",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/tests/test_security.py",
+      "target": "function:backend/tests/test_security.py:test_secure_path_helper",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/tests/test_security.py",
+      "target": "function:backend/tests/test_security.py:test_directory_traversal_api",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/tests/test_security.py",
+      "target": "function:backend/tests/test_security.py:test_input_validation",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/tests/test_security.py",
+      "target": "function:backend/tests/test_security.py:test_input_sanitization",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/tests/test_security.py",
+      "target": "function:backend/tests/test_security.py:test_security_headers_are_set",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/tests/test_security.py",
+      "target": "function:backend/tests/test_security.py:test_cors_is_explicit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/tests/test_security.py",
+      "target": "function:backend/tests/test_security.py:test_trusted_hosts_are_explicit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/tests/test_security.py",
+      "target": "function:backend/tests/test_security.py:test_no_raw_html_rendering_in_frontend",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/tests/test_security.py",
+      "target": "function:backend/tests/test_security.py:test_no_public_upload_routes",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:backend/tests/test_security.py",
+      "target": "function:backend/tests/test_security.py:test_token_budget_enforcement",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    }
+  ]
+}

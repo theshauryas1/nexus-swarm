@@ -1,0 +1,646 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 7,
+  "filesSkipped": [],
+  "filesUnreadable": [],
+  "analysisOutcomes": {
+    "structure": {
+      "succeeded": 7,
+      "failed": 0
+    },
+    "callGraph": {
+      "succeeded": 0,
+      "failed": 0,
+      "skipped": 7
+    }
+  },
+  "results": [
+    {
+      "path": "docs/ARCHITECTURE_AND_DESIGN.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 359,
+      "nonEmptyLines": 308,
+      "sections": [
+        {
+          "heading": "⬡ NexusSwarm v2 — High-Fidelity Architecture, Tech Stack, & Data Flow Whiteboard",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "🗺️ 1. Multi-Project Architecture Topology",
+          "level": 2,
+          "line": 7
+        },
+        {
+          "heading": "🛠️ 2. Detailed Tech Stack Breakdown",
+          "level": 2,
+          "line": 83
+        },
+        {
+          "heading": "2.1. Frontend Web Dashboard (`frontend/`)",
+          "level": 3,
+          "line": 87
+        },
+        {
+          "heading": "2.2. Backend Swarm Core (`backend/`)",
+          "level": 3,
+          "line": 98
+        },
+        {
+          "heading": "2.3. Model Tier",
+          "level": 3,
+          "line": 108
+        },
+        {
+          "heading": "🔄 3. End-to-End Data Flows",
+          "level": 2,
+          "line": 121
+        },
+        {
+          "heading": "3.1. Data Flow 1: Task Submission to Execution Pipeline",
+          "level": 3,
+          "line": 125
+        },
+        {
+          "heading": "3.2. Data Flow 2: Live Observability & Event Streaming",
+          "level": 3,
+          "line": 154
+        },
+        {
+          "heading": "3.3. Data Flow 3: Semantic Memory Read/Write Flow",
+          "level": 3,
+          "line": 175
+        },
+        {
+          "heading": "3.4. Data Flow 4: Model Routing & Performance Feedback Loop",
+          "level": 3,
+          "line": 197
+        },
+        {
+          "heading": "🧬 4. Agent Governance Hierarchy",
+          "level": 2,
+          "line": 220
+        },
+        {
+          "heading": "4.1. Hierarchy Layers",
+          "level": 3,
+          "line": 245
+        },
+        {
+          "heading": "4.2. Tool Boundary Enforcement via MCP",
+          "level": 3,
+          "line": 250
+        },
+        {
+          "heading": "🗄️ 5. Relational Database & Memory Schema",
+          "level": 2,
+          "line": 258
+        },
+        {
+          "heading": "⚙️ 6. Core Architectural Design Decisions",
+          "level": 2,
+          "line": 317
+        },
+        {
+          "heading": "Decision 1: Hierarchical Governance vs Peer-to-Peer",
+          "level": 3,
+          "line": 321
+        },
+        {
+          "heading": "Decision 2: Stdio MCP Server Boundaries",
+          "level": 3,
+          "line": 325
+        },
+        {
+          "heading": "Decision 3: Fault-Tolerant Fallback Engines",
+          "level": 3,
+          "line": 329
+        },
+        {
+          "heading": "Decision 4: Dynamic Model Selection Scoring",
+          "level": 3,
+          "line": 335
+        },
+        {
+          "heading": "Decision 5: Prototype Pollution Prevention (`safeGet`)",
+          "level": 3,
+          "line": 341
+        },
+        {
+          "heading": "Decision 6: PowerShell Argument Array Escaping",
+          "level": 3,
+          "line": 354
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 22
+      }
+    },
+    {
+      "path": "docs/BACKEND_SCHEMA_AND_IMPLEMENTATION_PLAN.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 202,
+      "nonEmptyLines": 174,
+      "sections": [
+        {
+          "heading": "⬡ NexusSwarm — Backend Schema & Implementation Plan",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "1. Relational Database Schema (PostgreSQL)",
+          "level": 2,
+          "line": 3
+        },
+        {
+          "heading": "1.1. Data Definition Queries",
+          "level": 3,
+          "line": 38
+        },
+        {
+          "heading": "2. API Contract Schemas (Pydantic / FastAPI)",
+          "level": 2,
+          "line": 94
+        },
+        {
+          "heading": "3. Storage Architecture: Local Workspace & GCS Bucket",
+          "level": 2,
+          "line": 133
+        },
+        {
+          "heading": "3.2. Fallback Mechanism (Defensive Design)",
+          "level": 3,
+          "line": 150
+        },
+        {
+          "heading": "4. Phase-Gated Swarm Implementation Plan",
+          "level": 2,
+          "line": 158
+        },
+        {
+          "heading": "Phase 1: Database & GCS Infrastructure Setup",
+          "level": 3,
+          "line": 160
+        },
+        {
+          "heading": "Phase 2: Hierarchical Conversation Pipelines",
+          "level": 3,
+          "line": 168
+        },
+        {
+          "heading": "Phase 3: QA Execution Sandbox & Diagnostics Loop",
+          "level": 3,
+          "line": 176
+        },
+        {
+          "heading": "Phase 4: Static Scans & Security Approval Gates",
+          "level": 3,
+          "line": 183
+        },
+        {
+          "heading": "Phase 5: Live WebSockets Event Feed",
+          "level": 3,
+          "line": 190
+        },
+        {
+          "heading": "Phase 6: Cloud Build Automated Continuous Delivery",
+          "level": 3,
+          "line": 197
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 13
+      }
+    },
+    {
+      "path": "docs/DEPLOYMENT_GUIDE.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 77,
+      "nonEmptyLines": 53,
+      "sections": [
+        {
+          "heading": "🌐 NexusSwarm Enterprise Cloud Deployment Guide",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "🏛️ Production Architecture Overview",
+          "level": 2,
+          "line": 7
+        },
+        {
+          "heading": "🛠️ Step-by-Step Deployment Instructions",
+          "level": 2,
+          "line": 23
+        },
+        {
+          "heading": "Step 1: Initialize GCP Project & IAM",
+          "level": 3,
+          "line": 25
+        },
+        {
+          "heading": "Step 2: Deploy Backend & Frontend Stack",
+          "level": 3,
+          "line": 33
+        },
+        {
+          "heading": "Step 3: Deploying Individual Updates",
+          "level": 3,
+          "line": 40
+        },
+        {
+          "heading": "🛡️ Critical Cloud Run Performance & Reliability Rules",
+          "level": 2,
+          "line": 54
+        },
+        {
+          "heading": "📊 Monitoring & Health Checks",
+          "level": 2,
+          "line": 67
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 8
+      }
+    },
+    {
+      "path": "docs/PRD.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 122,
+      "nonEmptyLines": 97,
+      "sections": [
+        {
+          "heading": "⬡ NexusSwarm — Product Requirements Document (PRD)",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "1. Executive Summary & Vision",
+          "level": 2,
+          "line": 3
+        },
+        {
+          "heading": "The Core Vision",
+          "level": 3,
+          "line": 6
+        },
+        {
+          "heading": "2. Product Objectives & Value Proposition",
+          "level": 2,
+          "line": 11
+        },
+        {
+          "heading": "3. User Personas & Target Audience",
+          "level": 2,
+          "line": 20
+        },
+        {
+          "heading": "3.1. Developer / Software Engineer (Persona: \"Devin\")",
+          "level": 3,
+          "line": 22
+        },
+        {
+          "heading": "3.2. DevOps / Release Engineer (Persona: \"Clara\")",
+          "level": 3,
+          "line": 27
+        },
+        {
+          "heading": "3.3. Product / Project Manager (Persona: \"Marcus\")",
+          "level": 3,
+          "line": 32
+        },
+        {
+          "heading": "4. Key Functional Features & Scope",
+          "level": 2,
+          "line": 39
+        },
+        {
+          "heading": "4.1. Core Swarm Orchestration (Phase 7 Hierarchy)",
+          "level": 3,
+          "line": 41
+        },
+        {
+          "heading": "4.2. VS Code-Style Multi-Session File Explorer",
+          "level": 3,
+          "line": 50
+        },
+        {
+          "heading": "4.3. Interactive Live Terminal Panel & Open Cloud Shell",
+          "level": 3,
+          "line": 57
+        },
+        {
+          "heading": "4.4. State-of-the-Art React Flow Graph",
+          "level": 3,
+          "line": 62
+        },
+        {
+          "heading": "5. Non-Functional Requirements (NFRs)",
+          "level": 2,
+          "line": 69
+        },
+        {
+          "heading": "5.1. Performance & Latency",
+          "level": 3,
+          "line": 71
+        },
+        {
+          "heading": "5.2. Security & Compliance",
+          "level": 3,
+          "line": 76
+        },
+        {
+          "heading": "5.3. Reliability & Fallbacks",
+          "level": 3,
+          "line": 81
+        },
+        {
+          "heading": "6. User Journeys & App Flows",
+          "level": 2,
+          "line": 87
+        },
+        {
+          "heading": "7. Metrics & Analytics Success Criteria",
+          "level": 2,
+          "line": 119
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 19
+      }
+    },
+    {
+      "path": "docs/ROUTER_BENCHMARK.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 61,
+      "nonEmptyLines": 42,
+      "sections": [
+        {
+          "heading": "Model Router Latency & Efficiency Benchmark",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "1. Executive Summary",
+          "level": 2,
+          "line": 8
+        },
+        {
+          "heading": "2. Routing Architecture & Role Assignments",
+          "level": 2,
+          "line": 21
+        },
+        {
+          "heading": "3. Benchmark Methodology",
+          "level": 2,
+          "line": 34
+        },
+        {
+          "heading": "Run Results Log",
+          "level": 3,
+          "line": 43
+        },
+        {
+          "heading": "4. Why \"Roughly 45s Down to Roughly 17s\"",
+          "level": 2,
+          "line": 56
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 6
+      }
+    },
+    {
+      "path": "docs/TRD.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 207,
+      "nonEmptyLines": 178,
+      "sections": [
+        {
+          "heading": "⬡ NexusSwarm — Technical Requirements Document (TRD)",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "1. System Topology & Architectural Layers",
+          "level": 2,
+          "line": 3
+        },
+        {
+          "heading": "2. Component Specifications",
+          "level": 2,
+          "line": 31
+        },
+        {
+          "heading": "2.1. Frontend Architecture",
+          "level": 3,
+          "line": 33
+        },
+        {
+          "heading": "2.2. Backend Swarm Engine",
+          "level": 3,
+          "line": 40
+        },
+        {
+          "heading": "3. Database Schema & Memory Modeling",
+          "level": 2,
+          "line": 48
+        },
+        {
+          "heading": "3.1. Entity Relationship & Table Schemas",
+          "level": 3,
+          "line": 51
+        },
+        {
+          "heading": "1. Table: `tasks`",
+          "level": 4,
+          "line": 53
+        },
+        {
+          "heading": "2. Table: `pipelines`",
+          "level": 4,
+          "line": 68
+        },
+        {
+          "heading": "3. Table: `agent_logs`",
+          "level": 4,
+          "line": 82
+        },
+        {
+          "heading": "4. Table: `task_outputs`",
+          "level": 4,
+          "line": 99
+        },
+        {
+          "heading": "4. API & Real-time WebSocket Protocol",
+          "level": 2,
+          "line": 115
+        },
+        {
+          "heading": "4.1. HTTP REST Specifications",
+          "level": 3,
+          "line": 117
+        },
+        {
+          "heading": "1. Submit Swarm Task",
+          "level": 4,
+          "line": 119
+        },
+        {
+          "heading": "2. Fetch Multi-Session Files",
+          "level": 4,
+          "line": 139
+        },
+        {
+          "heading": "4.2. WebSocket Protocol (`ws://{api_url}/ws/agents`)",
+          "level": 3,
+          "line": 150
+        },
+        {
+          "heading": "5. Security & Prototype Pollution Protection",
+          "level": 2,
+          "line": 172
+        },
+        {
+          "heading": "5.1. Dynamic Lookup Guard (`safeGet`)",
+          "level": 3,
+          "line": 174
+        },
+        {
+          "heading": "6. Cloud Native Infrastructure Specifications",
+          "level": 2,
+          "line": 190
+        },
+        {
+          "heading": "6.1. Google Cloud Run Deployment Env Variables",
+          "level": 3,
+          "line": 194
+        },
+        {
+          "heading": "6.2. PowerShell Command Line Compilation Warning",
+          "level": 3,
+          "line": 200
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 21
+      }
+    },
+    {
+      "path": "docs/UI_UX_DESIGN_BRIEF.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 101,
+      "nonEmptyLines": 85,
+      "sections": [
+        {
+          "heading": "⬡ NexusSwarm — UI/UX Design Brief & App Flow",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "1. Design Aesthetics & Visual Identity",
+          "level": 2,
+          "line": 3
+        },
+        {
+          "heading": "1.1. Color System (Curated Harmonies)",
+          "level": 3,
+          "line": 22
+        },
+        {
+          "heading": "1.2. Premium Typography",
+          "level": 3,
+          "line": 34
+        },
+        {
+          "heading": "2. Page Components & Layout Anatomy",
+          "level": 2,
+          "line": 40
+        },
+        {
+          "heading": "2.1. TitleBar & Header Control",
+          "level": 3,
+          "line": 42
+        },
+        {
+          "heading": "2.2. Vertical ActivityBar",
+          "level": 3,
+          "line": 47
+        },
+        {
+          "heading": "2.3. Multi-Session Files Explorer (Left Sidebar)",
+          "level": 3,
+          "line": 55
+        },
+        {
+          "heading": "2.4. Monaco Editor & Tabbed Workspace (Center Column)",
+          "level": 3,
+          "line": 63
+        },
+        {
+          "heading": "2.5. Live Log Stream (Right Sidebar)",
+          "level": 3,
+          "line": 69
+        },
+        {
+          "heading": "2.6. Resizable Terminal & Pipeline Drawer (Bottom Panel)",
+          "level": 3,
+          "line": 75
+        },
+        {
+          "heading": "3. Dynamic Interactive States & Animations",
+          "level": 2,
+          "line": 86
+        },
+        {
+          "heading": "3.1. Pulsing Graph Nodes & Glowing Edges",
+          "level": 3,
+          "line": 88
+        },
+        {
+          "heading": "3.2. Micro-Animations & Hover States",
+          "level": 3,
+          "line": 98
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 14
+      }
+    }
+  ]
+}

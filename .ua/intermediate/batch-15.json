@@ -1,0 +1,43 @@
+{
+  "nodes": [
+    {
+      "id": "file:poll_live_test.py",
+      "type": "file",
+      "name": "poll_live_test.py",
+      "filePath": "poll_live_test.py",
+      "summary": "Module providing poll live test functionality for NexusSwarm.",
+      "tags": [
+        "file",
+        "python",
+        "testing"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:poll_status.py",
+      "type": "file",
+      "name": "poll_status.py",
+      "filePath": "poll_status.py",
+      "summary": "Module providing poll status functionality for NexusSwarm.",
+      "tags": [
+        "file",
+        "python"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:test_live.py",
+      "type": "file",
+      "name": "test_live.py",
+      "filePath": "test_live.py",
+      "summary": "Module providing test live functionality for NexusSwarm.",
+      "tags": [
+        "file",
+        "python",
+        "testing"
+      ],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": []
+}

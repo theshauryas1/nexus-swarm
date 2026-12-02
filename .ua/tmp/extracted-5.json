@@ -1,0 +1,188 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 2,
+  "filesSkipped": [
+    "brag-output/share-copy.txt"
+  ],
+  "filesUnreadable": [],
+  "analysisOutcomes": {
+    "structure": {
+      "succeeded": 2,
+      "failed": 0
+    },
+    "callGraph": {
+      "succeeded": 0,
+      "failed": 0,
+      "skipped": 2
+    }
+  },
+  "results": [
+    {
+      "path": "brag-output/brag-plan.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 112,
+      "nonEmptyLines": 95,
+      "sections": [
+        {
+          "heading": "Brag Plan: NexusSwarm",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "What is this app?",
+          "level": 2,
+          "line": 3
+        },
+        {
+          "heading": "The angle",
+          "level": 2,
+          "line": 6
+        },
+        {
+          "heading": "Hook (first 2-3 seconds)",
+          "level": 2,
+          "line": 9
+        },
+        {
+          "heading": "Key moments (the middle)",
+          "level": 2,
+          "line": 13
+        },
+        {
+          "heading": "Outro / punchline",
+          "level": 2,
+          "line": 18
+        },
+        {
+          "heading": "User flow worth showing",
+          "level": 2,
+          "line": 22
+        },
+        {
+          "heading": "Tone",
+          "level": 2,
+          "line": 27
+        },
+        {
+          "heading": "Format: landscape — 1920x1080",
+          "level": 2,
+          "line": 32
+        },
+        {
+          "heading": "Duration: 18s",
+          "level": 2,
+          "line": 33
+        },
+        {
+          "heading": "Visual identity (from the project)",
+          "level": 2,
+          "line": 35
+        },
+        {
+          "heading": "Share copy (draft)",
+          "level": 2,
+          "line": 43
+        },
+        {
+          "heading": "Audio direction",
+          "level": 2,
+          "line": 46
+        },
+        {
+          "heading": "Storyboard",
+          "level": 2,
+          "line": 61
+        },
+        {
+          "heading": "Scene 1 — The Hook — 3.5s",
+          "level": 3,
+          "line": 63
+        },
+        {
+          "heading": "Scene 2 — The 28-Agent Hierarchy — 4.5s",
+          "level": 3,
+          "line": 74
+        },
+        {
+          "heading": "Scene 3 — Latency Cut & Security Defense — 5.5s",
+          "level": 3,
+          "line": 84
+        },
+        {
+          "heading": "Scene 4 — Autonomous QA Self-Repair & Outro — 4.5s",
+          "level": 3,
+          "line": 97
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 18
+      }
+    },
+    {
+      "path": "brag-output/composition-brief.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 90,
+      "nonEmptyLines": 81,
+      "sections": [
+        {
+          "heading": "Hyperframes Composition Brief: NexusSwarm",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "Objective",
+          "level": 2,
+          "line": 3
+        },
+        {
+          "heading": "Output",
+          "level": 2,
+          "line": 6
+        },
+        {
+          "heading": "Source Material",
+          "level": 2,
+          "line": 12
+        },
+        {
+          "heading": "Creative Direction",
+          "level": 2,
+          "line": 31
+        },
+        {
+          "heading": "Visual Identity",
+          "level": 2,
+          "line": 43
+        },
+        {
+          "heading": "Storyboard",
+          "level": 2,
+          "line": 52
+        },
+        {
+          "heading": "Audio",
+          "level": 2,
+          "line": 71
+        },
+        {
+          "heading": "Hyperframes Instructions",
+          "level": 2,
+          "line": 86
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 9
+      }
+    }
+  ]
+}

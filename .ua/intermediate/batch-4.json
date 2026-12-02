@@ -1,0 +1,85 @@
+{
+  "nodes": [
+    {
+      "id": "config:backend/reports/resilience_20260601_134928.json",
+      "type": "config",
+      "name": "resilience_20260601_134928.json",
+      "filePath": "backend/reports/resilience_20260601_134928.json",
+      "summary": "Config resilience_20260601_134928.json in NexusSwarm.",
+      "tags": [
+        "config",
+        "json",
+        "backend"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:backend/reports/resilience_20260601_134928.md",
+      "type": "document",
+      "name": "resilience_20260601_134928.md",
+      "filePath": "backend/reports/resilience_20260601_134928.md",
+      "summary": "Documentation: Resilience 20260601 134928.",
+      "tags": [
+        "document",
+        "markdown",
+        "backend"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "config:backend/reports/resilience_20260601_145519.json",
+      "type": "config",
+      "name": "resilience_20260601_145519.json",
+      "filePath": "backend/reports/resilience_20260601_145519.json",
+      "summary": "Config resilience_20260601_145519.json in NexusSwarm.",
+      "tags": [
+        "config",
+        "json",
+        "backend"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "document:backend/reports/resilience_20260601_145519.md",
+      "type": "document",
+      "name": "resilience_20260601_145519.md",
+      "filePath": "backend/reports/resilience_20260601_145519.md",
+      "summary": "Documentation: Resilience 20260601 145519.",
+      "tags": [
+        "document",
+        "markdown",
+        "backend"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "config:backend/reports/resilience_latest.json",
+      "type": "config",
+      "name": "resilience_latest.json",
+      "filePath": "backend/reports/resilience_latest.json",
+      "summary": "Config resilience_latest.json in NexusSwarm.",
+      "tags": [
+        "config",
+        "json",
+        "backend",
+        "testing"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "document:backend/reports/resilience_latest.md",
+      "type": "document",
+      "name": "resilience_latest.md",
+      "filePath": "backend/reports/resilience_latest.md",
+      "summary": "Documentation: Resilience Latest.",
+      "tags": [
+        "document",
+        "markdown",
+        "backend",
+        "testing"
+      ],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": []
+}

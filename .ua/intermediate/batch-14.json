@@ -1,0 +1,1111 @@
+{
+  "nodes": [
+    {
+      "id": "file:frontend/src/components/DeliveryReport.tsx",
+      "type": "file",
+      "name": "DeliveryReport.tsx",
+      "filePath": "frontend/src/components/DeliveryReport.tsx",
+      "summary": "TypeScript component/utility implementing DeliveryReport.",
+      "tags": [
+        "file",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:frontend/src/components/DeliveryReport.tsx:ContentBlock",
+      "type": "function",
+      "name": "ContentBlock",
+      "filePath": "frontend/src/components/DeliveryReport.tsx",
+      "lineRange": [
+        45,
+        93
+      ],
+      "summary": "Function ContentBlock implemented in DeliveryReport.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "DeliveryReport"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:frontend/src/components/DeliveryReport.tsx:formatAge",
+      "type": "function",
+      "name": "formatAge",
+      "filePath": "frontend/src/components/DeliveryReport.tsx",
+      "lineRange": [
+        95,
+        102
+      ],
+      "summary": "Function formatAge implemented in DeliveryReport.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "DeliveryReport"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:frontend/src/components/DeliveryReport.tsx:DeliveryReport",
+      "type": "function",
+      "name": "DeliveryReport",
+      "filePath": "frontend/src/components/DeliveryReport.tsx",
+      "lineRange": [
+        104,
+        417
+      ],
+      "summary": "Function DeliveryReport implemented in DeliveryReport.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "DeliveryReport"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:frontend/src/components/IDE/ActivityBar.tsx",
+      "type": "file",
+      "name": "ActivityBar.tsx",
+      "filePath": "frontend/src/components/IDE/ActivityBar.tsx",
+      "summary": "TypeScript component/utility implementing ActivityBar.",
+      "tags": [
+        "file",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:frontend/src/components/IDE/ActivityBar.tsx:ActivityBar",
+      "type": "function",
+      "name": "ActivityBar",
+      "filePath": "frontend/src/components/IDE/ActivityBar.tsx",
+      "lineRange": [
+        15,
+        53
+      ],
+      "summary": "Function ActivityBar implemented in ActivityBar.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "ActivityBar"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:frontend/src/components/IDE/AgentTreePanel.tsx",
+      "type": "file",
+      "name": "AgentTreePanel.tsx",
+      "filePath": "frontend/src/components/IDE/AgentTreePanel.tsx",
+      "summary": "TypeScript component/utility implementing AgentTreePanel.",
+      "tags": [
+        "file",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:frontend/src/components/IDE/AgentTreePanel.tsx:AgentTreePanel",
+      "type": "function",
+      "name": "AgentTreePanel",
+      "filePath": "frontend/src/components/IDE/AgentTreePanel.tsx",
+      "lineRange": [
+        54,
+        738
+      ],
+      "summary": "Function AgentTreePanel implemented in AgentTreePanel.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "AgentTreePanel"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:frontend/src/components/IDE/CommandPalette.tsx",
+      "type": "file",
+      "name": "CommandPalette.tsx",
+      "filePath": "frontend/src/components/IDE/CommandPalette.tsx",
+      "summary": "TypeScript component/utility implementing CommandPalette.",
+      "tags": [
+        "file",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:frontend/src/components/IDE/CommandPalette.tsx:CommandPalette",
+      "type": "function",
+      "name": "CommandPalette",
+      "filePath": "frontend/src/components/IDE/CommandPalette.tsx",
+      "lineRange": [
+        18,
+        139
+      ],
+      "summary": "Function CommandPalette implemented in CommandPalette.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "CommandPalette"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:frontend/src/components/IDE/EditorArea.tsx",
+      "type": "file",
+      "name": "EditorArea.tsx",
+      "filePath": "frontend/src/components/IDE/EditorArea.tsx",
+      "summary": "TypeScript component/utility implementing EditorArea.",
+      "tags": [
+        "file",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:frontend/src/components/IDE/EditorArea.tsx:EditorArea",
+      "type": "function",
+      "name": "EditorArea",
+      "filePath": "frontend/src/components/IDE/EditorArea.tsx",
+      "lineRange": [
+        81,
+        273
+      ],
+      "summary": "Function EditorArea implemented in EditorArea.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "EditorArea"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:frontend/src/components/IDE/IDETerminalPanel.tsx",
+      "type": "file",
+      "name": "IDETerminalPanel.tsx",
+      "filePath": "frontend/src/components/IDE/IDETerminalPanel.tsx",
+      "summary": "TypeScript component/utility implementing IDETerminalPanel.",
+      "tags": [
+        "file",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:frontend/src/components/IDE/IDETerminalPanel.tsx:IDETerminalPanel",
+      "type": "function",
+      "name": "IDETerminalPanel",
+      "filePath": "frontend/src/components/IDE/IDETerminalPanel.tsx",
+      "lineRange": [
+        26,
+        163
+      ],
+      "summary": "Function IDETerminalPanel implemented in IDETerminalPanel.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "IDETerminalPanel"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:frontend/src/components/IDE/StatusBar.tsx",
+      "type": "file",
+      "name": "StatusBar.tsx",
+      "filePath": "frontend/src/components/IDE/StatusBar.tsx",
+      "summary": "TypeScript component/utility implementing StatusBar.",
+      "tags": [
+        "file",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:frontend/src/components/IDE/StatusBar.tsx:StatusBar",
+      "type": "function",
+      "name": "StatusBar",
+      "filePath": "frontend/src/components/IDE/StatusBar.tsx",
+      "lineRange": [
+        5,
+        48
+      ],
+      "summary": "Function StatusBar implemented in StatusBar.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "StatusBar"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:frontend/src/components/IDE/TitleBar.tsx",
+      "type": "file",
+      "name": "TitleBar.tsx",
+      "filePath": "frontend/src/components/IDE/TitleBar.tsx",
+      "summary": "TypeScript component/utility implementing TitleBar.",
+      "tags": [
+        "file",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:frontend/src/components/IDE/TitleBar.tsx:TitleBar",
+      "type": "function",
+      "name": "TitleBar",
+      "filePath": "frontend/src/components/IDE/TitleBar.tsx",
+      "lineRange": [
+        8,
+        132
+      ],
+      "summary": "Function TitleBar implemented in TitleBar.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "TitleBar"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:frontend/src/components/LiveLog.tsx",
+      "type": "file",
+      "name": "LiveLog.tsx",
+      "filePath": "frontend/src/components/LiveLog.tsx",
+      "summary": "TypeScript component/utility implementing LiveLog.",
+      "tags": [
+        "file",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:frontend/src/components/LiveLog.tsx:LogEntry",
+      "type": "function",
+      "name": "LogEntry",
+      "filePath": "frontend/src/components/LiveLog.tsx",
+      "lineRange": [
+        41,
+        81
+      ],
+      "summary": "Function LogEntry implemented in LiveLog.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "LiveLog"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:frontend/src/components/LiveLog.tsx:LiveLog",
+      "type": "function",
+      "name": "LiveLog",
+      "filePath": "frontend/src/components/LiveLog.tsx",
+      "lineRange": [
+        84,
+        150
+      ],
+      "summary": "Function LiveLog implemented in LiveLog.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "LiveLog"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:frontend/src/components/OutputPanel.tsx",
+      "type": "file",
+      "name": "OutputPanel.tsx",
+      "filePath": "frontend/src/components/OutputPanel.tsx",
+      "summary": "TypeScript component/utility implementing OutputPanel.",
+      "tags": [
+        "file",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:frontend/src/components/OutputPanel.tsx:OutputPanel",
+      "type": "function",
+      "name": "OutputPanel",
+      "filePath": "frontend/src/components/OutputPanel.tsx",
+      "lineRange": [
+        59,
+        302
+      ],
+      "summary": "Function OutputPanel implemented in OutputPanel.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "OutputPanel"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:frontend/src/components/TaskDashboard.tsx",
+      "type": "file",
+      "name": "TaskDashboard.tsx",
+      "filePath": "frontend/src/components/TaskDashboard.tsx",
+      "summary": "TypeScript component/utility implementing TaskDashboard.",
+      "tags": [
+        "file",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:frontend/src/components/TaskDashboard.tsx:t",
+      "type": "function",
+      "name": "t",
+      "filePath": "frontend/src/components/TaskDashboard.tsx",
+      "lineRange": [
+        17,
+        17
+      ],
+      "summary": "Function t implemented in TaskDashboard.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "TaskDashboard"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:frontend/src/components/TaskDashboard.tsx:PipelineBar",
+      "type": "function",
+      "name": "PipelineBar",
+      "filePath": "frontend/src/components/TaskDashboard.tsx",
+      "lineRange": [
+        77,
+        147
+      ],
+      "summary": "Function PipelineBar implemented in TaskDashboard.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "TaskDashboard"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:frontend/src/components/TaskDashboard.tsx:StatCard",
+      "type": "function",
+      "name": "StatCard",
+      "filePath": "frontend/src/components/TaskDashboard.tsx",
+      "lineRange": [
+        150,
+        169
+      ],
+      "summary": "Function StatCard implemented in TaskDashboard.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "TaskDashboard"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:frontend/src/components/TaskDashboard.tsx:BenchmarkDashboard",
+      "type": "function",
+      "name": "BenchmarkDashboard",
+      "filePath": "frontend/src/components/TaskDashboard.tsx",
+      "lineRange": [
+        172,
+        473
+      ],
+      "summary": "Function BenchmarkDashboard implemented in TaskDashboard.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "TaskDashboard"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:frontend/src/components/TaskDashboard.tsx:TaskDashboard",
+      "type": "function",
+      "name": "TaskDashboard",
+      "filePath": "frontend/src/components/TaskDashboard.tsx",
+      "lineRange": [
+        480,
+        624
+      ],
+      "summary": "Function TaskDashboard implemented in TaskDashboard.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "TaskDashboard"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:frontend/src/components/TaskHistory.tsx",
+      "type": "file",
+      "name": "TaskHistory.tsx",
+      "filePath": "frontend/src/components/TaskHistory.tsx",
+      "summary": "TypeScript component/utility implementing TaskHistory.",
+      "tags": [
+        "file",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:frontend/src/components/TaskHistory.tsx:formatAge",
+      "type": "function",
+      "name": "formatAge",
+      "filePath": "frontend/src/components/TaskHistory.tsx",
+      "lineRange": [
+        24,
+        32
+      ],
+      "summary": "Function formatAge implemented in TaskHistory.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "TaskHistory"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:frontend/src/components/TaskHistory.tsx:TaskHistory",
+      "type": "function",
+      "name": "TaskHistory",
+      "filePath": "frontend/src/components/TaskHistory.tsx",
+      "lineRange": [
+        39,
+        129
+      ],
+      "summary": "Function TaskHistory implemented in TaskHistory.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "TaskHistory"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:frontend/src/components/TerminalPanel.tsx",
+      "type": "file",
+      "name": "TerminalPanel.tsx",
+      "filePath": "frontend/src/components/TerminalPanel.tsx",
+      "summary": "TypeScript component/utility implementing TerminalPanel.",
+      "tags": [
+        "file",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:frontend/src/components/TerminalPanel.tsx:PipelineBar",
+      "type": "function",
+      "name": "PipelineBar",
+      "filePath": "frontend/src/components/TerminalPanel.tsx",
+      "lineRange": [
+        37,
+        64
+      ],
+      "summary": "Function PipelineBar implemented in TerminalPanel.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "TerminalPanel"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:frontend/src/components/TerminalPanel.tsx:TerminalPanel",
+      "type": "function",
+      "name": "TerminalPanel",
+      "filePath": "frontend/src/components/TerminalPanel.tsx",
+      "lineRange": [
+        68,
+        240
+      ],
+      "summary": "Function TerminalPanel implemented in TerminalPanel.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "TerminalPanel"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:frontend/src/components/pages/IntroPage.tsx",
+      "type": "file",
+      "name": "IntroPage.tsx",
+      "filePath": "frontend/src/components/pages/IntroPage.tsx",
+      "summary": "TypeScript component/utility implementing IntroPage.",
+      "tags": [
+        "file",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:frontend/src/components/pages/IntroPage.tsx:IntroPage",
+      "type": "function",
+      "name": "IntroPage",
+      "filePath": "frontend/src/components/pages/IntroPage.tsx",
+      "lineRange": [
+        4,
+        134
+      ],
+      "summary": "Function IntroPage implemented in IntroPage.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "IntroPage"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:frontend/src/components/pages/LoginPage.tsx",
+      "type": "file",
+      "name": "LoginPage.tsx",
+      "filePath": "frontend/src/components/pages/LoginPage.tsx",
+      "summary": "TypeScript component/utility implementing LoginPage.",
+      "tags": [
+        "file",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:frontend/src/components/pages/LoginPage.tsx:LoginPage",
+      "type": "function",
+      "name": "LoginPage",
+      "filePath": "frontend/src/components/pages/LoginPage.tsx",
+      "lineRange": [
+        4,
+        155
+      ],
+      "summary": "Function LoginPage implemented in LoginPage.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "LoginPage"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:frontend/src/components/pages/WorkspacePage.tsx",
+      "type": "file",
+      "name": "WorkspacePage.tsx",
+      "filePath": "frontend/src/components/pages/WorkspacePage.tsx",
+      "summary": "TypeScript component/utility implementing WorkspacePage.",
+      "tags": [
+        "file",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:frontend/src/components/pages/WorkspacePage.tsx:ResizeHandle",
+      "type": "function",
+      "name": "ResizeHandle",
+      "filePath": "frontend/src/components/pages/WorkspacePage.tsx",
+      "lineRange": [
+        13,
+        35
+      ],
+      "summary": "Function ResizeHandle implemented in WorkspacePage.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "WorkspacePage"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:frontend/src/components/pages/WorkspacePage.tsx:LiveLogPanel",
+      "type": "function",
+      "name": "LiveLogPanel",
+      "filePath": "frontend/src/components/pages/WorkspacePage.tsx",
+      "lineRange": [
+        37,
+        160
+      ],
+      "summary": "Function LiveLogPanel implemented in WorkspacePage.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "WorkspacePage"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:frontend/src/components/pages/WorkspacePage.tsx:WorkspacePage",
+      "type": "function",
+      "name": "WorkspacePage",
+      "filePath": "frontend/src/components/pages/WorkspacePage.tsx",
+      "lineRange": [
+        162,
+        285
+      ],
+      "summary": "Function WorkspacePage implemented in WorkspacePage.tsx.",
+      "tags": [
+        "function",
+        "typescript",
+        "WorkspacePage"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:frontend/src/hooks/useAgentStream.ts",
+      "type": "file",
+      "name": "useAgentStream.ts",
+      "filePath": "frontend/src/hooks/useAgentStream.ts",
+      "summary": "TypeScript component/utility implementing useAgentStream.",
+      "tags": [
+        "file",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:frontend/src/hooks/useAgentStream.ts:normaliseEvent",
+      "type": "function",
+      "name": "normaliseEvent",
+      "filePath": "frontend/src/hooks/useAgentStream.ts",
+      "lineRange": [
+        18,
+        30
+      ],
+      "summary": "Function normaliseEvent implemented in useAgentStream.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "useAgentStream"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:frontend/src/hooks/useAgentStream.ts:useAgentStream",
+      "type": "function",
+      "name": "useAgentStream",
+      "filePath": "frontend/src/hooks/useAgentStream.ts",
+      "lineRange": [
+        32,
+        124
+      ],
+      "summary": "Function useAgentStream implemented in useAgentStream.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "useAgentStream"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:frontend/src/main.tsx",
+      "type": "file",
+      "name": "main.tsx",
+      "filePath": "frontend/src/main.tsx",
+      "summary": "TypeScript component/utility implementing main.",
+      "tags": [
+        "file",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:frontend/src/store/agentStore.ts",
+      "type": "file",
+      "name": "agentStore.ts",
+      "filePath": "frontend/src/store/agentStore.ts",
+      "summary": "TypeScript component/utility implementing agentStore.",
+      "tags": [
+        "file",
+        "typescript",
+        "frontend",
+        "agentic"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:frontend/src/store/agentStore.ts:defaultPipelines",
+      "type": "function",
+      "name": "defaultPipelines",
+      "filePath": "frontend/src/store/agentStore.ts",
+      "lineRange": [
+        19,
+        22
+      ],
+      "summary": "Function defaultPipelines implemented in agentStore.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "agentStore"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:frontend/src/store/agentStore.ts:normalizeStatus",
+      "type": "function",
+      "name": "normalizeStatus",
+      "filePath": "frontend/src/store/agentStore.ts",
+      "lineRange": [
+        26,
+        30
+      ],
+      "summary": "Function normalizeStatus implemented in agentStore.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "agentStore"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:frontend/src/store/agentStore.ts:getApiErrorMessage",
+      "type": "function",
+      "name": "getApiErrorMessage",
+      "filePath": "frontend/src/store/agentStore.ts",
+      "lineRange": [
+        32,
+        44
+      ],
+      "summary": "Function getApiErrorMessage implemented in agentStore.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "agentStore"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:frontend/src/store/agentStore.ts:safeGet",
+      "type": "function",
+      "name": "safeGet",
+      "filePath": "frontend/src/store/agentStore.ts",
+      "lineRange": [
+        409,
+        414
+      ],
+      "summary": "Function safeGet implemented in agentStore.ts.",
+      "tags": [
+        "function",
+        "typescript",
+        "agentStore"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:frontend/src/theme/tokens.json",
+      "type": "config",
+      "name": "tokens.json",
+      "filePath": "frontend/src/theme/tokens.json",
+      "summary": "Config tokens.json in NexusSwarm.",
+      "tags": [
+        "config",
+        "json",
+        "frontend"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:frontend/src/types/index.ts",
+      "type": "file",
+      "name": "index.ts",
+      "filePath": "frontend/src/types/index.ts",
+      "summary": "TypeScript component/utility implementing index.",
+      "tags": [
+        "file",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:frontend/src/vite-env.d.ts",
+      "type": "file",
+      "name": "vite-env.d.ts",
+      "filePath": "frontend/src/vite-env.d.ts",
+      "summary": "TypeScript component/utility implementing vite env.d.",
+      "tags": [
+        "file",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:frontend/tailwind.config.js",
+      "type": "file",
+      "name": "tailwind.config.js",
+      "filePath": "frontend/tailwind.config.js",
+      "summary": "TypeScript component/utility implementing tailwind.config.",
+      "tags": [
+        "file",
+        "javascript",
+        "frontend"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:frontend/vite.config.ts",
+      "type": "file",
+      "name": "vite.config.ts",
+      "filePath": "frontend/vite.config.ts",
+      "summary": "TypeScript component/utility implementing vite.config.",
+      "tags": [
+        "file",
+        "typescript",
+        "frontend"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:frontend/src/components/DeliveryReport.tsx",
+      "target": "function:frontend/src/components/DeliveryReport.tsx:ContentBlock",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:frontend/src/components/DeliveryReport.tsx",
+      "target": "function:frontend/src/components/DeliveryReport.tsx:formatAge",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:frontend/src/components/DeliveryReport.tsx",
+      "target": "function:frontend/src/components/DeliveryReport.tsx:DeliveryReport",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:frontend/src/components/IDE/ActivityBar.tsx",
+      "target": "function:frontend/src/components/IDE/ActivityBar.tsx:ActivityBar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:frontend/src/components/IDE/AgentTreePanel.tsx",
+      "target": "function:frontend/src/components/IDE/AgentTreePanel.tsx:AgentTreePanel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:frontend/src/components/IDE/CommandPalette.tsx",
+      "target": "function:frontend/src/components/IDE/CommandPalette.tsx:CommandPalette",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:frontend/src/components/IDE/EditorArea.tsx",
+      "target": "function:frontend/src/components/IDE/EditorArea.tsx:EditorArea",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:frontend/src/components/IDE/IDETerminalPanel.tsx",
+      "target": "function:frontend/src/components/IDE/IDETerminalPanel.tsx:IDETerminalPanel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:frontend/src/components/IDE/StatusBar.tsx",
+      "target": "function:frontend/src/components/IDE/StatusBar.tsx:StatusBar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:frontend/src/components/IDE/TitleBar.tsx",
+      "target": "function:frontend/src/components/IDE/TitleBar.tsx:TitleBar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:frontend/src/components/LiveLog.tsx",
+      "target": "function:frontend/src/components/LiveLog.tsx:LogEntry",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:frontend/src/components/LiveLog.tsx",
+      "target": "function:frontend/src/components/LiveLog.tsx:LiveLog",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:frontend/src/components/OutputPanel.tsx",
+      "target": "function:frontend/src/components/OutputPanel.tsx:OutputPanel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:frontend/src/components/TaskDashboard.tsx",
+      "target": "function:frontend/src/components/TaskDashboard.tsx:t",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:frontend/src/components/TaskDashboard.tsx",
+      "target": "function:frontend/src/components/TaskDashboard.tsx:PipelineBar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:frontend/src/components/TaskDashboard.tsx",
+      "target": "function:frontend/src/components/TaskDashboard.tsx:StatCard",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:frontend/src/components/TaskDashboard.tsx",
+      "target": "function:frontend/src/components/TaskDashboard.tsx:BenchmarkDashboard",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:frontend/src/components/TaskDashboard.tsx",
+      "target": "function:frontend/src/components/TaskDashboard.tsx:TaskDashboard",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:frontend/src/components/TaskHistory.tsx",
+      "target": "function:frontend/src/components/TaskHistory.tsx:formatAge",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:frontend/src/components/TaskHistory.tsx",
+      "target": "function:frontend/src/components/TaskHistory.tsx:TaskHistory",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:frontend/src/components/TerminalPanel.tsx",
+      "target": "function:frontend/src/components/TerminalPanel.tsx:PipelineBar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:frontend/src/components/TerminalPanel.tsx",
+      "target": "function:frontend/src/components/TerminalPanel.tsx:TerminalPanel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:frontend/src/components/pages/IntroPage.tsx",
+      "target": "function:frontend/src/components/pages/IntroPage.tsx:IntroPage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:frontend/src/components/pages/LoginPage.tsx",
+      "target": "function:frontend/src/components/pages/LoginPage.tsx:LoginPage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:frontend/src/components/pages/WorkspacePage.tsx",
+      "target": "function:frontend/src/components/pages/WorkspacePage.tsx:ResizeHandle",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:frontend/src/components/pages/WorkspacePage.tsx",
+      "target": "function:frontend/src/components/pages/WorkspacePage.tsx:LiveLogPanel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:frontend/src/components/pages/WorkspacePage.tsx",
+      "target": "function:frontend/src/components/pages/WorkspacePage.tsx:WorkspacePage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:frontend/src/hooks/useAgentStream.ts",
+      "target": "function:frontend/src/hooks/useAgentStream.ts:normaliseEvent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:frontend/src/hooks/useAgentStream.ts",
+      "target": "function:frontend/src/hooks/useAgentStream.ts:useAgentStream",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:frontend/src/store/agentStore.ts",
+      "target": "function:frontend/src/store/agentStore.ts:defaultPipelines",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:frontend/src/store/agentStore.ts",
+      "target": "function:frontend/src/store/agentStore.ts:normalizeStatus",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:frontend/src/store/agentStore.ts",
+      "target": "function:frontend/src/store/agentStore.ts:getApiErrorMessage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:frontend/src/store/agentStore.ts",
+      "target": "function:frontend/src/store/agentStore.ts:safeGet",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    }
+  ]
+}

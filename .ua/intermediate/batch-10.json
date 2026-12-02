@@ -1,0 +1,43 @@
+{
+  "nodes": [
+    {
+      "id": "config:frontend/.env.production",
+      "type": "config",
+      "name": ".env.production",
+      "filePath": "frontend/.env.production",
+      "summary": "Config .env.production in NexusSwarm.",
+      "tags": [
+        "config",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:frontend/package.json",
+      "type": "config",
+      "name": "package.json",
+      "filePath": "frontend/package.json",
+      "summary": "Config package.json in NexusSwarm.",
+      "tags": [
+        "config",
+        "json",
+        "frontend"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:frontend/tsconfig.json",
+      "type": "config",
+      "name": "tsconfig.json",
+      "filePath": "frontend/tsconfig.json",
+      "summary": "Config tsconfig.json in NexusSwarm.",
+      "tags": [
+        "config",
+        "json",
+        "frontend"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": []
+}

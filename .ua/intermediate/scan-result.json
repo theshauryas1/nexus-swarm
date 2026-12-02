@@ -1,0 +1,971 @@
+{
+  "scriptCompleted": true,
+  "contentDigest": "f36836386017706e6aba16d5479c7ad470cfb2302adca8e6af02f73b60b5691c",
+  "files": [
+    {
+      "path": ".env.example",
+      "language": "config",
+      "sizeLines": 49,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".gcloudignore",
+      "language": "unknown",
+      "sizeLines": 38,
+      "fileCategory": "code"
+    },
+    {
+      "path": "CONTEXT.md",
+      "language": "markdown",
+      "sizeLines": 343,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "README.md",
+      "language": "markdown",
+      "sizeLines": 118,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "SECURITY.md",
+      "language": "markdown",
+      "sizeLines": 123,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "Security rules.txt",
+      "language": "txt",
+      "sizeLines": 18,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "api.md",
+      "language": "markdown",
+      "sizeLines": 147,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "architecture.md",
+      "language": "markdown",
+      "sizeLines": 72,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "backend/Dockerfile",
+      "language": "dockerfile",
+      "sizeLines": 31,
+      "fileCategory": "infra"
+    },
+    {
+      "path": "backend/agents/__init__.py",
+      "language": "python",
+      "sizeLines": 20,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/agents/agent_security_prompt.py",
+      "language": "python",
+      "sizeLines": 99,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/agents/architect.py",
+      "language": "python",
+      "sizeLines": 48,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/agents/coder.py",
+      "language": "python",
+      "sizeLines": 45,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/agents/llm_factory.py",
+      "language": "python",
+      "sizeLines": 412,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/agents/reviewer.py",
+      "language": "python",
+      "sizeLines": 50,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/benchmarks/adversarial/tasks.json",
+      "language": "json",
+      "sizeLines": 72,
+      "fileCategory": "config"
+    },
+    {
+      "path": "backend/benchmarks/auth/tasks.json",
+      "language": "json",
+      "sizeLines": 86,
+      "fileCategory": "config"
+    },
+    {
+      "path": "backend/benchmarks/backend/tasks.json",
+      "language": "json",
+      "sizeLines": 107,
+      "fileCategory": "config"
+    },
+    {
+      "path": "backend/benchmarks/deployment/tasks.json",
+      "language": "json",
+      "sizeLines": 86,
+      "fileCategory": "config"
+    },
+    {
+      "path": "backend/benchmarks/docker/tasks.json",
+      "language": "json",
+      "sizeLines": 86,
+      "fileCategory": "config"
+    },
+    {
+      "path": "backend/benchmarks/hallucination/tasks.json",
+      "language": "json",
+      "sizeLines": 110,
+      "fileCategory": "config"
+    },
+    {
+      "path": "backend/benchmarks/repair/tasks.json",
+      "language": "json",
+      "sizeLines": 119,
+      "fileCategory": "config"
+    },
+    {
+      "path": "backend/benchmarks/security/tasks.json",
+      "language": "json",
+      "sizeLines": 86,
+      "fileCategory": "config"
+    },
+    {
+      "path": "backend/benchmarks/websocket/tasks.json",
+      "language": "json",
+      "sizeLines": 86,
+      "fileCategory": "config"
+    },
+    {
+      "path": "backend/config.py",
+      "language": "python",
+      "sizeLines": 209,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/db/benchmark_loader.py",
+      "language": "python",
+      "sizeLines": 67,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/db/benchmark_tasks.py",
+      "language": "python",
+      "sizeLines": 255,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/db/init.sql",
+      "language": "sql",
+      "sizeLines": 194,
+      "fileCategory": "data"
+    },
+    {
+      "path": "backend/engines/memory_engine.py",
+      "language": "python",
+      "sizeLines": 149,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/engines/model_router.py",
+      "language": "python",
+      "sizeLines": 274,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/limiter.py",
+      "language": "python",
+      "sizeLines": 21,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/llm_guardrails.py",
+      "language": "python",
+      "sizeLines": 116,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/main.py",
+      "language": "python",
+      "sizeLines": 198,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/memory/__init__.py",
+      "language": "python",
+      "sizeLines": 1,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/memory/cost_tracker.py",
+      "language": "python",
+      "sizeLines": 83,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/memory/db_client.py",
+      "language": "python",
+      "sizeLines": 1206,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/memory/file_storage.py",
+      "language": "python",
+      "sizeLines": 311,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/memory/import_validator.py",
+      "language": "python",
+      "sizeLines": 266,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/memory/redis_client.py",
+      "language": "python",
+      "sizeLines": 284,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/pytest.ini",
+      "language": "config",
+      "sizeLines": 4,
+      "fileCategory": "config"
+    },
+    {
+      "path": "backend/reports/resilience_20260601_134928.json",
+      "language": "json",
+      "sizeLines": 89,
+      "fileCategory": "config"
+    },
+    {
+      "path": "backend/reports/resilience_20260601_134928.md",
+      "language": "markdown",
+      "sizeLines": 112,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "backend/reports/resilience_20260601_145519.json",
+      "language": "json",
+      "sizeLines": 208,
+      "fileCategory": "config"
+    },
+    {
+      "path": "backend/reports/resilience_20260601_145519.md",
+      "language": "markdown",
+      "sizeLines": 128,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "backend/reports/resilience_latest.json",
+      "language": "json",
+      "sizeLines": 208,
+      "fileCategory": "config"
+    },
+    {
+      "path": "backend/reports/resilience_latest.md",
+      "language": "markdown",
+      "sizeLines": 128,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "backend/requirements.txt",
+      "language": "txt",
+      "sizeLines": 46,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "backend/routes.py",
+      "language": "python",
+      "sizeLines": 1884,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/scripts/audit_deps.py",
+      "language": "python",
+      "sizeLines": 51,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/scripts/resilience_tests.py",
+      "language": "python",
+      "sizeLines": 802,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/scripts/run_benchmarks.py",
+      "language": "python",
+      "sizeLines": 425,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/scripts/run_superauth_test.py",
+      "language": "python",
+      "sizeLines": 58,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/scripts/sanitize_workspace.py",
+      "language": "python",
+      "sizeLines": 128,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/scripts/test_nim_pipeline.py",
+      "language": "python",
+      "sizeLines": 105,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/security_utils.py",
+      "language": "python",
+      "sizeLines": 168,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/tests/test_db_client.py",
+      "language": "python",
+      "sizeLines": 18,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/tests/test_file_storage.py",
+      "language": "python",
+      "sizeLines": 50,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/tests/test_import_validator.py",
+      "language": "python",
+      "sizeLines": 87,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/tests/test_memory_engine.py",
+      "language": "python",
+      "sizeLines": 55,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/tests/test_model_router.py",
+      "language": "python",
+      "sizeLines": 59,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/tests/test_nim_connection.py",
+      "language": "python",
+      "sizeLines": 19,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/tests/test_routes.py",
+      "language": "python",
+      "sizeLines": 109,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/tests/test_security.py",
+      "language": "python",
+      "sizeLines": 159,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/workspace/.gitkeep",
+      "language": "unknown",
+      "sizeLines": 1,
+      "fileCategory": "code"
+    },
+    {
+      "path": "brag-output-2026-10-23-195500/brag-plan.md",
+      "language": "markdown",
+      "sizeLines": 81,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "brag-output-2026-10-23-195500/share-copy.txt",
+      "language": "txt",
+      "sizeLines": 13,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "brag-output-2026-10-23-195500/work/generate_soundtrack.py",
+      "language": "python",
+      "sizeLines": 160,
+      "fileCategory": "code"
+    },
+    {
+      "path": "brag-output-2026-10-23-195500/work/index.html",
+      "language": "html",
+      "sizeLines": 1101,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "brag-output-2026-10-23-195500/work/render_brag.py",
+      "language": "python",
+      "sizeLines": 130,
+      "fileCategory": "code"
+    },
+    {
+      "path": "brag-output-2026-10-23-195500/work/soundtrack.wav",
+      "language": "wav",
+      "sizeLines": 100455,
+      "fileCategory": "code"
+    },
+    {
+      "path": "brag-output/brag-plan.md",
+      "language": "markdown",
+      "sizeLines": 112,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "brag-output/composition-brief.md",
+      "language": "markdown",
+      "sizeLines": 90,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "brag-output/composition/.hyperframes/artifacts/checks/a8c4d5ab-6c03-4df0-9c8b-54b6a6b74dc7.json",
+      "language": "json",
+      "sizeLines": 915,
+      "fileCategory": "config"
+    },
+    {
+      "path": "brag-output/composition/.hyperframes/artifacts/snapshots/5484496f-d6f0-4e28-9c4d-6e2366c52259/.capture-owner.json",
+      "language": "json",
+      "sizeLines": 0,
+      "fileCategory": "config"
+    },
+    {
+      "path": "brag-output/composition/.hyperframes/artifacts/snapshots/5484496f-d6f0-4e28-9c4d-6e2366c52259/descriptions.md",
+      "language": "markdown",
+      "sizeLines": 11,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "brag-output/composition/.hyperframes/artifacts/snapshots/8f58d758-2765-4d85-a973-ea05f5efb6f4/.capture-owner.json",
+      "language": "json",
+      "sizeLines": 0,
+      "fileCategory": "config"
+    },
+    {
+      "path": "brag-output/composition/.hyperframes/artifacts/snapshots/8f58d758-2765-4d85-a973-ea05f5efb6f4/descriptions.md",
+      "language": "markdown",
+      "sizeLines": 20,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "brag-output/composition/.hyperframes/history-id",
+      "language": "unknown",
+      "sizeLines": 1,
+      "fileCategory": "code"
+    },
+    {
+      "path": "brag-output/composition/.hyperframes/video-state.json",
+      "language": "json",
+      "sizeLines": 403,
+      "fileCategory": "config"
+    },
+    {
+      "path": "brag-output/composition/AGENTS.md",
+      "language": "markdown",
+      "sizeLines": 109,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "brag-output/composition/CLAUDE.md",
+      "language": "markdown",
+      "sizeLines": 109,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "brag-output/composition/assets/sfx/click_001.ogg",
+      "language": "ogg",
+      "sizeLines": 16,
+      "fileCategory": "code"
+    },
+    {
+      "path": "brag-output/composition/assets/sfx/drop_001.ogg",
+      "language": "ogg",
+      "sizeLines": 17,
+      "fileCategory": "code"
+    },
+    {
+      "path": "brag-output/composition/assets/sfx/switch_001.ogg",
+      "language": "ogg",
+      "sizeLines": 31,
+      "fileCategory": "code"
+    },
+    {
+      "path": "brag-output/composition/compositions/scene1.html",
+      "language": "html",
+      "sizeLines": 156,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "brag-output/composition/compositions/scene2.html",
+      "language": "html",
+      "sizeLines": 294,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "brag-output/composition/compositions/scene3.html",
+      "language": "html",
+      "sizeLines": 352,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "brag-output/composition/compositions/scene4.html",
+      "language": "html",
+      "sizeLines": 202,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "brag-output/composition/hyperframes.json",
+      "language": "json",
+      "sizeLines": 12,
+      "fileCategory": "config"
+    },
+    {
+      "path": "brag-output/composition/index.html",
+      "language": "html",
+      "sizeLines": 101,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "brag-output/composition/meta.json",
+      "language": "json",
+      "sizeLines": 4,
+      "fileCategory": "config"
+    },
+    {
+      "path": "brag-output/composition/package.json",
+      "language": "json",
+      "sizeLines": 11,
+      "fileCategory": "config"
+    },
+    {
+      "path": "brag-output/share-copy.txt",
+      "language": "txt",
+      "sizeLines": 3,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "check_frontend_urls.py",
+      "language": "python",
+      "sizeLines": 16,
+      "fileCategory": "code"
+    },
+    {
+      "path": "check_now.py",
+      "language": "python",
+      "sizeLines": 31,
+      "fileCategory": "code"
+    },
+    {
+      "path": "database.md",
+      "language": "markdown",
+      "sizeLines": 123,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "deploy/README.md",
+      "language": "markdown",
+      "sizeLines": 141,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "deploy/cloudbuild-backend.yaml",
+      "language": "yaml",
+      "sizeLines": 39,
+      "fileCategory": "config"
+    },
+    {
+      "path": "deploy/cloudbuild-frontend.yaml",
+      "language": "yaml",
+      "sizeLines": 34,
+      "fileCategory": "config"
+    },
+    {
+      "path": "deploy/cloudbuild.yaml",
+      "language": "yaml",
+      "sizeLines": 97,
+      "fileCategory": "config"
+    },
+    {
+      "path": "deploy/cors-env.yaml",
+      "language": "yaml",
+      "sizeLines": 3,
+      "fileCategory": "config"
+    },
+    {
+      "path": "deploy/setup.sh",
+      "language": "shell",
+      "sizeLines": 135,
+      "fileCategory": "script"
+    },
+    {
+      "path": "docker-compose.yml",
+      "language": "yaml",
+      "sizeLines": 123,
+      "fileCategory": "infra"
+    },
+    {
+      "path": "docs/ARCHITECTURE_AND_DESIGN.md",
+      "language": "markdown",
+      "sizeLines": 359,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/BACKEND_SCHEMA_AND_IMPLEMENTATION_PLAN.md",
+      "language": "markdown",
+      "sizeLines": 202,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/DEPLOYMENT_GUIDE.md",
+      "language": "markdown",
+      "sizeLines": 77,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/PRD.md",
+      "language": "markdown",
+      "sizeLines": 122,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/ROUTER_BENCHMARK.md",
+      "language": "markdown",
+      "sizeLines": 61,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/TRD.md",
+      "language": "markdown",
+      "sizeLines": 207,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/UI_UX_DESIGN_BRIEF.md",
+      "language": "markdown",
+      "sizeLines": 101,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "frontend/.env.production",
+      "language": "config",
+      "sizeLines": 4,
+      "fileCategory": "config"
+    },
+    {
+      "path": "frontend/Dockerfile",
+      "language": "dockerfile",
+      "sizeLines": 27,
+      "fileCategory": "infra"
+    },
+    {
+      "path": "frontend/index.html",
+      "language": "html",
+      "sizeLines": 18,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "frontend/nginx.conf",
+      "language": "conf",
+      "sizeLines": 32,
+      "fileCategory": "code"
+    },
+    {
+      "path": "frontend/package.json",
+      "language": "json",
+      "sizeLines": 32,
+      "fileCategory": "config"
+    },
+    {
+      "path": "frontend/postcss.config.js",
+      "language": "javascript",
+      "sizeLines": 6,
+      "fileCategory": "code"
+    },
+    {
+      "path": "frontend/scripts/post-build.js",
+      "language": "javascript",
+      "sizeLines": 111,
+      "fileCategory": "code"
+    },
+    {
+      "path": "frontend/src/App.tsx",
+      "language": "typescript",
+      "sizeLines": 82,
+      "fileCategory": "code"
+    },
+    {
+      "path": "frontend/src/components/AgentGraph.tsx",
+      "language": "typescript",
+      "sizeLines": 774,
+      "fileCategory": "code"
+    },
+    {
+      "path": "frontend/src/components/AgentTree.tsx",
+      "language": "typescript",
+      "sizeLines": 228,
+      "fileCategory": "code"
+    },
+    {
+      "path": "frontend/src/components/CodeViewer.tsx",
+      "language": "typescript",
+      "sizeLines": 256,
+      "fileCategory": "code"
+    },
+    {
+      "path": "frontend/src/components/DeliveryReport.tsx",
+      "language": "typescript",
+      "sizeLines": 417,
+      "fileCategory": "code"
+    },
+    {
+      "path": "frontend/src/components/IDE/ActivityBar.tsx",
+      "language": "typescript",
+      "sizeLines": 53,
+      "fileCategory": "code"
+    },
+    {
+      "path": "frontend/src/components/IDE/AgentTreePanel.tsx",
+      "language": "typescript",
+      "sizeLines": 738,
+      "fileCategory": "code"
+    },
+    {
+      "path": "frontend/src/components/IDE/CommandPalette.tsx",
+      "language": "typescript",
+      "sizeLines": 139,
+      "fileCategory": "code"
+    },
+    {
+      "path": "frontend/src/components/IDE/EditorArea.tsx",
+      "language": "typescript",
+      "sizeLines": 273,
+      "fileCategory": "code"
+    },
+    {
+      "path": "frontend/src/components/IDE/IDETerminalPanel.tsx",
+      "language": "typescript",
+      "sizeLines": 163,
+      "fileCategory": "code"
+    },
+    {
+      "path": "frontend/src/components/IDE/StatusBar.tsx",
+      "language": "typescript",
+      "sizeLines": 48,
+      "fileCategory": "code"
+    },
+    {
+      "path": "frontend/src/components/IDE/TitleBar.tsx",
+      "language": "typescript",
+      "sizeLines": 132,
+      "fileCategory": "code"
+    },
+    {
+      "path": "frontend/src/components/LiveLog.tsx",
+      "language": "typescript",
+      "sizeLines": 150,
+      "fileCategory": "code"
+    },
+    {
+      "path": "frontend/src/components/OutputPanel.tsx",
+      "language": "typescript",
+      "sizeLines": 302,
+      "fileCategory": "code"
+    },
+    {
+      "path": "frontend/src/components/TaskDashboard.tsx",
+      "language": "typescript",
+      "sizeLines": 624,
+      "fileCategory": "code"
+    },
+    {
+      "path": "frontend/src/components/TaskHistory.tsx",
+      "language": "typescript",
+      "sizeLines": 129,
+      "fileCategory": "code"
+    },
+    {
+      "path": "frontend/src/components/TerminalPanel.tsx",
+      "language": "typescript",
+      "sizeLines": 240,
+      "fileCategory": "code"
+    },
+    {
+      "path": "frontend/src/components/pages/IntroPage.tsx",
+      "language": "typescript",
+      "sizeLines": 134,
+      "fileCategory": "code"
+    },
+    {
+      "path": "frontend/src/components/pages/LoginPage.tsx",
+      "language": "typescript",
+      "sizeLines": 155,
+      "fileCategory": "code"
+    },
+    {
+      "path": "frontend/src/components/pages/WorkspacePage.tsx",
+      "language": "typescript",
+      "sizeLines": 285,
+      "fileCategory": "code"
+    },
+    {
+      "path": "frontend/src/hooks/useAgentStream.ts",
+      "language": "typescript",
+      "sizeLines": 124,
+      "fileCategory": "code"
+    },
+    {
+      "path": "frontend/src/index.css",
+      "language": "css",
+      "sizeLines": 199,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "frontend/src/main.tsx",
+      "language": "typescript",
+      "sizeLines": 10,
+      "fileCategory": "code"
+    },
+    {
+      "path": "frontend/src/store/agentStore.ts",
+      "language": "typescript",
+      "sizeLines": 414,
+      "fileCategory": "code"
+    },
+    {
+      "path": "frontend/src/theme/tokens.json",
+      "language": "json",
+      "sizeLines": 320,
+      "fileCategory": "config"
+    },
+    {
+      "path": "frontend/src/types/index.ts",
+      "language": "typescript",
+      "sizeLines": 106,
+      "fileCategory": "code"
+    },
+    {
+      "path": "frontend/src/vite-env.d.ts",
+      "language": "typescript",
+      "sizeLines": 10,
+      "fileCategory": "code"
+    },
+    {
+      "path": "frontend/tailwind.config.js",
+      "language": "javascript",
+      "sizeLines": 78,
+      "fileCategory": "code"
+    },
+    {
+      "path": "frontend/tsconfig.json",
+      "language": "json",
+      "sizeLines": 20,
+      "fileCategory": "config"
+    },
+    {
+      "path": "frontend/vite.config.ts",
+      "language": "typescript",
+      "sizeLines": 27,
+      "fileCategory": "code"
+    },
+    {
+      "path": "interview_notes.md",
+      "language": "markdown",
+      "sizeLines": 44,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "learning_notes.md",
+      "language": "markdown",
+      "sizeLines": 52,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "memory.md",
+      "language": "markdown",
+      "sizeLines": 151,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "nginx/nginx.conf",
+      "language": "conf",
+      "sizeLines": 60,
+      "fileCategory": "code"
+    },
+    {
+      "path": "onboarding.md",
+      "language": "markdown",
+      "sizeLines": 139,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "poll_live_test.py",
+      "language": "python",
+      "sizeLines": 39,
+      "fileCategory": "code"
+    },
+    {
+      "path": "poll_status.py",
+      "language": "python",
+      "sizeLines": 54,
+      "fileCategory": "code"
+    },
+    {
+      "path": "test_live.py",
+      "language": "python",
+      "sizeLines": 93,
+      "fileCategory": "code"
+    }
+  ],
+  "totalFiles": 155,
+  "filteredByIgnore": 0,
+  "estimatedComplexity": "large",
+  "failures": [],
+  "stats": {
+    "filesScanned": 155,
+    "byCategory": {
+      "config": 29,
+      "code": 81,
+      "docs": 32,
+      "infra": 3,
+      "data": 1,
+      "markup": 8,
+      "script": 1
+    },
+    "byLanguage": {
+      "config": 3,
+      "unknown": 3,
+      "markdown": 28,
+      "txt": 4,
+      "dockerfile": 2,
+      "python": 43,
+      "json": 22,
+      "sql": 1,
+      "html": 7,
+      "wav": 1,
+      "ogg": 3,
+      "yaml": 5,
+      "shell": 1,
+      "conf": 2,
+      "javascript": 3,
+      "typescript": 26,
+      "css": 1
+    }
+  }
+}
